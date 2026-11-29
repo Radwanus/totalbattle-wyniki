@@ -1158,7 +1158,7 @@ table td.player,
 </div>
 
 <div class="container">
-  <div class="meta">📅 Ostatnia aktualizacja: 29.11.2026 15:02</div>
+  <div class="meta">📅 Ostatnia aktualizacja: 29.11.2026 16:16</div>
 <!-- JWR_HERB_EN_20261024 Ă˘â‚¬â€ť widoczny na kazdej zakladce -->
 <div class="jwr-royal-crest" style="display:flex;align-items:center;justify-content:center;margin:12px auto 20px;padding:0 10px;">
   <img src="./herb_jwr_relaks_honor_relax_glory.png" alt="[JWR] Relaks Ă˘â‚¬â€ť HONOR RELAX GLORY" loading="eager" decoding="async" style="display:block;width:min(240px,72vw);max-height:240px;height:auto;object-fit:contain;" />
@@ -2821,7 +2821,7 @@ function v173RankForPeriod(period, nick) {
 
 // ============================================================
 // V192 / V194E — limity zależne od okresu.
-// 30.08.2026+ : Crypts/Citadels 26000, Epic Bosses 150.
+// 30.08–28.11.2026: 26000 / 150; 29.11.2026+: 52000 / 250.
 // Starsze okresy: 20000 / 100.
 // ============================================================
 const V192_LIMIT_SWITCH_START = new Date(2026, 7, 30).getTime();
@@ -2838,10 +2838,11 @@ function limitsForPeriod(period) {
     };
   }
 
-  return {
-    points: LIMIT_PUNKTOW,
-    epic: LIMIT_EPICKICH
-  };
+  if (start && start < new Date(2026, 10, 29).getTime()) {
+    return { points: 26000, epic: 150 };
+  }
+  if (start) return { points: 52000, epic: 250 };
+  return { points: LIMIT_PUNKTOW, epic: LIMIT_EPICKICH };
 }
 
 function historyScoreClass(value, isTop3, period=CURRENT_PERIOD_LABEL) {

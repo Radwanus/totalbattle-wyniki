@@ -364718,5 +364718,75 @@
     "Punkty": "0",
     "Count": "1",
     "PlayerKey": "ac7bc5442e430e23b775"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-08 13:30:06",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "TITAN",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "ac7bc5442e430e23b775"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-08 13:30:13",
+    "Typ": "Skrzynia z Twierdzy Elfów",
+    "Nadawca": "KRZYS",
+    "Źródło": "Twierdza 30 poziomu",
+    "Punkty": "80",
+    "Count": "1",
+    "PlayerKey": "4c47c94a5fcdc29aa183"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-08 13:31:10",
+    "Typ": "Skrzynia z Twierdzy Elfów",
+    "Nadawca": "KRZYS",
+    "Źródło": "Twierdza 30 poziomu",
+    "Punkty": "80",
+    "Count": "1",
+    "PlayerKey": "4c47c94a5fcdc29aa183"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-08 13:32:19",
+    "Typ": "Skrzynia z Twierdzy Elfów",
+    "Nadawca": "KRZYS",
+    "Źródło": "Twierdza 30 poziomu",
+    "Punkty": "80",
+    "Count": "1",
+    "PlayerKey": "4c47c94a5fcdc29aa183"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-08 13:32:22",
+    "Typ": "Skrzynia z Twierdzy Elfów",
+    "Nadawca": "KRZYS",
+    "Źródło": "Twierdza 30 poziomu",
+    "Punkty": "80",
+    "Count": "1",
+    "PlayerKey": "4c47c94a5fcdc29aa183"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-08 13:33:02",
+    "Typ": "Skrzynia z Twierdzy Elfów",
+    "Nadawca": "KRZYS",
+    "Źródło": "Twierdza 30 poziomu",
+    "Punkty": "80",
+    "Count": "1",
+    "PlayerKey": "4c47c94a5fcdc29aa183"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-08 13:34:34",
+    "Typ": "Skrzynia z Twierdzy Elfów",
+    "Nadawca": "KRZYS",
+    "Źródło": "Twierdza 30 poziomu",
+    "Punkty": "80",
+    "Count": "1",
+    "PlayerKey": "4c47c94a5fcdc29aa183"
   }
 ]

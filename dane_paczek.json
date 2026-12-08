@@ -366628,5 +366628,35 @@
     "Punkty": "130",
     "Count": "1",
     "PlayerKey": "636bce343193dbfb545b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-08 14:37:42",
+    "Typ": "Pleciona Skrzynia",
+    "Nadawca": "Zarina",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "821531d29e661d88ca32"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-08 14:37:50",
+    "Typ": "Runiczna Skrzynia",
+    "Nadawca": "Truthbourne",
+    "Źródło": "Runiczny oddział napaści 45 poz.",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "475bff774491f99e531e"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-08 14:38:04",
+    "Typ": "Skrzynia Z Trillium",
+    "Nadawca": "Zarina",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "821531d29e661d88ca32"
   }
 ]

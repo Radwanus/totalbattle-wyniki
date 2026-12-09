@@ -386628,5 +386628,45 @@
     "Punkty": "0",
     "Count": "2",
     "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-09 08:40:06",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "SEBA",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "4",
+    "PlayerKey": "77532d8f35fdf467a275"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-09 08:41:12",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "SEBA",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "3",
+    "PlayerKey": "77532d8f35fdf467a275"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-09 08:42:29",
+    "Typ": "Skrzynia Harpii",
+    "Nadawca": "LasTRomanCe",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "a5139fc7fa929a830f51"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-09 08:42:38",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "SEBA",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "3",
+    "PlayerKey": "77532d8f35fdf467a275"
   }
 ]

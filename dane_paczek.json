@@ -413508,5 +413508,25 @@
     "Punkty": "0",
     "Count": "2",
     "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 00:40:25",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "LakiLu",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "2",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 00:40:45",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "KAZ",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "2",
+    "PlayerKey": "42a0ad71f882eb9b89d0"
   }
 ]

@@ -390828,5 +390828,45 @@
     "Punkty": "0",
     "Count": "3",
     "PlayerKey": "0c7a8b2ba309383e1d53"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-09 11:20:37",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "LakiLu",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "3",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-09 11:21:33",
+    "Typ": "Kościana Skrzynia",
+    "Nadawca": "YUSUF",
+    "Źródło": "Krypta 25 poziomu",
+    "Punkty": "4",
+    "Count": "1",
+    "PlayerKey": "6b2f01f15a27ca48ece5"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-09 11:21:52",
+    "Typ": "Skrzynia Warsztatu Gnomów",
+    "Nadawca": "YUSUF",
+    "Źródło": "Krypta 25 poziomu",
+    "Punkty": "4",
+    "Count": "1",
+    "PlayerKey": "6b2f01f15a27ca48ece5"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-09 11:22:14",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "LakiLu",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "2",
+    "PlayerKey": "0dc31a9c73dcd599c691"
   }
 ]

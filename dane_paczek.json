@@ -385908,5 +385908,65 @@
     "Punkty": "130",
     "Count": "1",
     "PlayerKey": "4c47c94a5fcdc29aa183"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-09 07:37:55",
+    "Typ": "Skrzynia Skorpiona",
+    "Nadawca": "KRZYS",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "4c47c94a5fcdc29aa183"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-09 07:38:29",
+    "Typ": "Skrzynia Minotaura",
+    "Nadawca": "KRZYS",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "4c47c94a5fcdc29aa183"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-09 07:38:42",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "TURAN",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "2",
+    "PlayerKey": "e4575613025a92cba1d8"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-09 07:39:08",
+    "Typ": "Skrzynia Przeklętych",
+    "Nadawca": "KRZYS",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "4c47c94a5fcdc29aa183"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-09 07:39:48",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "TURAN",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "2",
+    "PlayerKey": "e4575613025a92cba1d8"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-09 07:40:06",
+    "Typ": "Skrzynia Arachne",
+    "Nadawca": "YUSUF",
+    "Źródło": "Epicki oddział Roju Arachne",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "6b2f01f15a27ca48ece5"
   }
 ]

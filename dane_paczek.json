@@ -386208,5 +386208,25 @@
     "Punkty": "0",
     "Count": "1",
     "PlayerKey": "6b2f01f15a27ca48ece5"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-09 07:54:40",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "Mariano244",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "3",
+    "PlayerKey": "1da51b68f42324d68739"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-09 07:58:42",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "TURAN",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "2",
+    "PlayerKey": "e4575613025a92cba1d8"
   }
 ]

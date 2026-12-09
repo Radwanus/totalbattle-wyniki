@@ -390078,5 +390078,65 @@
     "Punkty": "80",
     "Count": "1",
     "PlayerKey": "42a0ad71f882eb9b89d0"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-09 10:49:29",
+    "Typ": "Skrzynia Z Białego Drewna",
+    "Nadawca": "LasTRomanCe",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "a5139fc7fa929a830f51"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-09 10:50:12",
+    "Typ": "Skrzynia Z Trillium",
+    "Nadawca": "LasTRomanCe",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "a5139fc7fa929a830f51"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-09 10:50:25",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "NoName",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "9f4d3a2c4be744f7dbdb"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-09 10:51:04",
+    "Typ": "Skrzynia Barbarzyńców",
+    "Nadawca": "LasTRomanCe",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "a5139fc7fa929a830f51"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-09 10:51:38",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "NoName",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "9f4d3a2c4be744f7dbdb"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-09 10:52:36",
+    "Typ": "Skrzynia Starożytnego Bastionu",
+    "Nadawca": "LasTRomanCe",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "a5139fc7fa929a830f51"
   }
 ]

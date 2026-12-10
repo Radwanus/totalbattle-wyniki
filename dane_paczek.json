@@ -414078,5 +414078,35 @@
     "Punkty": "0",
     "Count": "1",
     "PlayerKey": "24738c8bece50b3182c0"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 01:46:44",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "MnA",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "3",
+    "PlayerKey": "fb1c981a98da28792d33"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 01:46:57",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "Becia",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "24738c8bece50b3182c0"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 01:46:59",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "KAZ",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "3",
+    "PlayerKey": "42a0ad71f882eb9b89d0"
   }
 ]

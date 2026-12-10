@@ -413868,5 +413868,45 @@
     "Punkty": "0",
     "Count": "3",
     "PlayerKey": "c19b743b1d635c8c7300"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 01:23:55",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "Naru",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "c19b743b1d635c8c7300"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 01:26:01",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "RAAD",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "3",
+    "PlayerKey": "08d3bb14bb9f09d12075"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 01:26:27",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "MnA",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "2",
+    "PlayerKey": "fb1c981a98da28792d33"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 01:26:44",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "RAAD",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "5",
+    "PlayerKey": "08d3bb14bb9f09d12075"
   }
 ]

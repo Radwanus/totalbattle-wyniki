@@ -413738,5 +413738,65 @@
     "Punkty": "0",
     "Count": "1",
     "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 00:56:47",
+    "Typ": "Skrzynia Harpii",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 00:57:31",
+    "Typ": "Skrzynia Harpii",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 00:58:02",
+    "Typ": "Porzucona Skrzynia",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 00:58:41",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "Domino",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "5",
+    "PlayerKey": "a4d9cc04ceaa47510b5e"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 00:58:42",
+    "Typ": "Skrzynia Kapłana",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 00:58:43",
+    "Typ": "Szafirowa Skrzynia",
+    "Nadawca": "LakiLu",
+    "Źródło": "Skarbiec Starożytnych 45 poziomu",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
   }
 ]

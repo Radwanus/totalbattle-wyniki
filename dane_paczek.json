@@ -414428,5 +414428,55 @@
     "Punkty": "0",
     "Count": "6",
     "PlayerKey": "f11e94ab451a8ee02fae"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 05:40:05",
+    "Typ": "Skrzynia Kobry",
+    "Nadawca": "iRfan",
+    "Źródło": "Krypta 25 poziomu",
+    "Punkty": "4",
+    "Count": "1",
+    "PlayerKey": "e5bc7939193cf10888b3"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 05:40:35",
+    "Typ": "Skrzynia Barbarzyńców",
+    "Nadawca": "YUSUF",
+    "Źródło": "Krypta 25 poziomu",
+    "Punkty": "4",
+    "Count": "1",
+    "PlayerKey": "6b2f01f15a27ca48ece5"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 05:40:36",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "BART2O2PL",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "3",
+    "PlayerKey": "f11e94ab451a8ee02fae"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 05:41:04",
+    "Typ": "Piekielna Skrzynia",
+    "Nadawca": "YUSUF",
+    "Źródło": "Krypta 25 poziomu",
+    "Punkty": "4",
+    "Count": "1",
+    "PlayerKey": "6b2f01f15a27ca48ece5"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 05:41:55",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "BART2O2PL",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "3",
+    "PlayerKey": "f11e94ab451a8ee02fae"
   }
 ]

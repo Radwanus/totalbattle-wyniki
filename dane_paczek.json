@@ -414368,5 +414368,45 @@
     "Punkty": "0",
     "Count": "2",
     "PlayerKey": "0ac6b794e655966c923f"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 05:33:45",
+    "Typ": "Piaskowa Skrzynia",
+    "Nadawca": "TITAN",
+    "Źródło": "Krypta 25 poziomu",
+    "Punkty": "4",
+    "Count": "1",
+    "PlayerKey": "ac7bc5442e430e23b775"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 05:34:39",
+    "Typ": "Skrzynia Orków",
+    "Nadawca": "TITAN",
+    "Źródło": "Krypta 25 poziomu",
+    "Punkty": "4",
+    "Count": "1",
+    "PlayerKey": "ac7bc5442e430e23b775"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 05:35:30",
+    "Typ": "Piekielna Skrzynia",
+    "Nadawca": "TITAN",
+    "Źródło": "Krypta 25 poziomu",
+    "Punkty": "4",
+    "Count": "1",
+    "PlayerKey": "ac7bc5442e430e23b775"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 05:35:46",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "iRfan",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "2",
+    "PlayerKey": "e5bc7939193cf10888b3"
   }
 ]

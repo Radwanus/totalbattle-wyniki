@@ -414408,5 +414408,25 @@
     "Punkty": "0",
     "Count": "2",
     "PlayerKey": "e5bc7939193cf10888b3"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 05:36:49",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "iRfan",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "3",
+    "PlayerKey": "e5bc7939193cf10888b3"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 05:38:23",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "BART2O2PL",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "6",
+    "PlayerKey": "f11e94ab451a8ee02fae"
   }
 ]

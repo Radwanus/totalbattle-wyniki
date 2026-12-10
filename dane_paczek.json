@@ -415958,5 +415958,35 @@
     "Punkty": "4",
     "Count": "1",
     "PlayerKey": "a5139fc7fa929a830f51"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 07:35:42",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "Mr T R A P",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "2",
+    "PlayerKey": "2cf3a8ed585be212af23"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 07:36:19",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "Mr T R A P",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "3",
+    "PlayerKey": "2cf3a8ed585be212af23"
+  },
+  {
+    "Okres rozliczeniowy": "2026 29.11 - 13.12",
+    "Data": "2026-12-10 07:36:54",
+    "Typ": "Skrzynia Arkanów",
+    "Nadawca": "Mr T R A P",
+    "Źródło": "Wydarzenie Mroczne Omeny",
+    "Punkty": "0",
+    "Count": "2",
+    "PlayerKey": "2cf3a8ed585be212af23"
   }
 ]

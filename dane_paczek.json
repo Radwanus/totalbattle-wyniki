@@ -1,725 +1,5 @@
 [
   {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:41:40",
-    "Typ": "Pleciona Skrzynia",
-    "Nadawca": "Rafi",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "81c34c9290ef01018d2e"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:41:46",
-    "Typ": "Skrzynia Minotaura",
-    "Nadawca": "PUREC",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "aaed1d7d5f289df49f4e"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:41:54",
-    "Typ": "Starożytna Skrzynia Wojownika",
-    "Nadawca": "JAGER",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "78a3a56d55444c5212ea"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:42:05",
-    "Typ": "Skrzynia Starożytnego Bastionu",
-    "Nadawca": "Rafi",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "81c34c9290ef01018d2e"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:42:13",
-    "Typ": "Skrzynia Minotaura",
-    "Nadawca": "PUREC",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "aaed1d7d5f289df49f4e"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:42:23",
-    "Typ": "Porzucona Skrzynia",
-    "Nadawca": "PUREC",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "aaed1d7d5f289df49f4e"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:42:32",
-    "Typ": "Skrzynia Minotaura",
-    "Nadawca": "PUREC",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "aaed1d7d5f289df49f4e"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:42:44",
-    "Typ": "Starożytna Skrzynia Wojownika",
-    "Nadawca": "JAGER",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "78a3a56d55444c5212ea"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:42:52",
-    "Typ": "Skrzynia Kapłana",
-    "Nadawca": "Rafi",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "81c34c9290ef01018d2e"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:43:09",
-    "Typ": "Skrzynia Minotaura",
-    "Nadawca": "Rafi",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "81c34c9290ef01018d2e"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:43:24",
-    "Typ": "Porzucona Skrzynia",
-    "Nadawca": "JAGER",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "78a3a56d55444c5212ea"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:43:41",
-    "Typ": "Kobaltowa Skrzynia",
-    "Nadawca": "Rafi",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "81c34c9290ef01018d2e"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:44:07",
-    "Typ": "Skrzynia Miasta Cieni",
-    "Nadawca": "Max72",
-    "Źródło": "Miasto Cieni",
-    "Punkty": "0",
-    "Count": "4",
-    "PlayerKey": "636bce343193dbfb545b"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:44:11",
-    "Typ": "Żółwia Skrzynia",
-    "Nadawca": "JAGER",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "78a3a56d55444c5212ea"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:44:54",
-    "Typ": "Skrzynia Skarabeusza",
-    "Nadawca": "JAGER",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "78a3a56d55444c5212ea"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:45:15",
-    "Typ": "Skrzynia Harpii",
-    "Nadawca": "PUREC",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "aaed1d7d5f289df49f4e"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:45:29",
-    "Typ": "Pleciona Skrzynia",
-    "Nadawca": "JAGER",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "78a3a56d55444c5212ea"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:45:33",
-    "Typ": "Skrzynia Starożytnego Bastionu",
-    "Nadawca": "PUREC",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "aaed1d7d5f289df49f4e"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:45:44",
-    "Typ": "Skrzynia Domu Grozy",
-    "Nadawca": "PUREC",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "aaed1d7d5f289df49f4e"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:45:56",
-    "Typ": "Skrzynia Miasta Cieni",
-    "Nadawca": "Nerdailas",
-    "Źródło": "Miasto Cieni",
-    "Punkty": "0",
-    "Count": "3",
-    "PlayerKey": "cb920a76b7f747a54aff"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:45:56",
-    "Typ": "Skrzynia Skarabeusza",
-    "Nadawca": "PUREC",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "aaed1d7d5f289df49f4e"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:46:01",
-    "Typ": "Starożytna Skrzynia Wojownika",
-    "Nadawca": "JAGER",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "78a3a56d55444c5212ea"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:46:16",
-    "Typ": "Starożytna Skrzynia Wojownika",
-    "Nadawca": "PUREC",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "aaed1d7d5f289df49f4e"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:46:34",
-    "Typ": "Skrzynia Skarabeusza",
-    "Nadawca": "JAGER",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "78a3a56d55444c5212ea"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:46:41",
-    "Typ": "Skrzynia Miasta Cieni",
-    "Nadawca": "RaFSaN RaFi",
-    "Źródło": "Miasto Cieni",
-    "Punkty": "0",
-    "Count": "2",
-    "PlayerKey": "c101c6308abfb10e36ef"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:47:06",
-    "Typ": "Skrzynia Skorpiona",
-    "Nadawca": "JAGER",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "78a3a56d55444c5212ea"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:47:38",
-    "Typ": "Skrzynia Skorpiona",
-    "Nadawca": "JAGER",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "78a3a56d55444c5212ea"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:48:11",
-    "Typ": "Skrzynia Miasta Cieni",
-    "Nadawca": "Max72",
-    "Źródło": "Miasto Cieni",
-    "Punkty": "0",
-    "Count": "4",
-    "PlayerKey": "636bce343193dbfb545b"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:48:12",
-    "Typ": "Skrzynia Z Białego Drewna",
-    "Nadawca": "JAGER",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "78a3a56d55444c5212ea"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:48:13",
-    "Typ": "Skrzynia Miasta Cieni",
-    "Nadawca": "Mario",
-    "Źródło": "Miasto Cieni",
-    "Punkty": "0",
-    "Count": "1",
-    "PlayerKey": "03547e958de090bf525f"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:48:53",
-    "Typ": "Skrzynia Kapłana",
-    "Nadawca": "JAGER",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "78a3a56d55444c5212ea"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:49:14",
-    "Typ": "Skrzynia Miasta Cieni",
-    "Nadawca": "Ildanen",
-    "Źródło": "Miasto Cieni",
-    "Punkty": "0",
-    "Count": "2",
-    "PlayerKey": "865e1ddb9398b80fcfee"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:49:19",
-    "Typ": "Skrzynia Miasta Cieni",
-    "Nadawca": "Jarek",
-    "Źródło": "Miasto Cieni",
-    "Punkty": "0",
-    "Count": "4",
-    "PlayerKey": "fbf719b1f0b7b8376476"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:49:31",
-    "Typ": "Skrzynia Kapłana",
-    "Nadawca": "JAGER",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "78a3a56d55444c5212ea"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:49:34",
-    "Typ": "Skrzynia Miasta Cieni",
-    "Nadawca": "Domino",
-    "Źródło": "Miasto Cieni",
-    "Punkty": "0",
-    "Count": "3",
-    "PlayerKey": "a4d9cc04ceaa47510b5e"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:50:04",
-    "Typ": "Skrzynia Kapłana",
-    "Nadawca": "JAGER",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "78a3a56d55444c5212ea"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:50:31",
-    "Typ": "Skrzynia Skorpiona",
-    "Nadawca": "JAGER",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "78a3a56d55444c5212ea"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:52:15",
-    "Typ": "Skrzynia Miasta Cieni",
-    "Nadawca": "Arek",
-    "Źródło": "Miasto Cieni",
-    "Punkty": "0",
-    "Count": "4",
-    "PlayerKey": "394e8b5667748eb6bfd3"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:53:17",
-    "Typ": "Skrzynia Przeklętych",
-    "Nadawca": "Ildanen",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "865e1ddb9398b80fcfee"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:53:37",
-    "Typ": "Kobaltowa Skrzynia",
-    "Nadawca": "Ildanen",
-    "Źródło": "Epicka krypta 30 poziomu",
-    "Punkty": "100",
-    "Count": "1",
-    "PlayerKey": "865e1ddb9398b80fcfee"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:54:05",
-    "Typ": "Skrzynia Minotaura",
-    "Nadawca": "Ildanen",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "865e1ddb9398b80fcfee"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:54:24",
-    "Typ": "Skrzynia Minotaura",
-    "Nadawca": "Ildanen",
-    "Źródło": "Epicka krypta 30 poziomu",
-    "Punkty": "100",
-    "Count": "1",
-    "PlayerKey": "865e1ddb9398b80fcfee"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:54:29",
-    "Typ": "Skrzynia Miasta Cieni",
-    "Nadawca": "Mario",
-    "Źródło": "Miasto Cieni",
-    "Punkty": "0",
-    "Count": "1",
-    "PlayerKey": "03547e958de090bf525f"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:54:43",
-    "Typ": "Skrzynia Miasta Cieni",
-    "Nadawca": "Jarek",
-    "Źródło": "Miasto Cieni",
-    "Punkty": "0",
-    "Count": "4",
-    "PlayerKey": "fbf719b1f0b7b8376476"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:54:44",
-    "Typ": "Skrzynia Przeklętych",
-    "Nadawca": "Ildanen",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "865e1ddb9398b80fcfee"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:55:12",
-    "Typ": "Skrzynia Przeklętych",
-    "Nadawca": "Ildanen",
-    "Źródło": "Epicka krypta 30 poziomu",
-    "Punkty": "100",
-    "Count": "1",
-    "PlayerKey": "865e1ddb9398b80fcfee"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:55:23",
-    "Typ": "Skrzynia Miasta Cieni",
-    "Nadawca": "Mario",
-    "Źródło": "Miasto Cieni",
-    "Punkty": "0",
-    "Count": "1",
-    "PlayerKey": "03547e958de090bf525f"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:55:40",
-    "Typ": "Skrzynia Miasta Cieni",
-    "Nadawca": "Jarek",
-    "Źródło": "Miasto Cieni",
-    "Punkty": "0",
-    "Count": "4",
-    "PlayerKey": "fbf719b1f0b7b8376476"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:55:42",
-    "Typ": "Skrzynia Harpii",
-    "Nadawca": "Ildanen",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "865e1ddb9398b80fcfee"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:55:55",
-    "Typ": "Skrzynia Miasta Cieni",
-    "Nadawca": "Mario",
-    "Źródło": "Miasto Cieni",
-    "Punkty": "0",
-    "Count": "1",
-    "PlayerKey": "03547e958de090bf525f"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:55:55",
-    "Typ": "Skrzynia Z Białego Drewna",
-    "Nadawca": "Ildanen",
-    "Źródło": "Epicka krypta 30 poziomu",
-    "Punkty": "100",
-    "Count": "1",
-    "PlayerKey": "865e1ddb9398b80fcfee"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:56:36",
-    "Typ": "Skrzynia Miasta Cieni",
-    "Nadawca": "Domino",
-    "Źródło": "Miasto Cieni",
-    "Punkty": "0",
-    "Count": "4",
-    "PlayerKey": "a4d9cc04ceaa47510b5e"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:56:42",
-    "Typ": "Skrzynia Miasta Cieni",
-    "Nadawca": "Max72",
-    "Źródło": "Miasto Cieni",
-    "Punkty": "0",
-    "Count": "5",
-    "PlayerKey": "636bce343193dbfb545b"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:56:45",
-    "Typ": "Skrzynia Przeklętych",
-    "Nadawca": "Ildanen",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "865e1ddb9398b80fcfee"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:56:52",
-    "Typ": "Skrzynia Miasta Cieni",
-    "Nadawca": "Jarek",
-    "Źródło": "Miasto Cieni",
-    "Punkty": "0",
-    "Count": "1",
-    "PlayerKey": "fbf719b1f0b7b8376476"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:56:57",
-    "Typ": "Kobaltowa Skrzynia",
-    "Nadawca": "Ildanen",
-    "Źródło": "Epicka krypta 30 poziomu",
-    "Punkty": "100",
-    "Count": "1",
-    "PlayerKey": "865e1ddb9398b80fcfee"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:57:36",
-    "Typ": "Skrzynia Kapłana",
-    "Nadawca": "Ildanen",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "865e1ddb9398b80fcfee"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:57:40",
-    "Typ": "Pleciona Skrzynia",
-    "Nadawca": "Rafi",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "81c34c9290ef01018d2e"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:57:50",
-    "Typ": "Kobaltowa Skrzynia",
-    "Nadawca": "Rafi",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "81c34c9290ef01018d2e"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:57:54",
-    "Typ": "Starożytna Skrzynia Wojownika",
-    "Nadawca": "Ildanen",
-    "Źródło": "Epicka krypta 30 poziomu",
-    "Punkty": "100",
-    "Count": "1",
-    "PlayerKey": "865e1ddb9398b80fcfee"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:58:19",
-    "Typ": "Skrzynia Starożytnego Bastionu",
-    "Nadawca": "Rafi",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "81c34c9290ef01018d2e"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:58:28",
-    "Typ": "Skrzynia Z Trillium",
-    "Nadawca": "Rafi",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "81c34c9290ef01018d2e"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:58:32",
-    "Typ": "Skrzynia Z Tytanowej Stali",
-    "Nadawca": "Ildanen",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "865e1ddb9398b80fcfee"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:58:38",
-    "Typ": "Skrzynia Miasta Cieni",
-    "Nadawca": "PUREC",
-    "Źródło": "Miasto Cieni",
-    "Punkty": "0",
-    "Count": "3",
-    "PlayerKey": "aaed1d7d5f289df49f4e"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:58:49",
-    "Typ": "Żółwia Skrzynia",
-    "Nadawca": "Ildanen",
-    "Źródło": "Epicka krypta 30 poziomu",
-    "Punkty": "100",
-    "Count": "1",
-    "PlayerKey": "865e1ddb9398b80fcfee"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:58:58",
-    "Typ": "Skrzynia Domu Grozy",
-    "Nadawca": "Rafi",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "81c34c9290ef01018d2e"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:59:07",
-    "Typ": "Skrzynia Starożytnego Bastionu",
-    "Nadawca": "Rafi",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "81c34c9290ef01018d2e"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:59:31",
-    "Typ": "Skrzynia Miasta Cieni",
-    "Nadawca": "Mario",
-    "Źródło": "Miasto Cieni",
-    "Punkty": "0",
-    "Count": "1",
-    "PlayerKey": "03547e958de090bf525f"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:59:39",
-    "Typ": "Skrzynia Z Białego Drewna",
-    "Nadawca": "Ildanen",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "865e1ddb9398b80fcfee"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:59:41",
-    "Typ": "Pleciona Skrzynia",
-    "Nadawca": "Rafi",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "81c34c9290ef01018d2e"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:59:48",
-    "Typ": "Skrzynia Z Trillium",
-    "Nadawca": "Ildanen",
-    "Źródło": "Epicka krypta 30 poziomu",
-    "Punkty": "100",
-    "Count": "1",
-    "PlayerKey": "865e1ddb9398b80fcfee"
-  },
-  {
-    "Okres rozliczeniowy": "2026 29.11 - 13.12",
-    "Data": "2026-12-13 17:59:56",
-    "Typ": "Porzucona Skrzynia",
-    "Nadawca": "Rafi",
-    "Źródło": "Epicka krypta 35 poziomu",
-    "Punkty": "130",
-    "Count": "1",
-    "PlayerKey": "81c34c9290ef01018d2e"
-  },
-  {
     "Okres rozliczeniowy": "2026 13.12 - 27.12",
     "Data": "2026-12-13 18:00:36",
     "Typ": "Skrzynia Starożytnego Bastionu",
@@ -1918,5 +1198,3005 @@
     "Punkty": "0",
     "Count": "1",
     "PlayerKey": "baf1c355de741c49d337"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:30:16",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Nerdailas",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "cb920a76b7f747a54aff"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:32:30",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Vojora",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "baf1c355de741c49d337"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:32:31",
+    "Typ": "Skrzynia Skarabeusza",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:32:32",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Nerdailas",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "cb920a76b7f747a54aff"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:33:05",
+    "Typ": "Skrzynia Starożytnego Bastionu",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:33:21",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Vojora",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "baf1c355de741c49d337"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:33:22",
+    "Typ": "Skrzynia Skarabeusza",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:33:41",
+    "Typ": "Skrzynia Starożytnego Bastionu",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:34:11",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Vojora",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "baf1c355de741c49d337"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:34:11",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Nerdailas",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "cb920a76b7f747a54aff"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:34:15",
+    "Typ": "Skrzynia Skarabeusza",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:34:34",
+    "Typ": "Skrzynia Starożytnego Bastionu",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:34:34",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Vojora",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "baf1c355de741c49d337"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:34:46",
+    "Typ": "Skrzynia Z Tytanowej Stali",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:35:12",
+    "Typ": "Skrzynia Minotaura",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:35:22",
+    "Typ": "Starożytna Skrzynia Wojownika",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:35:48",
+    "Typ": "Skrzynia Starożytnego Bastionu",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:36:03",
+    "Typ": "Pleciona Skrzynia",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:36:27",
+    "Typ": "Skrzynia Skorpiona",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:37:10",
+    "Typ": "Starożytna Skrzynia Wojownika",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:37:25",
+    "Typ": "Skrzynia Starożytnego Bastionu",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:37:35",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Vojora",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "baf1c355de741c49d337"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:37:48",
+    "Typ": "Skrzynia Domu Grozy",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:38:23",
+    "Typ": "Żółwia Skrzynia",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:38:34",
+    "Typ": "Skrzynia Minotaura",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:39:11",
+    "Typ": "Skrzynia Starożytnego Bastionu",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:39:22",
+    "Typ": "Skrzynia Przeklętych",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:39:59",
+    "Typ": "Porzucona Skrzynia",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:40:08",
+    "Typ": "Skrzynia Domu Grozy",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:40:39",
+    "Typ": "Skrzynia Z Tytanowej Stali",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:40:49",
+    "Typ": "Skrzynia Skorpiona",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:41:17",
+    "Typ": "Żółwia Skrzynia",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:41:29",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Vojora",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "baf1c355de741c49d337"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:41:35",
+    "Typ": "Skrzynia Starożytnego Bastionu",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:42:02",
+    "Typ": "Kobaltowa Skrzynia",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:42:08",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Jarek",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "3",
+    "PlayerKey": "fbf719b1f0b7b8376476"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:42:23",
+    "Typ": "Porzucona Skrzynia",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:42:43",
+    "Typ": "Porzucona Skrzynia",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:42:59",
+    "Typ": "Skrzynia Minotaura",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:43:25",
+    "Typ": "Skrzynia Skorpiona",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:43:36",
+    "Typ": "Pleciona Skrzynia",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:44:04",
+    "Typ": "Skrzynia Przeklętych",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:44:19",
+    "Typ": "Porzucona Skrzynia",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:44:45",
+    "Typ": "Starożytna Skrzynia Wojownika",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:45:05",
+    "Typ": "Skrzynia Starożytnego Bastionu",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:45:28",
+    "Typ": "Skrzynia Domu Grozy",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:45:44",
+    "Typ": "Żółwia Skrzynia",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:45:46",
+    "Typ": "Pleciona Skrzynia",
+    "Nadawca": "Tanguero",
+    "Źródło": "Epicka krypta 30 poziomu",
+    "Punkty": "100",
+    "Count": "1",
+    "PlayerKey": "10622bc52cb45ef5d46c"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:46:09",
+    "Typ": "Żółwia Skrzynia",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:46:25",
+    "Typ": "Skrzynia Z Trillium",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:46:31",
+    "Typ": "Skrzynia Kapłana",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:46:35",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Jarek",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "2",
+    "PlayerKey": "fbf719b1f0b7b8376476"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:46:43",
+    "Typ": "Skrzynia Z Tytanowej Stali",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:46:57",
+    "Typ": "Pleciona Skrzynia",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:46:59",
+    "Typ": "Runiczna Skrzynia",
+    "Nadawca": "LakiLu",
+    "Źródło": "Runiczny oddział napaści 40–44 poz.",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:47:09",
+    "Typ": "Skrzynia Starożytnego Bastionu",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:47:28",
+    "Typ": "Skrzynia Z Trillium",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:47:40",
+    "Typ": "Skrzynia Harpii",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:48:09",
+    "Typ": "Żółwia Skrzynia",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:48:18",
+    "Typ": "Skrzynia Harpii",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:48:26",
+    "Typ": "Porzucona Skrzynia",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:48:54",
+    "Typ": "Kobaltowa Skrzynia",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:48:56",
+    "Typ": "Skrzynia Z Trillium",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:49:00",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Tanguero",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "10622bc52cb45ef5d46c"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:49:15",
+    "Typ": "Skrzynia Przeklętych",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:49:22",
+    "Typ": "Skrzynia Skarabeusza",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:49:35",
+    "Typ": "Skrzynia Harpii",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:49:56",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Tanguero",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "10622bc52cb45ef5d46c"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:49:58",
+    "Typ": "Runiczna Skrzynia",
+    "Nadawca": "LakiLu",
+    "Źródło": "Runiczny oddział napaści 45 poz.",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:50:02",
+    "Typ": "Skrzynia Z Białego Drewna",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:50:10",
+    "Typ": "Pleciona Skrzynia",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:50:17",
+    "Typ": "Żółwia Skrzynia",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:50:31",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Tanguero",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "10622bc52cb45ef5d46c"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:50:37",
+    "Typ": "Porzucona Skrzynia",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:50:40",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Jarek",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "fbf719b1f0b7b8376476"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:50:42",
+    "Typ": "Skrzynia Z Tytanowej Stali",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:50:53",
+    "Typ": "Żółwia Skrzynia",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:51:18",
+    "Typ": "Pleciona Skrzynia",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:51:39",
+    "Typ": "Skrzynia Kapłana",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:52:12",
+    "Typ": "Skrzynia Skorpiona",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:52:16",
+    "Typ": "Skrzynia Barbarzyńców",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:52:30",
+    "Typ": "Porzucona Skrzynia",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:52:55",
+    "Typ": "Skrzynia Starożytnego Bastionu",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:52:57",
+    "Typ": "Skrzynia Z Tytanowej Stali",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:53:06",
+    "Typ": "Runiczna Skrzynia",
+    "Nadawca": "LakiLu",
+    "Źródło": "Runiczny oddział napaści 45 poz.",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:53:12",
+    "Typ": "Pleciona Skrzynia",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:53:41",
+    "Typ": "Skrzynia Domu Grozy",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:53:50",
+    "Typ": "Skrzynia Harpii",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:54:06",
+    "Typ": "Skrzynia Kapłana",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:54:30",
+    "Typ": "Skrzynia Przeklętych",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:54:36",
+    "Typ": "Kobaltowa Skrzynia",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:54:39",
+    "Typ": "Skrzynia Skarabeusza",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:54:51",
+    "Typ": "Skrzynia Barbarzyńców",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:55:05",
+    "Typ": "Skrzynia Starożytnego Bastionu",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:55:08",
+    "Typ": "Pleciona Skrzynia",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:55:19",
+    "Typ": "Skrzynia Z Trillium",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:55:23",
+    "Typ": "Skrzynia Harpii",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:55:40",
+    "Typ": "Skrzynia Barbarzyńców",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:55:43",
+    "Typ": "Skrzynia Minotaura",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:55:52",
+    "Typ": "Runiczna Skrzynia",
+    "Nadawca": "LakiLu",
+    "Źródło": "Runiczny oddział napaści 45 poz.",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:56:01",
+    "Typ": "Skrzynia Harpii",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:56:03",
+    "Typ": "Porzucona Skrzynia",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:56:07",
+    "Typ": "Skrzynia Z Trillium",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:56:26",
+    "Typ": "Żółwia Skrzynia",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:56:28",
+    "Typ": "Pleciona Skrzynia",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:56:43",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Karolek",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "89abaf01d0870e8d1ebf"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:57:13",
+    "Typ": "Skrzynia Z Trillium",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:57:14",
+    "Typ": "Skrzynia Kapłana",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:57:18",
+    "Typ": "Skrzynia Starożytnego Bastionu",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:57:34",
+    "Typ": "Porzucona Skrzynia",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:57:38",
+    "Typ": "Żółwia Skrzynia",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:58:02",
+    "Typ": "Skrzynia Z Trillium",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:58:06",
+    "Typ": "Skrzynia Starożytnego Bastionu",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:58:27",
+    "Typ": "Skrzynia Przeklętych",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:58:28",
+    "Typ": "Skrzynia Z Tytanowej Stali",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:58:31",
+    "Typ": "Skrzynia Z Trillium",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:58:46",
+    "Typ": "Runiczna Skrzynia",
+    "Nadawca": "MnA",
+    "Źródło": "Runiczny oddział napaści 45 poz.",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "fb1c981a98da28792d33"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:58:55",
+    "Typ": "Porzucona Skrzynia",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:59:08",
+    "Typ": "Kobaltowa Skrzynia",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:59:10",
+    "Typ": "Skrzynia Z Białego Drewna",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:59:14",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Jarek",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "fbf719b1f0b7b8376476"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:59:20",
+    "Typ": "Skrzynia Barbarzyńców",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:59:24",
+    "Typ": "Skrzynia Barbarzyńców",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:59:36",
+    "Typ": "Skrzynia Domu Grozy",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:59:48",
+    "Typ": "Skrzynia Przeklętych",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:59:59",
+    "Typ": "Skrzynia Harpii",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 19:59:59",
+    "Typ": "Skrzynia Starożytnego Bastionu",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:00:13",
+    "Typ": "Kobaltowa Skrzynia",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:00:15",
+    "Typ": "Skrzynia Barbarzyńców",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:00:45",
+    "Typ": "Skrzynia Z Tytanowej Stali",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:01:00",
+    "Typ": "Skrzynia Z Tytanowej Stali",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:01:07",
+    "Typ": "Skrzynia Przeklętych",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:01:15",
+    "Typ": "Skrzynia Skorpiona",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:01:48",
+    "Typ": "Kobaltowa Skrzynia",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:01:48",
+    "Typ": "Skrzynia Skarabeusza",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:02:38",
+    "Typ": "Skrzynia Z Białego Drewna",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:02:54",
+    "Typ": "Skrzynia Skorpiona",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:03:42",
+    "Typ": "Skrzynia Z Białego Drewna",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:03:44",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:04:12",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Jarek",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "fbf719b1f0b7b8376476"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:04:18",
+    "Typ": "Skrzynia Barbarzyńców",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:04:23",
+    "Typ": "Skrzynia Skarabeusza",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:04:27",
+    "Typ": "Skrzynia Z Trillium",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:04:53",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Tanguero",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "2",
+    "PlayerKey": "10622bc52cb45ef5d46c"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:04:54",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Jarek",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "3",
+    "PlayerKey": "fbf719b1f0b7b8376476"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:06:17",
+    "Typ": "Żółwia Skrzynia",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:06:18",
+    "Typ": "Porzucona Skrzynia",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:07:00",
+    "Typ": "Skrzynia Starożytnego Bastionu",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:07:04",
+    "Typ": "Skrzynia Skarabeusza",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:07:12",
+    "Typ": "Pleciona Skrzynia",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:07:19",
+    "Typ": "Runiczna Skrzynia",
+    "Nadawca": "MnA",
+    "Źródło": "Runiczny oddział napaści 45 poz.",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "fb1c981a98da28792d33"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:07:38",
+    "Typ": "Skrzynia Skorpiona",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:07:44",
+    "Typ": "Skrzynia Kapłana",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:08:00",
+    "Typ": "Skrzynia Minotaura",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:08:15",
+    "Typ": "Skrzynia Starożytnego Bastionu",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:08:36",
+    "Typ": "Skrzynia Skarabeusza",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:08:39",
+    "Typ": "Porzucona Skrzynia",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:08:57",
+    "Typ": "Skrzynia Minotaura",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:09:09",
+    "Typ": "Skrzynia Domu Grozy",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:09:17",
+    "Typ": "Skrzynia Kapłana",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:09:34",
+    "Typ": "Skrzynia Z Tytanowej Stali",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:09:56",
+    "Typ": "Skrzynia Minotaura",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:10:09",
+    "Typ": "Żółwia Skrzynia",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:10:29",
+    "Typ": "Skrzynia Z Trillium",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:10:51",
+    "Typ": "Skrzynia Minotaura",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:11:04",
+    "Typ": "Skrzynia Harpii",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:11:31",
+    "Typ": "Żółwia Skrzynia",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:11:48",
+    "Typ": "Skrzynia Skarabeusza",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:12:05",
+    "Typ": "Pleciona Skrzynia",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:12:46",
+    "Typ": "Skrzynia Harpii",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:12:46",
+    "Typ": "Skrzynia Harpii",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:13:35",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Jarek",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "fbf719b1f0b7b8376476"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:13:42",
+    "Typ": "Skrzynia Przeklętych",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:13:44",
+    "Typ": "Skrzynia Barbarzyńców",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:14:29",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "2",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:14:31",
+    "Typ": "Skrzynia Barbarzyńców",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:14:33",
+    "Typ": "Skrzynia Kapłana",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:15:23",
+    "Typ": "Skrzynia Z Białego Drewna",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:15:23",
+    "Typ": "Skrzynia Skarabeusza",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:15:50",
+    "Typ": "Żółwia Skrzynia",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:16:06",
+    "Typ": "Skrzynia Z Trillium",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:16:13",
+    "Typ": "Skrzynia Harpii",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:16:13",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:16:34",
+    "Typ": "Żółwia Skrzynia",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:16:47",
+    "Typ": "Skrzynia Skarabeusza",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:16:49",
+    "Typ": "Skrzynia Z Białego Drewna",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:16:52",
+    "Typ": "Skrzynia Starożytnego Bastionu",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:17:22",
+    "Typ": "Skrzynia Kapłana",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:17:37",
+    "Typ": "Skrzynia Z Tytanowej Stali",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:17:37",
+    "Typ": "Skrzynia Harpii",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:18:17",
+    "Typ": "Skrzynia Z Trillium",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:18:21",
+    "Typ": "Skrzynia Skarabeusza",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:18:25",
+    "Typ": "Skrzynia Przeklętych",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:18:26",
+    "Typ": "Skrzynia Domu Grozy",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:18:45",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Jarek",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "3",
+    "PlayerKey": "fbf719b1f0b7b8376476"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:19:03",
+    "Typ": "Skrzynia Z Tytanowej Stali",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:19:04",
+    "Typ": "Skrzynia Barbarzyńców",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:19:49",
+    "Typ": "Porzucona Skrzynia",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:19:51",
+    "Typ": "Runiczna Skrzynia",
+    "Nadawca": "Giga",
+    "Źródło": "Runiczny oddział napaści 45 poz.",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "f732ba9b85bd99dda9f0"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:19:52",
+    "Typ": "Skrzynia Przeklętych",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:20:39",
+    "Typ": "Skrzynia Z Białego Drewna",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:20:40",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:20:48",
+    "Typ": "Skrzynia Minotaura",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:21:22",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Zioło",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "4df01774ba542ec518dd"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:21:30",
+    "Typ": "Skrzynia Harpii",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:21:36",
+    "Typ": "Skrzynia Starożytnego Bastionu",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:21:49",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Zioło",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "4df01774ba542ec518dd"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:22:16",
+    "Typ": "Skrzynia Kapłana",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:22:31",
+    "Typ": "Skrzynia Domu Grozy",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:22:39",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Zioło",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "4df01774ba542ec518dd"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:22:47",
+    "Typ": "Skrzynia Domu Grozy",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:22:50",
+    "Typ": "Skrzynia Kapłana",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:23:05",
+    "Typ": "Skrzynia Barbarzyńców",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:23:07",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:23:13",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Zioło",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "4df01774ba542ec518dd"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:23:19",
+    "Typ": "Żółwia Skrzynia",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:23:29",
+    "Typ": "Skrzynia Harpii",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:23:39",
+    "Typ": "Rzadka Smocza Skrzynia",
+    "Nadawca": "Hypnotic",
+    "Źródło": "Rzadka krypta 30 poziomu",
+    "Punkty": "90",
+    "Count": "1",
+    "PlayerKey": "d2b094338c6d92968bf3"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:23:41",
+    "Typ": "Skrzynia Przeklętych",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:23:46",
+    "Typ": "Skrzynia Skarabeusza",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:24:05",
+    "Typ": "Skrzynia Skorpiona",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:24:07",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Zioło",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "4df01774ba542ec518dd"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:24:15",
+    "Typ": "Rzadka Smocza Skrzynia",
+    "Nadawca": "Hypnotic",
+    "Źródło": "Rzadka krypta 30 poziomu",
+    "Punkty": "90",
+    "Count": "1",
+    "PlayerKey": "d2b094338c6d92968bf3"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:24:25",
+    "Typ": "Żółwia Skrzynia",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:24:28",
+    "Typ": "Skrzynia Starożytnego Bastionu",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:24:33",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Zioło",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "4df01774ba542ec518dd"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:24:51",
+    "Typ": "Rzadka Smocza Skrzynia",
+    "Nadawca": "Hypnotic",
+    "Źródło": "Rzadka krypta 30 poziomu",
+    "Punkty": "90",
+    "Count": "1",
+    "PlayerKey": "d2b094338c6d92968bf3"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:24:55",
+    "Typ": "Skrzynia Z Trillium",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:25:06",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Zioło",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "4df01774ba542ec518dd"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:25:14",
+    "Typ": "Porzucona Skrzynia",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:25:17",
+    "Typ": "Skrzynia Kapłana",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:25:27",
+    "Typ": "Skrzynia Barbarzyńców",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:25:31",
+    "Typ": "Skrzynia Minotaura",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:25:34",
+    "Typ": "Skrzynia Kapłana",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:26:01",
+    "Typ": "Skrzynia Harpii",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:26:02",
+    "Typ": "Skrzynia Przeklętych",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:26:06",
+    "Typ": "Skrzynia Minotaura",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:26:11",
+    "Typ": "Skrzynia Domu Grozy",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:26:15",
+    "Typ": "Pleciona Skrzynia",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:26:30",
+    "Typ": "Skrzynia Z Białego Drewna",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:26:37",
+    "Typ": "Rzadka Smocza Skrzynia",
+    "Nadawca": "Hypnotic",
+    "Źródło": "Rzadka krypta 30 poziomu",
+    "Punkty": "90",
+    "Count": "1",
+    "PlayerKey": "d2b094338c6d92968bf3"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:26:44",
+    "Typ": "Żółwia Skrzynia",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:26:48",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "MnA",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "fb1c981a98da28792d33"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:26:50",
+    "Typ": "Skrzynia Z Trillium",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:26:53",
+    "Typ": "Porzucona Skrzynia",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:27:02",
+    "Typ": "Skrzynia Z Białego Drewna",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:27:13",
+    "Typ": "Skrzynia Skarabeusza",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:27:26",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "MnA",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "fb1c981a98da28792d33"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:27:29",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Hypnotic",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "d2b094338c6d92968bf3"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:27:31",
+    "Typ": "Skrzynia Z Trillium",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:27:33",
+    "Typ": "Skrzynia Barbarzyńców",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:27:36",
+    "Typ": "Skrzynia Minotaura",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:27:49",
+    "Typ": "Skrzynia Barbarzyńców",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:28:07",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "MnA",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "fb1c981a98da28792d33"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:28:09",
+    "Typ": "Skrzynia Starożytnego Bastionu",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:28:10",
+    "Typ": "Żółwia Skrzynia",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:28:23",
+    "Typ": "Kobaltowa Skrzynia",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:28:32",
+    "Typ": "Pleciona Skrzynia",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:28:33",
+    "Typ": "Kobaltowa Skrzynia",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:28:37",
+    "Typ": "Rzadka Smocza Skrzynia",
+    "Nadawca": "Hypnotic",
+    "Źródło": "Rzadka krypta 30 poziomu",
+    "Punkty": "90",
+    "Count": "1",
+    "PlayerKey": "d2b094338c6d92968bf3"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:28:50",
+    "Typ": "Skrzynia Z Białego Drewna",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:28:52",
+    "Typ": "Skrzynia Z Trillium",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:29:00",
+    "Typ": "Pleciona Skrzynia",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:29:16",
+    "Typ": "Skrzynia Z Tytanowej Stali",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:29:23",
+    "Typ": "Skrzynia Skarabeusza",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:29:25",
+    "Typ": "Skrzynia Przeklętych",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:29:28",
+    "Typ": "Skrzynia Z Białego Drewna",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:29:44",
+    "Typ": "Skrzynia Domu Grozy",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:29:54",
+    "Typ": "Skrzynia Kapłana",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:30:12",
+    "Typ": "Skrzynia Z Tytanowej Stali",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:30:18",
+    "Typ": "Skrzynia Z Tytanowej Stali",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:30:22",
+    "Typ": "Skrzynia Z Trillium",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:30:34",
+    "Typ": "Skrzynia Z Białego Drewna",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:30:46",
+    "Typ": "Skrzynia Skarabeusza",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:30:51",
+    "Typ": "Skrzynia Z Tytanowej Stali",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:30:56",
+    "Typ": "Skrzynia Domu Grozy",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:31:01",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Mariano244",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "1da51b68f42324d68739"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:31:13",
+    "Typ": "Skrzynia Kapłana",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:31:30",
+    "Typ": "Skrzynia Przeklętych",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:31:33",
+    "Typ": "Porzucona Skrzynia",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:31:35",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Mariano244",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "2",
+    "PlayerKey": "1da51b68f42324d68739"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:31:41",
+    "Typ": "Rzadka Smocza Skrzynia",
+    "Nadawca": "Hypnotic",
+    "Źródło": "Rzadka krypta 30 poziomu",
+    "Punkty": "90",
+    "Count": "1",
+    "PlayerKey": "d2b094338c6d92968bf3"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:31:53",
+    "Typ": "Żółwia Skrzynia",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:31:54",
+    "Typ": "Starożytna Skrzynia Wojownika",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:31:55",
+    "Typ": "Skrzynia Starożytnego Bastionu",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:32:07",
+    "Typ": "Skrzynia Barbarzyńców",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:32:07",
+    "Typ": "Skrzynia Przeklętych",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:32:10",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "Mariano244",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "1da51b68f42324d68739"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:32:12",
+    "Typ": "Skrzynia Epickiego Potwora",
+    "Nadawca": "EeLL",
+    "Źródło": "Epicki oddział nieumarłych",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "a15b608703c3ba6fe2da"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:32:13",
+    "Typ": "Rzadka Smocza Skrzynia",
+    "Nadawca": "Hypnotic",
+    "Źródło": "Rzadka krypta 30 poziomu",
+    "Punkty": "90",
+    "Count": "1",
+    "PlayerKey": "d2b094338c6d92968bf3"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:32:34",
+    "Typ": "Starożytna Skrzynia Wojownika",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:32:47",
+    "Typ": "Starożytna Skrzynia Wojownika",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:32:47",
+    "Typ": "Skrzynia Domu Grozy",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:32:52",
+    "Typ": "Rzadka Smocza Skrzynia",
+    "Nadawca": "Hypnotic",
+    "Źródło": "Rzadka krypta 30 poziomu",
+    "Punkty": "90",
+    "Count": "1",
+    "PlayerKey": "d2b094338c6d92968bf3"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:33:13",
+    "Typ": "Pleciona Skrzynia",
+    "Nadawca": "Androzar",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3a4cb18a2d1a16c9c02b"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:33:18",
+    "Typ": "Skrzynia Minotaura",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:33:20",
+    "Typ": "Skrzynia Minotaura",
+    "Nadawca": "Aegnor",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:33:23",
+    "Typ": "Kobaltowa Skrzynia",
+    "Nadawca": "Osingmet",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:33:24",
+    "Typ": "Rzadka Smocza Skrzynia",
+    "Nadawca": "Hypnotic",
+    "Źródło": "Rzadka krypta 30 poziomu",
+    "Punkty": "90",
+    "Count": "1",
+    "PlayerKey": "d2b094338c6d92968bf3"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-13 20:33:30",
+    "Typ": "Skrzynia Domu Grozy",
+    "Nadawca": "LakiLu",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "0dc31a9c73dcd599c691"
   }
 ]

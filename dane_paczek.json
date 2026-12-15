@@ -80318,5 +80318,55 @@
     "Punkty": "80",
     "Count": "1",
     "PlayerKey": "adbde862032c6ff931d8"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-15 02:20:07",
+    "Typ": "Skrzynia z Twierdzy Elfów",
+    "Nadawca": "Miś",
+    "Źródło": "Twierdza 30 poziomu",
+    "Punkty": "80",
+    "Count": "1",
+    "PlayerKey": "adbde862032c6ff931d8"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-15 02:20:26",
+    "Typ": "Skrzynia Arachne",
+    "Nadawca": "T U F U R",
+    "Źródło": "Epicki oddział Roju Arachne",
+    "Punkty": "0",
+    "Count": "3",
+    "PlayerKey": "5fe3b9e073708fe54f86"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-15 02:21:31",
+    "Typ": "Skrzynia z Twierdzy Elfów",
+    "Nadawca": "Miś",
+    "Źródło": "Twierdza 30 poziomu",
+    "Punkty": "80",
+    "Count": "1",
+    "PlayerKey": "adbde862032c6ff931d8"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-15 02:22:41",
+    "Typ": "Skrzynia z Twierdzy Elfów",
+    "Nadawca": "Miś",
+    "Źródło": "Twierdza 30 poziomu",
+    "Punkty": "80",
+    "Count": "1",
+    "PlayerKey": "adbde862032c6ff931d8"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-15 02:23:09",
+    "Typ": "Skrzynia Arachne",
+    "Nadawca": "T U F U R",
+    "Źródło": "Epicki oddział Roju Arachne",
+    "Punkty": "0",
+    "Count": "3",
+    "PlayerKey": "5fe3b9e073708fe54f86"
   }
 ]

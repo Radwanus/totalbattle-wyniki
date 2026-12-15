@@ -77558,5 +77558,55 @@
     "Punkty": "4",
     "Count": "1",
     "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-15 01:10:09",
+    "Typ": "Zapomniana Skrzynia",
+    "Nadawca": "Aegnor",
+    "Źródło": "Krypta 25 poziomu",
+    "Punkty": "4",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-15 01:10:18",
+    "Typ": "Ognista Skrzynia",
+    "Nadawca": "Aegnor",
+    "Źródło": "Krypta 25 poziomu",
+    "Punkty": "4",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-15 01:10:35",
+    "Typ": "Skrzynia Barbarzyńców",
+    "Nadawca": "Aegnor",
+    "Źródło": "Krypta 25 poziomu",
+    "Punkty": "4",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-15 01:11:03",
+    "Typ": "Piaskowa Skrzynia",
+    "Nadawca": "Aegnor",
+    "Źródło": "Krypta 25 poziomu",
+    "Punkty": "4",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-15 01:11:09",
+    "Typ": "Skrzynia Orków",
+    "Nadawca": "Aegnor",
+    "Źródło": "Krypta 25 poziomu",
+    "Punkty": "4",
+    "Count": "1",
+    "PlayerKey": "75472fc3379be2cfb042"
   }
 ]

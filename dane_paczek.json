@@ -80438,5 +80438,35 @@
     "Punkty": "90",
     "Count": "1",
     "PlayerKey": "adbde862032c6ff931d8"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-15 02:30:43",
+    "Typ": "Skrzynia z Twierdzy Przeklętych",
+    "Nadawca": "Miś",
+    "Źródło": "Twierdza 25 poziomu",
+    "Punkty": "10",
+    "Count": "1",
+    "PlayerKey": "adbde862032c6ff931d8"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-15 02:32:33",
+    "Typ": "Skrzynia z Twierdzy Elfów",
+    "Nadawca": "Miś",
+    "Źródło": "Twierdza 30 poziomu",
+    "Punkty": "80",
+    "Count": "1",
+    "PlayerKey": "adbde862032c6ff931d8"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-15 02:33:33",
+    "Typ": "Skrzynia z Twierdzy Elfów",
+    "Nadawca": "Miś",
+    "Źródło": "Twierdza 30 poziomu",
+    "Punkty": "80",
+    "Count": "1",
+    "PlayerKey": "adbde862032c6ff931d8"
   }
 ]

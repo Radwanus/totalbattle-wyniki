@@ -149498,5 +149498,135 @@
     "Punkty": "0",
     "Count": "1",
     "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-16 10:30:23",
+    "Typ": "ItemId 8890101",
+    "Nadawca": "LasTRomanCe",
+    "Źródło": "",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "a5139fc7fa929a830f51"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-16 10:30:33",
+    "Typ": "Skrzynia z Twierdzy Elfów",
+    "Nadawca": "JAGER",
+    "Źródło": "Twierdza 30 poziomu",
+    "Punkty": "80",
+    "Count": "1",
+    "PlayerKey": "78a3a56d55444c5212ea"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-16 10:30:42",
+    "Typ": "ItemId 8890101",
+    "Nadawca": "Osingmet",
+    "Źródło": "",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-16 10:30:44",
+    "Typ": "ItemId 8890101",
+    "Nadawca": "PUREC",
+    "Źródło": "",
+    "Punkty": "0",
+    "Count": "2",
+    "PlayerKey": "aaed1d7d5f289df49f4e"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-16 10:31:55",
+    "Typ": "Skrzynia z Twierdzy Przeklętych",
+    "Nadawca": "Eyrodor",
+    "Źródło": "Twierdza 20 poziomu",
+    "Punkty": "5",
+    "Count": "1",
+    "PlayerKey": "8c9c6af60262fb89cd7c"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-16 10:33:16",
+    "Typ": "Skrzynia z Twierdzy Przeklętych",
+    "Nadawca": "Eyrodor",
+    "Źródło": "Twierdza 25 poziomu",
+    "Punkty": "10",
+    "Count": "1",
+    "PlayerKey": "8c9c6af60262fb89cd7c"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-16 10:33:29",
+    "Typ": "ItemId 8890101",
+    "Nadawca": "Kapiszon Niewypał",
+    "Źródło": "",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "336059d507a124d956e6"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-16 10:33:44",
+    "Typ": "ItemId 8890101",
+    "Nadawca": "YUSUF",
+    "Źródło": "",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "6b2f01f15a27ca48ece5"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-16 10:33:58",
+    "Typ": "ItemId 8890101",
+    "Nadawca": "Mr T R A P",
+    "Źródło": "",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "2cf3a8ed585be212af23"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-16 10:34:20",
+    "Typ": "ItemId 8890101",
+    "Nadawca": "LasTRomanCe",
+    "Źródło": "",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "a5139fc7fa929a830f51"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-16 10:34:29",
+    "Typ": "Skrzynia z Twierdzy Elfów",
+    "Nadawca": "JAGER",
+    "Źródło": "Twierdza 30 poziomu",
+    "Punkty": "80",
+    "Count": "1",
+    "PlayerKey": "78a3a56d55444c5212ea"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-16 10:34:36",
+    "Typ": "ItemId 8890101",
+    "Nadawca": "Jarek",
+    "Źródło": "",
+    "Punkty": "0",
+    "Count": "3",
+    "PlayerKey": "fbf719b1f0b7b8376476"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-16 10:35:20",
+    "Typ": "Skrzynia z Twierdzy Przeklętych",
+    "Nadawca": "Eyrodor",
+    "Źródło": "Twierdza 25 poziomu",
+    "Punkty": "10",
+    "Count": "1",
+    "PlayerKey": "8c9c6af60262fb89cd7c"
   }
 ]

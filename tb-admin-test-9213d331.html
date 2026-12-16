@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<title>LICZARKA — test uprawnień Zarządcy</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,Arial,sans-serif;background:#141219;color:#f4eef6}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;box-sizing:border-box}main{width:min(650px,100%);background:#201a28;border:1px solid #625172;border-radius:20px;padding:clamp(20px,4vw,36px);box-sizing:border-box;box-shadow:0 12px 48px #0005}h1{font-size:clamp(24px,4vw,32px);line-height:1.2;margin:0 0 12px}p{line-height:1.6;color:#ddd3e5}button{background:#e8c66c;color:#242014;border:0;border-radius:10px;font-size:16px;font-weight:650;padding:14px 20px;cursor:pointer}button:disabled{opacity:.5;cursor:default}#status{padding:14px 0 0;font-weight:600;white-space:pre-wrap}pre{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6;background:#141219;border:1px solid #54475e;border-radius:10px;padding:16px;font-size:13px}a{color:#e8c66c}small{display:block;color:#bfb5c7;line-height:1.5} .pass{color:#8de5aa}.fail{color:#ffb5a8}
+</style>
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+<main>
+<h1>Test uprawnień Zarządcy</h1>
+<p>Sprawdź, czy serwer testowy potwierdza uprawnienia do edycji arkusza Google LICZARKI oraz pozwala odczytać bieżące wyniki i archiwum testowe.</p>
+<p>Test dotyczy wyłącznie fikcyjnych danych. Tymczasowy token Google z minimalnym zakresem odczytu metadanych zostanie przesłany przez HTTPS do serwera testowego należącego do Radwanus. Nie zapisujemy go ani nie wyświetlamy. Arkusz nie zostanie zmieniony.</p>
+<button id="login" type="button" disabled>Zaloguj się jako Zarządca i wykonaj test</button>
+<div id="status" role="status" aria-live="polite">Ładowanie logowania Google…</div>
+<pre id="report" hidden></pre>
+<button id="copy" type="button" hidden>Skopiuj wynik testu</button>
+<p><small>Po zakończeniu wklej w rozmowie wyłącznie wynik testu. Nie wysyłaj żadnych haseł ani tokenów.</small></p>
+<a href="./">Powrót do LICZARKI</a>
+</main>
+<script>
+'use strict';
+const ORIGIN='https://radwanus.github.io';
+const PATH='/totalbattle-wyniki/tb-admin-test-9213d331.html';
+const WORKER='https://tb-liczarka-private-stg-9213d331.radwanus.workers.dev';
+const CLIENT='575890140414-5geac03dcbv7vnmfcjdkg221gnpikab1.apps.googleusercontent.com';
+const SCOPE='https://www.googleapis.com/auth/drive.metadata.readonly';
+const login=document.getElementById('login'), statusBox=document.getElementById('status'), report=document.getElementById('report'), copy=document.getElementById('copy');
+let client=null,busy=false;
+function status(msg, cls=''){statusBox.textContent=msg;statusBox.className=cls}
+function show(data,message,cls=''){report.textContent=JSON.stringify(data,null,2);report.hidden=false;copy.hidden=false;status(message,cls)}
+function done(){busy=false;login.disabled=false}
+async function check(section,token){
+ const headers={Accept:'application/json'};
+ if(token)headers.Authorization='Bearer '+token;
+ const r=await fetch(WORKER+'/api/admin/'+section,{method:'GET',headers,cache:'no-store',redirect:'error',credentials:'omit',signal:AbortSignal.timeout(20000)});
+ const data=await r.json();
+ const out={section,status:r.status,private:r.headers.get('Cache-Control')?.includes('no-store')===true};
+ if(r.status===200){
+  out.fixture=data.period==='TEST-STAGING-ONLY';
+  out.rows=Array.isArray(data.rows)?data.rows.length:null;
+ }
+ return out;
+}
+async function run(token){
+ let result={test:'TB PRIVACY STAGE 5 — GOOGLE EDITOR'};
+ try{
+  status('Sprawdzam dostęp anonimowy i nieprawidłowy token…');
+  result.anonymous=await check('current','');
+  result.invalid=await check('history','stage5-invalid-token-not-a-google-token');
+  if(result.anonymous.status!==401||!result.anonymous.private||result.invalid.status!==403||!result.invalid.private){
+   result.verdict='BLOCKED: NEGATIVE CHECK FAILED';show(result,'Test zatrzymany — nieprawidłowe zabezpieczenie.', 'fail');return;
+  }
+  status('Sprawdzam aktualne prawa konta Google…');
+  result.current=await check('current',token);
+  result.history=await check('history',token);
+  const c=result.current,h=result.history;
+  const ok=c.status===200&&h.status===200&&c.fixture&&h.fixture&&c.rows===3&&h.rows===1&&c.private&&h.private;
+  if(ok){result.verdict='PASS: GOOGLE EDITOR + SYNTHETIC DATA';show(result,'TEST ZAKOŃCZONY POMYŚLNIE','pass')}
+  else if(c.status===403&&h.status===403&&c.private&&h.private){result.verdict='DENIED: EDITOR ACCESS REQUIRED';show(result,'Konto nie ma uprawnień Zarządcy lub nie może uzyskać dostępu do arkusza.','fail')}
+  else{result.verdict='BLOCKED: UNEXPECTED RESPONSE';show(result,'Test wymaga dalszej diagnostyki.','fail')}
+ }catch(e){result.verdict='BLOCKED: REQUEST FAILED';result.errorType=e?.name==='TimeoutError'?'TimeoutError':e?.name==='AbortError'?'AbortError':'NetworkOrResponseError';show(result,'Nie udało się połączyć z serwerem testowym.','fail')}
+ finally{token=null;done()}
+}
+function init(){
+ if(window.location.origin!==ORIGIN||window.location.pathname!==PATH){status('Otwórz tę stronę z adresu GitHub Pages LICZARKI. Lokalny plik nie może wykonać logowania Google.','fail');return}
+ if(!window.google?.accounts?.oauth2){status('Google jeszcze się ładuje…');setTimeout(init,400);return}
+ client=google.accounts.oauth2.initTokenClient({client_id:CLIENT,scope:SCOPE,include_granted_scopes:false,callback:(response)=>{
+  if(!response||response.error||!response.access_token){show({test:'TB PRIVACY STAGE 5',verdict:'GOOGLE LOGIN FAILED'},'Google nie potwierdził logowania.','fail');done();return}
+  const token=response.access_token;
+  run(token);
+ },error_callback:()=>{status('Logowanie przerwane lub okno Google zablokowane.','fail');done()}});
+ status('Gotowe. Kliknij przycisk i wybierz konto Google Zarządcy.');
+ login.disabled=false;
+}
+login.addEventListener('click',()=>{if(busy||!client)return;busy=true;login.disabled=true;report.hidden=true;copy.hidden=true;status('Otwieram okno Google…');try{client.requestAccessToken({prompt:'select_account'})}catch{status('Nie można otworzyć logowania.','fail');done()}});
+copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(report.textContent);copy.textContent='Wynik skopiowany'}catch{copy.textContent='Zaznacz i skopiuj widoczny wynik'}});
+init();
+</script>
+</body>
+</html>

@@ -186678,5 +186678,35 @@
     "Punkty": "90",
     "Count": "1",
     "PlayerKey": "8210d0e3cc68669c5208"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-17 02:47:24",
+    "Typ": "ItemId 8890101",
+    "Nadawca": "Miś",
+    "Źródło": "",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "adbde862032c6ff931d8"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-17 02:49:06",
+    "Typ": "Skrzynia Wymiany Klanowej",
+    "Nadawca": "Dagger",
+    "Źródło": "Wymiana klanowa",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "02411c882803bece9314"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-17 02:50:22",
+    "Typ": "ItemId 8890101",
+    "Nadawca": "Miś",
+    "Źródło": "",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "adbde862032c6ff931d8"
   }
 ]

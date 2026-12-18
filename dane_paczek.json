@@ -231963,5 +231963,55 @@
     "Punkty": "0",
     "Count": "2",
     "PlayerKey": "3ed098ca8aca982ff125"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 11:23:05",
+    "Typ": "Skrzynia z Twierdzy Elfów",
+    "Nadawca": "JAGER",
+    "Źródło": "Twierdza 30 poziomu",
+    "Punkty": "80",
+    "Count": "1",
+    "PlayerKey": "78a3a56d55444c5212ea"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 11:24:10",
+    "Typ": "Skrzynia Piekielnego Kowala",
+    "Nadawca": "PUREC",
+    "Źródło": "Epicki oddział inferno",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "aaed1d7d5f289df49f4e"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 11:24:34",
+    "Typ": "ItemId 8890101",
+    "Nadawca": "Kapiszon Niewypał",
+    "Źródło": "",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "336059d507a124d956e6"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 11:25:29",
+    "Typ": "Skrzynia Piekielnego Kowala",
+    "Nadawca": "PUREC",
+    "Źródło": "Epicki oddział inferno",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "aaed1d7d5f289df49f4e"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 11:25:29",
+    "Typ": "Skrzynia Piekielnego Kowala",
+    "Nadawca": "Ildanen",
+    "Źródło": "Epicki oddział inferno",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "865e1ddb9398b80fcfee"
   }
 ]

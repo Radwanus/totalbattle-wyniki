@@ -229948,5 +229948,113 @@
     "Count": "9",
     "PlayerKey": "63747c28b1baf69e3e5d",
     "KC915EpicCategory": "chimera"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 09:59:54",
+    "Typ": "Skrzynia Chimery",
+    "Nadawca": "Berta",
+    "Źródło": "Epicki oddział Chimery",
+    "Punkty": "0",
+    "Count": "3",
+    "PlayerKey": "71ff6225db52c3c58f34",
+    "KC915EpicCategory": "chimera"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 09:59:54",
+    "Typ": "Skrzynia Chimery",
+    "Nadawca": "Konserwiusz",
+    "Źródło": "Epicki oddział Chimery",
+    "Punkty": "0",
+    "Count": "4",
+    "PlayerKey": "21c8940b5d1d200fb005",
+    "KC915EpicCategory": "chimera"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 09:59:54",
+    "Typ": "Skrzynia Chimery",
+    "Nadawca": "Merodir",
+    "Źródło": "Epicki oddział Chimery",
+    "Punkty": "0",
+    "Count": "3",
+    "PlayerKey": "f69ed0075a652c655a5e",
+    "KC915EpicCategory": "chimera"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 09:59:54",
+    "Typ": "Skrzynia Chimery",
+    "Nadawca": "KRISS",
+    "Źródło": "Epicki oddział Chimery",
+    "Punkty": "0",
+    "Count": "8",
+    "PlayerKey": "63747c28b1baf69e3e5d",
+    "KC915EpicCategory": "chimera"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 10:01:07",
+    "Typ": "ItemId 8890101",
+    "Nadawca": "Eyrodor",
+    "Źródło": "",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "8c9c6af60262fb89cd7c"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 10:02:36",
+    "Typ": "Skrzynia Chimery",
+    "Nadawca": "Merodir",
+    "Źródło": "Epicki oddział Chimery",
+    "Punkty": "0",
+    "Count": "3",
+    "PlayerKey": "f69ed0075a652c655a5e",
+    "KC915EpicCategory": "chimera"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 10:02:36",
+    "Typ": "Skrzynia Chimery",
+    "Nadawca": "Berta",
+    "Źródło": "Epicki oddział Chimery",
+    "Punkty": "0",
+    "Count": "3",
+    "PlayerKey": "71ff6225db52c3c58f34",
+    "KC915EpicCategory": "chimera"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 10:02:36",
+    "Typ": "Skrzynia Chimery",
+    "Nadawca": "Barkley",
+    "Źródło": "Epicki oddział Chimery",
+    "Punkty": "0",
+    "Count": "8",
+    "PlayerKey": "b6b1e0e854aa8a649f3c",
+    "KC915EpicCategory": "chimera"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 10:02:36",
+    "Typ": "Skrzynia Chimery",
+    "Nadawca": "Konserwiusz",
+    "Źródło": "Epicki oddział Chimery",
+    "Punkty": "0",
+    "Count": "4",
+    "PlayerKey": "21c8940b5d1d200fb005",
+    "KC915EpicCategory": "chimera"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 10:02:52",
+    "Typ": "ItemId 8890101",
+    "Nadawca": "Eyrodor",
+    "Źródło": "",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "8c9c6af60262fb89cd7c"
   }
 ]

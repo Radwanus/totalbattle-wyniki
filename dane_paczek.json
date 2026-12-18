@@ -256771,5 +256771,25 @@
     "Punkty": "0",
     "Count": "2",
     "PlayerKey": "d2b094338c6d92968bf3"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-19 00:14:22",
+    "Typ": "Skrzynia Bazyliszka",
+    "Nadawca": "Hypnotic",
+    "Źródło": "Epicki oddział Bazyliszka",
+    "Punkty": "0",
+    "Count": "2",
+    "PlayerKey": "d2b094338c6d92968bf3"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-19 00:19:23",
+    "Typ": "Skrzynia Bazyliszka",
+    "Nadawca": "Hypnotic",
+    "Źródło": "Epicki oddział Bazyliszka",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "d2b094338c6d92968bf3"
   }
 ]

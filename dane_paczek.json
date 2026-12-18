@@ -229698,5 +229698,135 @@
     "Punkty": "0",
     "Count": "1",
     "PlayerKey": "1f5e6cd41b556c281825"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 09:48:21",
+    "Typ": "Skrzynia Z Trillium",
+    "Nadawca": "JAGER",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "78a3a56d55444c5212ea"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 09:48:35",
+    "Typ": "Skrzynia Piekielnego Kowala",
+    "Nadawca": "Fofur",
+    "Źródło": "Epicki oddział inferno",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "b9183084a6fabd5c96f9"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 09:49:13",
+    "Typ": "Skrzynia Chimery",
+    "Nadawca": "Berta",
+    "Źródło": "Epicki oddział Chimery",
+    "Punkty": "0",
+    "Count": "3",
+    "PlayerKey": "71ff6225db52c3c58f34",
+    "KC915EpicCategory": "chimera"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 09:49:13",
+    "Typ": "Skrzynia Chimery",
+    "Nadawca": "Konserwiusz",
+    "Źródło": "Epicki oddział Chimery",
+    "Punkty": "0",
+    "Count": "3",
+    "PlayerKey": "21c8940b5d1d200fb005",
+    "KC915EpicCategory": "chimera"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 09:49:13",
+    "Typ": "Skrzynia Chimery",
+    "Nadawca": "Merodir",
+    "Źródło": "Epicki oddział Chimery",
+    "Punkty": "0",
+    "Count": "3",
+    "PlayerKey": "f69ed0075a652c655a5e",
+    "KC915EpicCategory": "chimera"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 09:49:13",
+    "Typ": "Skrzynia Chimery",
+    "Nadawca": "LasTRomanCe",
+    "Źródło": "Epicki oddział Chimery",
+    "Punkty": "0",
+    "Count": "2",
+    "PlayerKey": "a5139fc7fa929a830f51",
+    "KC915EpicCategory": "chimera"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 09:49:13",
+    "Typ": "Skrzynia Chimery",
+    "Nadawca": "KRISS",
+    "Źródło": "Epicki oddział Chimery",
+    "Punkty": "0",
+    "Count": "8",
+    "PlayerKey": "63747c28b1baf69e3e5d",
+    "KC915EpicCategory": "chimera"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 09:52:11",
+    "Typ": "Skrzynia Chimery",
+    "Nadawca": "LasTRomanCe",
+    "Źródło": "Epicki oddział Chimery",
+    "Punkty": "0",
+    "Count": "2",
+    "PlayerKey": "a5139fc7fa929a830f51",
+    "KC915EpicCategory": "chimera"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 09:52:11",
+    "Typ": "Skrzynia Chimery",
+    "Nadawca": "Berta",
+    "Źródło": "Epicki oddział Chimery",
+    "Punkty": "0",
+    "Count": "3",
+    "PlayerKey": "71ff6225db52c3c58f34",
+    "KC915EpicCategory": "chimera"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 09:52:11",
+    "Typ": "Skrzynia Chimery",
+    "Nadawca": "Konserwiusz",
+    "Źródło": "Epicki oddział Chimery",
+    "Punkty": "0",
+    "Count": "3",
+    "PlayerKey": "21c8940b5d1d200fb005",
+    "KC915EpicCategory": "chimera"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 09:52:11",
+    "Typ": "Skrzynia Chimery",
+    "Nadawca": "Merodir",
+    "Źródło": "Epicki oddział Chimery",
+    "Punkty": "0",
+    "Count": "3",
+    "PlayerKey": "f69ed0075a652c655a5e",
+    "KC915EpicCategory": "chimera"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 09:52:11",
+    "Typ": "Skrzynia Chimery",
+    "Nadawca": "KRISS",
+    "Źródło": "Epicki oddział Chimery",
+    "Punkty": "0",
+    "Count": "8",
+    "PlayerKey": "63747c28b1baf69e3e5d",
+    "KC915EpicCategory": "chimera"
   }
 ]

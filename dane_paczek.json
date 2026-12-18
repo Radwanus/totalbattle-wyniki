@@ -228753,5 +228753,85 @@
     "Punkty": "0",
     "Count": "1",
     "PlayerKey": "e363aa37cf47e1f42c58"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 09:05:27",
+    "Typ": "Starożytna Skrzynia Wojownika",
+    "Nadawca": "Mager",
+    "Źródło": "Epicka krypta 30 poziomu",
+    "Punkty": "100",
+    "Count": "1",
+    "PlayerKey": "e363aa37cf47e1f42c58"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 09:05:31",
+    "Typ": "Skrzynia Domu Grozy",
+    "Nadawca": "Mager",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "e363aa37cf47e1f42c58"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 09:05:40",
+    "Typ": "Kobaltowa Skrzynia",
+    "Nadawca": "JAGER",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "78a3a56d55444c5212ea"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 09:06:15",
+    "Typ": "Żółwia Skrzynia",
+    "Nadawca": "Mager",
+    "Źródło": "Epicka krypta 30 poziomu",
+    "Punkty": "100",
+    "Count": "1",
+    "PlayerKey": "e363aa37cf47e1f42c58"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 09:06:26",
+    "Typ": "Pleciona Skrzynia",
+    "Nadawca": "Mager",
+    "Źródło": "Epicka krypta 30 poziomu",
+    "Punkty": "100",
+    "Count": "1",
+    "PlayerKey": "e363aa37cf47e1f42c58"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 09:06:42",
+    "Typ": "Skrzynia Skorpiona",
+    "Nadawca": "Mager",
+    "Źródło": "Epicka krypta 30 poziomu",
+    "Punkty": "100",
+    "Count": "1",
+    "PlayerKey": "e363aa37cf47e1f42c58"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 09:07:01",
+    "Typ": "Skrzynia Harpii",
+    "Nadawca": "JAGER",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "78a3a56d55444c5212ea"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-18 09:08:24",
+    "Typ": "Skrzynia Z Tytanowej Stali",
+    "Nadawca": "JAGER",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "78a3a56d55444c5212ea"
   }
 ]

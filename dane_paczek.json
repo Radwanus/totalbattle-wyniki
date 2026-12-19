@@ -279111,5 +279111,75 @@
     "Punkty": "4",
     "Count": "1",
     "PlayerKey": "42a0ad71f882eb9b89d0"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-19 14:14:55",
+    "Typ": "Skrzynia Barbarzyńców",
+    "Nadawca": "Hypnotic",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "d2b094338c6d92968bf3"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-19 14:15:06",
+    "Typ": "ItemId 8890101",
+    "Nadawca": "Barkley",
+    "Źródło": "",
+    "Punkty": "0",
+    "Count": "2",
+    "PlayerKey": "b6b1e0e854aa8a649f3c"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-19 14:15:43",
+    "Typ": "Skrzynia Minotaura",
+    "Nadawca": "Hypnotic",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "d2b094338c6d92968bf3"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-19 14:16:32",
+    "Typ": "Skrzynia Z Tytanowej Stali",
+    "Nadawca": "Hypnotic",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "d2b094338c6d92968bf3"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-19 14:17:21",
+    "Typ": "Starożytna Skrzynia Wojownika",
+    "Nadawca": "Hypnotic",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "d2b094338c6d92968bf3"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-19 14:18:08",
+    "Typ": "Skrzynia Skorpiona",
+    "Nadawca": "Hypnotic",
+    "Źródło": "Epicka krypta 35 poziomu",
+    "Punkty": "130",
+    "Count": "1",
+    "PlayerKey": "d2b094338c6d92968bf3"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-19 14:19:18",
+    "Typ": "ItemId 8890101",
+    "Nadawca": "Domino",
+    "Źródło": "",
+    "Punkty": "0",
+    "Count": "2",
+    "PlayerKey": "a4d9cc04ceaa47510b5e"
   }
 ]

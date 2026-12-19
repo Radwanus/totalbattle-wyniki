@@ -266161,5 +266161,95 @@
     "Punkty": "90",
     "Count": "1",
     "PlayerKey": "ac7bc5442e430e23b775"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-19 08:33:04",
+    "Typ": "Rzadka Smocza Skrzynia",
+    "Nadawca": "TITAN",
+    "Źródło": "Rzadka krypta 30 poziomu",
+    "Punkty": "90",
+    "Count": "1",
+    "PlayerKey": "ac7bc5442e430e23b775"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-19 08:33:52",
+    "Typ": "Rzadka Smocza Skrzynia",
+    "Nadawca": "TITAN",
+    "Źródło": "Rzadka krypta 30 poziomu",
+    "Punkty": "90",
+    "Count": "1",
+    "PlayerKey": "ac7bc5442e430e23b775"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-19 08:34:47",
+    "Typ": "Rzadka Smocza Skrzynia",
+    "Nadawca": "TITAN",
+    "Źródło": "Rzadka krypta 30 poziomu",
+    "Punkty": "90",
+    "Count": "1",
+    "PlayerKey": "ac7bc5442e430e23b775"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-19 08:35:25",
+    "Typ": "ItemId 8890101",
+    "Nadawca": "Dagger",
+    "Źródło": "",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "02411c882803bece9314"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-19 08:36:16",
+    "Typ": "Rzadka Smocza Skrzynia",
+    "Nadawca": "TITAN",
+    "Źródło": "Rzadka krypta 30 poziomu",
+    "Punkty": "90",
+    "Count": "1",
+    "PlayerKey": "ac7bc5442e430e23b775"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-19 08:36:33",
+    "Typ": "ItemId 8890101",
+    "Nadawca": "Dagger",
+    "Źródło": "",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "02411c882803bece9314"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-19 08:37:00",
+    "Typ": "Porzucona Skrzynia",
+    "Nadawca": "Stefan",
+    "Źródło": "Epicka krypta 30 poziomu",
+    "Punkty": "100",
+    "Count": "1",
+    "PlayerKey": "0c7a8b2ba309383e1d53"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-19 08:37:17",
+    "Typ": "Rzadka Smocza Skrzynia",
+    "Nadawca": "TITAN",
+    "Źródło": "Rzadka krypta 30 poziomu",
+    "Punkty": "90",
+    "Count": "1",
+    "PlayerKey": "ac7bc5442e430e23b775"
+  },
+  {
+    "Okres rozliczeniowy": "2026 13.12 - 27.12",
+    "Data": "2026-12-19 08:37:30",
+    "Typ": "ItemId 8890101",
+    "Nadawca": "Dagger",
+    "Źródło": "",
+    "Punkty": "0",
+    "Count": "1",
+    "PlayerKey": "02411c882803bece9314"
   }
 ]

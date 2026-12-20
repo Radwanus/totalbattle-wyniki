@@ -1409,7 +1409,7 @@ table td.player,
       <div class="tb-owner-table"><table><thead><tr><th>Nick gracza</th><th>Rola</th><th>Akcja</th></tr></thead><tbody id="tb-a17-owner-rows"></tbody></table></div>
       <details><summary>Historia ról administratorów graczy</summary><div id="tb-a17-role-audit"></div></details>
       <h3>Konta graczy</h3>
-      <p>Konta graczy wymagają potwierdzonego zgłoszenia i indywidualnego kodu aktywacyjnego.</p>
+      <p>Konto gracza wymaga jednorazowego zatwierdzenia i kodu aktywacyjnego. Właściciel odbiera dostęp po odejściu gracza z klanu.</p>
       <p><a id="tb-pilot-owner-entry" class="tb-entry-link" href="./tb-pilot-owner-a12.html" target="_blank" rel="noopener noreferrer">🔑 Otwórz panel zgłoszeń i aktywacji</a></p>
       <label for="tb-owner-filter" hidden>Szukaj gracza</label> <input id="tb-owner-filter" type="search" placeholder="Nick" hidden>
       <div class="tb-owner-table tb-owner-player-table" hidden><table><thead><tr><th>Gracz</th><th>Hasło startowe</th></tr></thead><tbody id="tb-owner-players"></tbody></table></div>
@@ -2272,7 +2272,7 @@ async function tbA17Manage(t,preserve=false){
    const row=el('p',x.nick+' · ');row.append(tbA17Button('Potwierdź członkostwo',()=>tbA17Review(t,x,true)),tbA17Button('Odrzuć',()=>tbA17Review(t,x,false)));list.append(row);
   }
   list.append(el('h4','Sprawdzone konta'));
-  for(const x of a.data.accounts){const row=el('p',x.nick+' · '+({none:'Nieaktywne',pending:'Oczekuje na wykorzystanie kodu',activated:'Aktywne',revoked:'Cofnięte','code-expired':'Kod wygasł','membership-expired':'Dostęp wygasł'}[x.state]||x.state));if(x.canIssue)row.append(tbA17Button('Wydaj kod aktywacyjny',()=>tbA17Issue(t,x)));list.append(row);}
+  for(const x of a.data.accounts){const row=el('p',x.nick+' · '+({none:'Nieaktywne',pending:'Oczekuje na wykorzystanie kodu',activated:'Aktywne',revoked:'Cofnięte','code-expired':'Kod wygasł','membership-expired':'Wymaga potwierdzenia','identity-hold':'Wstrzymano – zmiana tożsamości'}[x.state]||x.state));if(x.canIssue)row.append(tbA17Button('Wydaj kod aktywacyjny',()=>tbA17Issue(t,x)));list.append(row);}
  }catch(e){handleError(t,e);}
 }
 async function tbA17Review(t,x,yes){

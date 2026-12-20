@@ -1,23 +1,58 @@
 <!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>JWR – aktywacja konta gracza</title><style>
-body{background:#1b1423;color:#f8e9c2;font:17px system-ui;margin:0}main{max-width:680px;margin:50px auto;padding:24px;background:#30233b;border:1px solid #aa8140;border-radius:12px}button{background:#d6ad62;color:#211126;border:0;border-radius:6px;margin:10px 0;padding:12px 18px;font:inherit;cursor:pointer}button:disabled{opacity:.5}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#1b1423;padding:16px;border-radius:6px}label{display:block;line-height:1.55}small{color:#d5c9b0}h1{font-size:26px}[hidden]{display:none!important}
+body{background:#1b1423;color:#f8e9c2;font:17px system-ui;margin:0}main{max-width:880px;margin:50px auto;padding:24px;background:#30233b;border:1px solid #aa8140;border-radius:12px}button{background:#d6ad62;color:#211126;border:0;border-radius:6px;margin:10px 0;padding:12px 18px;font:inherit;cursor:pointer}button:disabled{opacity:.5}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#1b1423;padding:16px;border-radius:6px}label{display:block;line-height:1.55}small{color:#d5c9b0}h1{font-size:26px}[hidden]{display:none!important}
 </style><script src="https://accounts.google.com/gsi/client" async defer></script></head><body><main>
-<h1>JWR – aktywacja konta gracza</h1><p>Tylko konto Radwanus. Pozostałe konta pozostają zablokowane.</p>
+<h1>JWR – zgłoszenia i aktywacja kont</h1><p>Aktywacja nadal tylko dla konta Radwanus. Pozostałe konta mogą wysyłać zgłoszenia.</p>
 <button id="signin">Zaloguj zarządcę przez Google</button><button id="leave" hidden>Wyloguj</button>
 <p id="status" role="status">Zaloguj się, aby zarządzać pilotem.</p>
-<section id="panel" hidden><label><input id="confirm" type="checkbox"> Potwierdzam, że Radwanus jest aktualnym członkiem JWR i jest to dokładnie to konto.</label>
+<section id="panel" hidden><h2>Zgłoszenia graczy</h2><p>Po sprawdzeniu nicku w aktualnej liście klanu oznacz zgłoszenie jako sprawdzone albo odrzuć je. Ta czynność nie wydaje kodu i nie daje dostępu.</p><button id="queue-refresh">Odśwież zgłoszenia</button><p id="queue-status" role="status"></p><div id="queue-list"></div><hr><h2>Pilot Radwanus</h2><label><input id="confirm" type="checkbox"> Potwierdzam, że Radwanus jest aktualnym członkiem JWR i jest to dokładnie to konto.</label>
 <button id="issue" disabled>Wydaj jednorazowy kod (15 min)</button><button id="revoke" hidden>Cofnij dostęp pilota</button><p id="account-state"></p>
 <pre id="code" hidden></pre><small>Nie przesyłaj kodu w rozmowie z ChatGPT. Wydanie kodu unieważnia poprzedni niewykorzystany kod. Tylko właściciel może zresetować aktywne konto. Potwierdzenie ważne maksymalnie 48 h lub do zmiany generacji wyników.</small></section>
 </main><script>
 'use strict';
 const API='https://tb-liczarka-private-prod-88588035.radwanus.workers.dev', CLIENT='575890140414-5geac03dcbv7vnmfcjdkg221gnpikab1.apps.googleusercontent.com';
 const $=id=>document.getElementById(id);let token='',busy=false,epoch=0,management=null;
-function clear(){epoch++;token='';management=null;$('revoke').hidden=true;$('account-state').textContent='';$('panel').hidden=true;$('leave').hidden=true;$('signin').hidden=false;$('code').textContent='';$('code').hidden=true;$('confirm').checked=false;$('issue').disabled=true;}
-async function request(route,body){if(!token)throw Error('Zaloguj zarządcę.');const r=await fetch(API+route,{method:body===undefined?'GET':'POST',headers:{Authorization:'Bearer '+token,...(body===undefined?{}:{'Content-Type':'application/json'})},body:body===undefined?undefined:JSON.stringify(body),credentials:'omit',cache:'no-store',redirect:'error'});if(!r.ok)throw Error('Odmowa lub błąd HTTP '+r.status);return r.json();}
-$('signin').onclick=()=>{clear();const e=epoch;try{const c=google.accounts.oauth2.initTokenClient({client_id:CLIENT,scope:'https://www.googleapis.com/auth/drive.metadata.readonly https://www.googleapis.com/auth/spreadsheets.readonly',include_granted_scopes:false,callback:async r=>{if(e!==epoch)return;try{if(!r.access_token)throw Error('Logowanie nieudane.');token=r.access_token;const a=await request('/api/owner/pilot/status');if(e!==epoch)return;if(!['owner','admin'].includes(a.role))throw Error('Brak dostępu zarządcy.');management=a;renderManagement();$('panel').hidden=false;$('signin').hidden=true;$('leave').hidden=false;$('status').textContent=a.role==='owner'?'Właściciel potwierdzony.':'Administrator potwierdzony.';}catch(err){clear();$('status').textContent=err.message;}}});c.requestAccessToken({prompt:'select_account'});}catch{clear();$('status').textContent='Nie można rozpocząć logowania Google.';}};
+function clear(){epoch++;token='';management=null;clearQueue();$('revoke').hidden=true;$('account-state').textContent='';$('panel').hidden=true;$('leave').hidden=true;$('signin').hidden=false;$('code').textContent='';$('code').hidden=true;$('confirm').checked=false;$('issue').disabled=true;}
+async function request(route,body){if(!token)throw Error('Zaloguj zarządcę.');const r=await fetch(API+route,{method:body===undefined?'GET':'POST',headers:{Authorization:'Bearer '+token,...(body===undefined?{}:{'Content-Type':'application/json'})},body:body===undefined?undefined:JSON.stringify(body),credentials:'omit',cache:'no-store',redirect:'error'});if(!r.ok)throw Object.assign(Error('Odmowa lub błąd HTTP '+r.status),{status:r.status});return r.json();}
+$('signin').onclick=()=>{clear();const e=epoch;try{const c=google.accounts.oauth2.initTokenClient({client_id:CLIENT,scope:'https://www.googleapis.com/auth/drive.metadata.readonly https://www.googleapis.com/auth/spreadsheets.readonly',include_granted_scopes:false,callback:async r=>{if(e!==epoch)return;try{if(!r.access_token)throw Error('Logowanie nieudane.');token=r.access_token;const a=await request('/api/owner/pilot/status');if(e!==epoch)return;if(!['owner','admin'].includes(a.role))throw Error('Brak dostępu zarządcy.');management=a;renderManagement();$('panel').hidden=false;$('signin').hidden=true;$('leave').hidden=false;$('status').textContent=a.role==='owner'?'Właściciel potwierdzony.':'Administrator potwierdzony.';void refreshQueue();}catch(err){clear();$('status').textContent=err.message;}}});c.requestAccessToken({prompt:'select_account'});}catch{clear();$('status').textContent='Nie można rozpocząć logowania Google.';}};
 $('leave').onclick=()=>{clear();$('status').textContent='Wylogowano.';};
 function renderManagement(){const m=management;if(!m)return;const labels={none:'Nieaktywne',activated:'Konto aktywne',pending:'Oczekuje na wykorzystanie kodu','code-expired':'Kod wygasł','membership-expired':'Potwierdzenie członkostwa wygasło'};$('account-state').textContent='Radwanus: '+(labels[m.state]||'Status nieznany');$('issue').disabled=busy||!m.canIssue||!$('confirm').checked;$('revoke').hidden=!m.canRevoke;$('revoke').disabled=busy||!m.canRevoke;}
 $('confirm').onchange=renderManagement;
 async function mutate(action,body){if(busy)return;busy=true;const e=epoch;$('issue').disabled=true;$('revoke').disabled=true;$('code').textContent='';$('code').hidden=true;try{const v=await request('/api/owner/pilot/'+action,body);if(e!==epoch)return;if(action==='issue'){if(!/^[a-f0-9]{64}$/.test(v.activationCode))throw Error('Niepoprawna odpowiedź.');$('code').textContent=v.activationCode;$('code').hidden=false;$('status').textContent='Kod wydany. Wygasa: '+new Date(v.activationExpiresAt*1000).toLocaleTimeString('pl-PL');}else{$('status').textContent='Dostęp cofnięty.';}const fresh=await request('/api/owner/pilot/status');if(e===epoch)management=fresh;}catch(err){if(e===epoch){$('status').textContent=err.message;try{management=await request('/api/owner/pilot/status');}catch{management=null;$('panel').hidden=true;}}}finally{busy=false;renderManagement();}}
 $('issue').onclick=()=>{if(management?.canIssue&&$('confirm').checked&&window.confirm(management.role==='owner'?'Wydać kod dla Radwanus? Poprzednia aktywacja i sesje zostaną unieważnione.':'Wydać kod dla Radwanus? Poprzedni niewykorzystany kod zostanie unieważniony.'))mutate('issue',{nick:'Radwanus',confirmCurrentMembership:true});};
 $('revoke').onclick=()=>{if(management?.canRevoke&&window.confirm('Cofnąć dostęp konta Radwanus?'))mutate('revoke',{confirm:true});};
+function clearQueue(){$('queue-list').replaceChildren();$('queue-status').textContent='';$('queue-refresh').disabled=false;}
+function node(tag,text){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n;}
+let queueBusy=false;
+async function refreshQueue(){
+ if(!token||!management||queueBusy)return;const e=epoch;queueBusy=true;
+ $('queue-refresh').disabled=true;$('queue-list').replaceChildren();$('queue-status').textContent='Pobieranie…';
+ try{
+  const r=await request('/api/owner/enrollment/requests');
+  if(e!==epoch)return;
+  if(r.grantsEnabled!==false||!['owner','admin'].includes(r.role)||!Array.isArray(r.requests)||r.requests.length>500)throw Error('Niepoprawna odpowiedź.');
+  $('queue-status').textContent=r.requests.length?'Zgłoszenia z ostatnich 30 dni: '+r.requests.length:'Brak zgłoszeń.';
+  const states={pending:'Oczekuje',reviewed:'Członkostwo sprawdzone – bez dostępu',declined:'Odrzucone'};
+  for(const item of r.requests){
+   if(!/^[a-f0-9]{32}$/.test(item.id)||typeof item.nick!=='string'||!Object.hasOwn(states,item.state))throw Error('Niepoprawne zgłoszenie.');
+   const card=node('div');card.style.cssText='padding:12px 0;border-bottom:1px solid #735b45';
+   card.append(node('strong',item.nick),node('p',states[item.state]+' · '+new Date(item.created_at*1000).toLocaleString('pl-PL')));
+   if(item.state==='pending'){
+    for(const [decision,label] of [['reviewed','Potwierdź członkostwo'],['declined','Odrzuć zgłoszenie']]){
+     const b=node('button',label);b.style.marginRight='8px';b.onclick=async()=>{
+      if(queueBusy||e!==epoch)return;
+      if(!window.confirm(decision==='reviewed'?'Czy sprawdziłeś dokładny nick i aktualne członkostwo w JWR? To NIE nada dostępu.':'Odrzucić zgłoszenie tego nicku?'))return;
+      queueBusy=true;$('queue-refresh').disabled=true;b.disabled=true;
+      try{const v=await request('/api/owner/enrollment/review',{id:item.id,decision,confirmCurrentMembership:decision==='reviewed'});if(v.ok!==true||v.grantsEnabled!==false)throw Error('Brak potwierdzenia.');}
+      catch(err){if(e===epoch){$('queue-list').replaceChildren();$('queue-status').textContent=err.message;if([401,403].includes(err.status)){clear();$('status').textContent='Dostęp zarządcy wygasł lub został cofnięty.';}return;}}
+      finally{queueBusy=false;if(e===epoch){$('queue-refresh').disabled=false;b.disabled=false;}}
+      if(e===epoch)await refreshQueue();
+     };card.append(b);
+    }
+   }else if(item.reviewed_at){card.append(node('small','Rozpatrzono: '+new Date(item.reviewed_at*1000).toLocaleString('pl-PL')+' · '+(item.actor_role==='owner'?'właściciel':'administrator')));}
+   $('queue-list').append(card);
+  }
+ }catch(err){if(e===epoch){$('queue-list').replaceChildren();$('queue-status').textContent=err.message;if([401,403].includes(err.status)){clear();$('status').textContent='Dostęp zarządcy wygasł lub został cofnięty.';}}}
+ finally{queueBusy=false;if(e===epoch)$('queue-refresh').disabled=false;}
+}
+$('queue-refresh').onclick=refreshQueue;
 </script></body></html>

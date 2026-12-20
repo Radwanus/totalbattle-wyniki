@@ -1141,7 +1141,7 @@ table td.player,
 #tb-auth-entry{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 #tb-auth .tb-entry-link,.tb-owner-panel .tb-entry-link{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:9px 14px;border:1px solid #b98f42;border-radius:7px;background:linear-gradient(180deg,#654170,#342039);color:#fff0c8;font:inherit;font-weight:bold;text-decoration:none}
 #tb-auth #tb-pilot-player-entry,#tb-auth #tb-pilot-signin{background:linear-gradient(180deg,#f3d37e,#b38a36);color:#211409}
-#tb-pilot-form{margin:12px 0 6px;padding:14px 0;border-top:1px solid #735b45}
+#tb-pilot-form,#tb-enrollment-form{margin:12px 0 6px;padding:14px 0;border-top:1px solid #735b45}
 .tb-pilot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;max-width:1000px}
 .tb-pilot-grid label{display:flex;flex-direction:column;justify-content:space-between;gap:6px;color:#fff2cd;font-size:15px}
 #tb-auth .tb-pilot-grid input{width:100%;min-width:0;box-sizing:border-box}
@@ -1228,8 +1228,9 @@ table td.player,
 <button id="tb-login-btn" type="submit">Sign in / Zaloguj</button>
 </form>
 <div id="tb-auth-entry"><button id="tb-pilot-player-entry" type="button" class="tb-entry-link" aria-expanded="false" aria-controls="tb-pilot-form">👤 Zaloguj jako gracz</button>
+<button id="tb-enrollment-entry" type="button" aria-expanded="false" aria-controls="tb-enrollment-form">📝 Zgłoś chęć dostępu</button>
 <button id="tb-google-login" type="button">🔐 Zarządca / Google</button></div>
-<div id="tb-user-actions" hidden><strong id="tb-user-label"></strong><button id="tb-refresh" type="button">🔄 Odśwież wyniki</button><button id="tb-password-change-btn" type="button" hidden>🔑 Change password / Zmień hasło</button><a id="tb-pilot-admin-entry" class="tb-entry-link" href="./tb-pilot-owner-a12.html" target="_blank" rel="noopener noreferrer" hidden>🔑 Aktywacja kont graczy</a><button id="tb-logout" type="button">Sign out / Wyloguj</button></div>
+<div id="tb-user-actions" hidden><strong id="tb-user-label"></strong><button id="tb-refresh" type="button">🔄 Odśwież wyniki</button><button id="tb-password-change-btn" type="button" hidden>🔑 Change password / Zmień hasło</button><a id="tb-pilot-admin-entry" class="tb-entry-link" href="./tb-pilot-owner-a12.html" target="_blank" rel="noopener noreferrer" hidden>🔑 Zgłoszenia i aktywacja kont graczy</a><button id="tb-logout" type="button">Sign out / Wyloguj</button></div>
 
 </div>
 <form id="tb-pilot-form" hidden autocomplete="off" novalidate>
@@ -1240,6 +1241,12 @@ table td.player,
  </div>
  <div class="tb-pilot-actions"><button id="tb-pilot-activate" type="button">Aktywuj konto</button><button id="tb-pilot-signin" type="submit">Zaloguj</button></div>
  <p id="tb-pilot-state" hidden role="status" aria-live="polite"></p>
+</form>
+<form id="tb-enrollment-form" hidden autocomplete="off">
+ <p>Wpisz dokładny nick z gry. Zgłoszenie wymaga sprawdzenia przez zarządcę i samo nie daje dostępu. Nie wpisuj hasła ani kodu.</p>
+ <div class="tb-pilot-grid"><label>Nick gracza<input id="tb-enrollment-nick" maxlength="100" required spellcheck="false" autocomplete="off"></label></div>
+ <div class="tb-pilot-actions"><button id="tb-enrollment-submit" type="submit">Wyślij zgłoszenie</button></div>
+ <p id="tb-enrollment-state" role="status" aria-live="polite"></p>
 </form>
 <div id="tb-pw-confirmation" hidden role="status" aria-live="polite"></div>
  <form id="tb-password-change-form" hidden autocomplete="off" novalidate style="margin-top:12px">
@@ -1395,7 +1402,7 @@ table td.player,
       <div class="tb-owner-table"><table><thead><tr><th>Konto Google</th><th>Arkusz</th><th>Dostęp do strony</th><th>Akcja</th></tr></thead><tbody id="tb-owner-admins"></tbody></table></div>
       <h3>Konta graczy</h3>
       <p>Aktualnie dostępny jest pilotaż jednego konta (Radwanus). Pozostałe konta pozostają zablokowane.</p>
-      <p><a id="tb-pilot-owner-entry" class="tb-entry-link" href="./tb-pilot-owner-a12.html" target="_blank" rel="noopener noreferrer">🔑 Otwórz panel aktywacji kont graczy</a></p>
+      <p><a id="tb-pilot-owner-entry" class="tb-entry-link" href="./tb-pilot-owner-a12.html" target="_blank" rel="noopener noreferrer">🔑 Otwórz panel zgłoszeń i aktywacji</a></p>
       <label for="tb-owner-filter" hidden>Szukaj gracza</label> <input id="tb-owner-filter" type="search" placeholder="Nick" hidden>
       <div class="tb-owner-table tb-owner-player-table" hidden><table><thead><tr><th>Gracz</th><th>Hasło startowe</th></tr></thead><tbody id="tb-owner-players"></tbody></table></div>
       <h3>Historia zarządzania dostępem</h3>
@@ -2116,6 +2123,7 @@ function tbPilotRemember(salt){
  tbPilotRender();
 }
 function tbPilotReset(){
+ tbEnrollmentReset();
  $('tb-pilot-form').hidden=true;$('tb-pilot-player-entry').setAttribute('aria-expanded','false');
  $('tb-pilot-nick').value=tbPilotNick;$('tb-pilot-password').value='';$('tb-pilot-code').value='';
  $('tb-pilot-player-entry').disabled=false;
@@ -2123,6 +2131,7 @@ function tbPilotReset(){
 }
 function tbPilotShow(t,nick=tbPilotNick){
  if(!actual(t)||t.role!=='guest')return;
+ tbEnrollmentReset();
  $('tb-pilot-form').hidden=false;$('tb-pilot-player-entry').setAttribute('aria-expanded','true');
  $('tb-pilot-nick').value=nick;
  tbPilotRender(t);
@@ -2188,7 +2197,7 @@ async function tbPilotAction(activation){
  }
 }
 $('tb-pilot-player-entry').addEventListener('click',()=>{
- if(s.role!=='guest'||s.pilotBusy)return;
+ if(s.role!=='guest'||s.pilotBusy||s.enrollmentBusy)return;
  if(!$('tb-pilot-form').hidden){tbPilotReset();return;}
  tbPilotShow(s);authStatus('Wpisz nick i hasło. Kod jest potrzebny tylko do pierwszej aktywacji.');void tbPilotSync(s);
 });
@@ -2197,7 +2206,31 @@ $('tb-pilot-form').addEventListener('submit',loginPlayer);
 $('tb-pilot-activate').addEventListener('click',()=>tbPilotAction(true));
 window.addEventListener('focus',()=>{if(!$('tb-pilot-form').hidden)void tbPilotSync(s);});
 
-reset('Wybierz sposób logowania. Dostęp graczy: pilotaż jednego konta (Radwanus).');refresh();
+// A13: separate request form; no password, code, grant, or player data.
+function tbEnrollmentReset(){
+ $('tb-enrollment-form').hidden=true;$('tb-enrollment-entry').setAttribute('aria-expanded','false');
+ $('tb-enrollment-nick').value='';$('tb-enrollment-state').textContent='';
+ $('tb-enrollment-submit').disabled=false;$('tb-enrollment-nick').disabled=false;
+}
+$('tb-enrollment-entry').addEventListener('click',()=>{
+ if(s.role!=='guest'||s.pilotBusy||s.enrollmentBusy)return;
+ const opened=!$('tb-enrollment-form').hidden;tbPilotReset();
+ if(!opened){$('tb-enrollment-form').hidden=false;$('tb-enrollment-entry').setAttribute('aria-expanded','true');}
+});
+$('tb-enrollment-form').addEventListener('submit',async e=>{
+ e.preventDefault();const t=s;if(t.role!=='guest'||t.enrollmentBusy||$('tb-enrollment-form').hidden)return;
+ const nick=$('tb-enrollment-nick').value.trim();if(!nick)return;
+ t.enrollmentBusy=true;$('tb-enrollment-submit').disabled=true;$('tb-enrollment-nick').disabled=true;
+ $('tb-enrollment-state').textContent='Wysyłanie…';
+ try{
+  const r=await request(t,'/api/enrollment/request',{method:'POST',body:{nick},token:null});
+  if(r.data?.ok!==true)throw error(503,'Brak potwierdzenia');
+  if(actual(t)){$('tb-enrollment-state').textContent='Zgłoszenie zapisane lub już istnieje. Poczekaj na kontakt zarządcy. Dostęp nie został nadany.';$('tb-enrollment-nick').value='';}
+ }catch(e){if(actual(t))$('tb-enrollment-state').textContent=e.status===429?'Zbyt wiele zgłoszeń. Spróbuj później.':e.status===400?'Sprawdź nick i spróbuj ponownie.':'Nie udało się potwierdzić zgłoszenia. Spróbuj później.';}
+ finally{if(actual(t)){t.enrollmentBusy=false;$('tb-enrollment-submit').disabled=false;$('tb-enrollment-nick').disabled=false;}}
+});
+
+reset('Wybierz sposób logowania lub zgłoś chęć dostępu. Dostęp graczy: pilotaż jednego konta (Radwanus).');refresh();
 
 })();
 </script>

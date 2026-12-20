@@ -1140,7 +1140,14 @@ table td.player,
 #tb-auth-row{justify-content:space-between}
 #tb-auth-entry{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 #tb-auth .tb-entry-link,.tb-owner-panel .tb-entry-link{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:9px 14px;border:1px solid #b98f42;border-radius:7px;background:linear-gradient(180deg,#654170,#342039);color:#fff0c8;font:inherit;font-weight:bold;text-decoration:none}
-#tb-auth #tb-pilot-player-entry{background:linear-gradient(180deg,#f3d37e,#b38a36);color:#211409}
+#tb-auth #tb-pilot-player-entry,#tb-auth #tb-pilot-signin{background:linear-gradient(180deg,#f3d37e,#b38a36);color:#211409}
+#tb-pilot-form{margin:12px 0 6px;padding:14px 0;border-top:1px solid #735b45}
+.tb-pilot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;max-width:1000px}
+.tb-pilot-grid label{display:flex;flex-direction:column;justify-content:space-between;gap:6px;color:#fff2cd;font-size:15px}
+#tb-auth .tb-pilot-grid input{width:100%;min-width:0;box-sizing:border-box}
+#tb-auth .tb-pilot-grid input:disabled{opacity:.55}
+.tb-pilot-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+#tb-pilot-state{color:#d9ebaa;margin:8px 0 0;font-size:14px}
 #tb-auth .tb-entry-link:focus-visible,.tb-owner-panel .tb-entry-link:focus-visible{outline:2px solid #f4d47c;outline-offset:2px}
 @media(max-width:520px){#tb-auth-entry{width:100%}#tb-auth-entry .tb-entry-link,#tb-auth-entry button{flex:1 1 100%;text-align:center}}
 #tb-auth input,#tb-archive-period{background:#21162b;color:#fff4d8;border:1px solid #9a763e;border-radius:7px;min-height:40px;padding:9px 11px;font-size:15px}
@@ -1220,11 +1227,20 @@ table td.player,
 <label for="tb-password" hidden>Password</label><div class="tb-pw-input-row tb-pw-login"><input id="tb-password" type="password" placeholder="Password" aria-label="Password" maxlength="128" required autocomplete="current-password" spellcheck="false" autocapitalize="off"><button id="tb-password-toggle" type="button" class="tb-pw-toggle" aria-controls="tb-password" aria-pressed="false" aria-label="Show password / Pokaż hasło" title="Show password / Pokaż hasło">👁 Pokaż</button></div>
 <button id="tb-login-btn" type="submit">Sign in / Zaloguj</button>
 </form>
-<div id="tb-auth-entry"><a id="tb-pilot-player-entry" class="tb-entry-link" href="./tb-pilot-player-a12.html">👤 Zaloguj jako gracz</a>
+<div id="tb-auth-entry"><button id="tb-pilot-player-entry" type="button" class="tb-entry-link" aria-expanded="false" aria-controls="tb-pilot-form">👤 Zaloguj jako gracz</button>
 <button id="tb-google-login" type="button">🔐 Zarządca / Google</button></div>
 <div id="tb-user-actions" hidden><strong id="tb-user-label"></strong><button id="tb-refresh" type="button">🔄 Odśwież wyniki</button><button id="tb-password-change-btn" type="button" hidden>🔑 Change password / Zmień hasło</button><a id="tb-pilot-admin-entry" class="tb-entry-link" href="./tb-pilot-owner-a12.html" target="_blank" rel="noopener noreferrer" hidden>🔑 Aktywacja kont graczy</a><button id="tb-logout" type="button">Sign out / Wyloguj</button></div>
 
 </div>
+<form id="tb-pilot-form" hidden autocomplete="off" novalidate>
+ <div class="tb-pilot-grid">
+  <label>Nick gracza<input id="tb-pilot-nick" value="Radwanus" autocomplete="username" maxlength="100" required></label>
+  <label>Hasło (minimum 6 znaków)<input id="tb-pilot-password" type="password" autocomplete="current-password" maxlength="128" required></label>
+  <label>Kod aktywacyjny (tylko przy pierwszym użyciu)<input id="tb-pilot-code" type="password" autocomplete="off" maxlength="64"></label>
+ </div>
+ <div class="tb-pilot-actions"><button id="tb-pilot-activate" type="button">Aktywuj konto</button><button id="tb-pilot-signin" type="submit">Zaloguj</button></div>
+ <p id="tb-pilot-state" hidden role="status" aria-live="polite"></p>
+</form>
 <div id="tb-pw-confirmation" hidden role="status" aria-live="polite"></div>
  <form id="tb-password-change-form" hidden autocomplete="off" novalidate style="margin-top:12px">
  <p>Choose your own password (6–128 characters). Longer passphrases are safer. Do not use your game password.</p>
@@ -1653,12 +1669,12 @@ function reset(message='Sign in to see your results.',keepTab=false){
  old.controller.abort();
  s={role:'guest',token:null,gen:null,profile:null,current:null,archive:null,rankings:null,archiveRanks:null,section,detailsPage:0,archiveKind:'krypty',epoch:old.epoch+1,loading:false,controller:new AbortController()};
  old.token=null;old.profile=null;old.current=null;old.archive=null;old.rankings=null;old.archiveRanks=null;old.location=null;old.ownerData=null;old.owner=false;
- clearPrivate();$('tb-login-form').hidden=true;$('tb-user-actions').hidden=true;$('tb-auth-entry').hidden=false;$('tb-pilot-admin-entry').hidden=true;$('tb-google-login').hidden=false;$('manager-login-btn').hidden=false;
+ clearPrivate();tbPilotReset();$('tb-login-form').hidden=true;$('tb-user-actions').hidden=true;$('tb-auth-entry').hidden=false;$('tb-pilot-admin-entry').hidden=true;$('tb-google-login').hidden=false;$('manager-login-btn').hidden=false;
  $('tb-login-btn').disabled=true;$('tb-google-login').disabled=false;$('manager-login-btn').disabled=false;
  authStatus(message);selectTab(section,false);return s;
 }
 function setRole(t,role){
- if(!actual(t))return;t.role=role;$('tb-password-change-btn').hidden=role!=='player';$('tb-login-form').hidden=true;$('tb-google-login').hidden=true;$('manager-login-btn').hidden=true;$('tb-user-actions').hidden=false;$('tb-auth-entry').hidden=true;$('tb-pilot-admin-entry').hidden=role!=='admin';
+ if(!actual(t))return;t.role=role;tbPilotReset();$('tb-password-change-btn').hidden=true;$('tb-login-form').hidden=true;$('tb-google-login').hidden=true;$('manager-login-btn').hidden=true;$('tb-user-actions').hidden=false;$('tb-auth-entry').hidden=true;$('tb-pilot-admin-entry').hidden=role!=='admin';
  $('tab-szczegoly').hidden=false;$('tab-archiwum').hidden=role!=='admin';$('tab-lokalizacja').hidden=role!=='admin';$('tab-lokalizacja').style.display=role==='admin'?'':'none';
  $('tab-uzytkownicy').hidden=!(role==='admin'&&t.owner===true);$('tab-uzytkownicy').style.display=role==='admin'&&t.owner===true?'':'none';
  if(role==='admin'){putText('tb-user-label',t.owner===true?'Właściciel / Owner':'Zarządca / Administrator');const edit=$('manager-edit-btn');edit.href='https://docs.google.com/spreadsheets/d/'+SHEET+'/edit#gid=720098777';edit.style.display='';}
@@ -1701,7 +1717,7 @@ async function loadDetails(t,page=0){
  if(t.role==='player'){
   if(!t.profile.detailPages){renderDetails(t,[],0,1,0);return;}
   if(page<0||page>=t.profile.detailPages)return;
-  const r=verifyPage(await request(t,'/api/me/details?page='+page+'&generation='+t.gen),t,page,t.gen);
+  const r=await request(t,'/api/pilot/details?page='+page);tbPilotValidatePage(r.data,t.profile,page);
   if(r.data.totalRows!==t.profile.detailCount||r.data.totalPages!==t.profile.detailPages)throw error(409,'Profile changed.');
   renderDetails(t,r.data.rows,page,r.data.totalPages,r.data.totalRows);
  }else{
@@ -1792,18 +1808,7 @@ function selectTab(name,load=true){tbHideRankTip();
  if(['wyniki','epickie'].includes(name)&&t.role==='admin')promise=loadCurrent(t);
  promise?.catch(e=>handleError(t,e));
 }
-async function loginPlayer(event){
- event.preventDefault();const nick=$('tb-nick').value.trim(),password=$('tb-password').value;$('tb-password').value='';
- const t=reset('Signing in…',true);$('tb-login-btn').disabled=true;$('tb-google-login').disabled=true;$('manager-login-btn').disabled=true;
- try{
-  const credentials=await tbLoginCredential(t,nick,password);
-  const result=await request(t,'/api/login',{method:'POST',body:credentials,token:null});
-  if(typeof result.data.token!=='string')throw error(503,'Invalid login response.');
-  t.token=result.data.token;const r=await request(t,'/api/me');
-  if(!r.generation||!r.data.nick)throw error(503,'Invalid profile response.');
-  t.gen=r.generation;t.profile=r.data;await loadRules(t);setRole(t,'player');renderRanks(t);authStatus('Signed in · your own results only','ok');selectTab(['winners','punktacja'].includes(t.section)?'wyniki':t.section);
- }catch(e){handleError(t,e);}
-}
+async function loginPlayer(event){event.preventDefault();return tbPilotAction(false);}
 function loginAdmin(){
  if(!window.google?.accounts?.oauth2){authStatus('Google login is still loading. Please try again.','error');return;}
  const t=reset('Opening Google sign-in…',true);$('tb-login-btn').disabled=true;$('tb-google-login').disabled=true;$('manager-login-btn').disabled=true;
@@ -1819,14 +1824,15 @@ function loginAdmin(){
 }
 async function logout(){
  const old=s,token=old.token,role=old.role;reset('Signed out.',true);
- if(role==='player'&&token){try{await fetch(API+'/api/logout',{method:'POST',headers:{Authorization:'Bearer '+token},cache:'no-store',credentials:'omit',redirect:'error'});}catch{}}
+ if(role==='player'&&token){try{await fetch(API+'/api/pilot/logout',{method:'POST',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},body:'{}',cache:'no-store',credentials:'omit',redirect:'error'});}catch{}}
 }
 async function refresh(){
  const t=s;if(!actual(t)||t.rechecking)return;t.rechecking=true;
  try{
-  if(t.role==='guest'){await loadRules(t);return;}
+  if(t.role==='guest'){await loadRules(t);if(!$('tb-pilot-form').hidden)await tbPilotSync(t);return;}
+  if(t.role==='player'){const r=await request(t,'/api/pilot/me');tbPilotValidateProfile(r.data,t.profile.nick);if(JSON.stringify(r.data)!==JSON.stringify(t.profile))throw error(409,'Profile changed.');authStatus('Zalogowano · wyłącznie własne wyniki','ok');return;}
   if(t.role==='admin'&&(await tbOwnerCheck(t))!==(t.owner===true))throw error(403,'Site role changed.');
-  const r=await request(t,t.role==='player'?'/api/me':'/api/admin/rankings?page=0');
+  const r=await request(t,'/api/admin/rankings?page=0');
   if(t.role==='player'&&r.data.nick!==t.profile.nick)throw error(401,'Identity changed.');
   if(r.generation===t.gen)return;
   // Atomically discard all cached private data; never mix generations.
@@ -1891,7 +1897,7 @@ function tbClearPw(){
  const banner=$('tb-pw-confirmation');banner.hidden=true;banner.textContent='';
 }
 function tbOpenPw(){
- if(s.role!=='player'||!actual(s)||$('tb-pw-submit').disabled)return;
+ if(s.role!=='legacy-player'||!actual(s)||$('tb-pw-submit').disabled)return;
  const form=$('tb-password-change-form');
  if(!form.hidden){tbClearPw();$('tb-password-change-btn').hidden=false;return;}
  form.hidden=false;$('tb-pw-status').textContent='';$('tb-pw-status').dataset.kind='';
@@ -1906,7 +1912,7 @@ function tbPasswordProblem(p,nick){
  return '';
 }
 async function tbChangePassword(event){
- event.preventDefault();const t=s;if(!actual(t)||t.role!=='player'||$('tb-pw-submit').disabled)return;
+ event.preventDefault();const t=s;if(!actual(t)||t.role!=='legacy-player'||$('tb-pw-submit').disabled)return;
  const old=$('tb-pw-current').value,chosen=$('tb-pw-new').value,confirm=$('tb-pw-confirm').value;
  if(!old||old.length>128){tbPwMessage('Enter your current password. / Wpisz dotychczasowe hasło.','error','tb-pw-current');return;}
  const problem=tbPasswordProblem(chosen,t.profile.nick);
@@ -1938,7 +1944,7 @@ async function tbChangePassword(event){
 }
 for(const id of tbAllPwFields)$(id+'-toggle').addEventListener('click',()=>{if(!$(id).disabled)tbSetPwVisible(id,$(id).type==='password');});
 $('tb-password-change-btn').addEventListener('click',tbOpenPw);
-$('tb-pw-cancel').addEventListener('click',()=>{if($('tb-pw-submit').disabled)return;tbClearPw();if(s.role==='player')$('tb-password-change-btn').hidden=false;});
+$('tb-pw-cancel').addEventListener('click',()=>{if($('tb-pw-submit').disabled)return;tbClearPw();$('tb-password-change-btn').hidden=true;});
 $('tb-password-change-form').addEventListener('submit',tbChangePassword);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)tbMaskPasswords();});
 window.addEventListener('blur',tbMaskPasswords);
@@ -2086,6 +2092,110 @@ async function tbOwnerChange(t,a){
 }
 $('tb-owner-refresh').addEventListener('click',()=>loadOwner(s,true));
 $('tb-owner-filter').addEventListener('input',()=>{if(s.owner===true&&s.ownerData)tbOwnerRender(s,s.ownerData);});
+
+// A12 pilot: one account, existing private Worker routes, no browser token persistence.
+// Only a public random grant salt is remembered to restore the disabled activation button.
+const tbPilotNick='Radwanus',tbPilotMarker='jwr:a12:activated:Radwanus';
+let tbPilotSalt=null;
+const tbPilotSaltValid=x=>typeof x==='string'&&/^[a-f0-9]{32}$/.test(x);
+try{const x=localStorage.getItem(tbPilotMarker);if(tbPilotSaltValid(x))tbPilotSalt=x;}catch{}
+function tbPilotRender(t=s){
+ const locked=$('tb-pilot-nick').value.trim()===tbPilotNick&&tbPilotSaltValid(tbPilotSalt);
+ const busy=!!t.pilotBusy;
+ $('tb-pilot-activate').disabled=busy||locked;
+ $('tb-pilot-signin').disabled=busy;
+ $('tb-pilot-code').disabled=busy||locked;
+ $('tb-pilot-nick').disabled=busy;
+ $('tb-pilot-password').disabled=busy;
+ $('tb-pilot-state').hidden=!locked;
+ $('tb-pilot-state').textContent=locked?'Konto aktywowane. Użyj przycisku Zaloguj.':'';
+}
+function tbPilotRemember(salt){
+ tbPilotSalt=tbPilotSaltValid(salt)?salt:null;
+ try{if(tbPilotSalt)localStorage.setItem(tbPilotMarker,tbPilotSalt);else localStorage.removeItem(tbPilotMarker);}catch{}
+ tbPilotRender();
+}
+function tbPilotReset(){
+ $('tb-pilot-form').hidden=true;$('tb-pilot-player-entry').setAttribute('aria-expanded','false');
+ $('tb-pilot-nick').value=tbPilotNick;$('tb-pilot-password').value='';$('tb-pilot-code').value='';
+ $('tb-pilot-player-entry').disabled=false;
+ tbPilotRender();
+}
+function tbPilotShow(t,nick=tbPilotNick){
+ if(!actual(t)||t.role!=='guest')return;
+ $('tb-pilot-form').hidden=false;$('tb-pilot-player-entry').setAttribute('aria-expanded','true');
+ $('tb-pilot-nick').value=nick;
+ tbPilotRender(t);
+}
+function tbPilotReadSalt(r){
+ if(r.data?.scheme!=='PBKDF2-SHA256-600000-A12-V2'||!tbPilotSaltValid(r.data.kdfSalt))throw error(503,'Nieobsługiwana metoda logowania.');
+ return r.data.kdfSalt;
+}
+async function tbPilotSync(t=s){
+ if(!actual(t)||t.role!=='guest'||t.pilotBusy||!tbPilotSalt||t.pilotSync)return;
+ const marker=tbPilotSalt;t.pilotSync=true;
+ try{
+  const salt=tbPilotReadSalt(await request(t,'/api/pilot/salt',{token:null}));
+  if(actual(t)&&!t.pilotBusy&&marker===tbPilotSalt&&salt!==marker)tbPilotRemember(null);
+ }catch(e){if(actual(t)&&!t.pilotBusy&&marker===tbPilotSalt&&(e.status===401||e.status===403))tbPilotRemember(null);}
+ finally{t.pilotSync=false;}
+}
+async function tbPilotDerive(t,password){
+ if(typeof password!=='string'||password.length<6||password.length>128||new TextEncoder().encode(password).length>256)throw error(400,'Hasło musi mieć od 6 do 128 znaków.');
+ let salt;try{salt=tbPilotReadSalt(await request(t,'/api/pilot/salt',{token:null}));}
+ catch(e){if(actual(t)&&(e.status===401||e.status===403))tbPilotRemember(null);throw e;}
+ if(tbPilotSalt&&salt!==tbPilotSalt)tbPilotRemember(null);
+ const enc=new TextEncoder(),key=await crypto.subtle.importKey('raw',enc.encode(password),{name:'PBKDF2'},false,['deriveBits']);
+ const value=await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:enc.encode('tb-pilot-a12-browser-v2|'+salt),iterations:600000},key,256);
+ if(!actual(t))throw error(499,'Cancelled');
+ return {salt,proof:tbPwHex(value)};
+}
+const tbPilotNum=x=>Number.isSafeInteger(x)&&x>=0;
+function tbPilotValidateProfile(v,nick){
+ if(!v||nick!==tbPilotNick||v.nick!==nick||typeof v.period!=='string'||!v.crypt||!v.epic||!v.crypt.breakdown||!v.epic.breakdown||![v.crypt.rank,v.crypt.points,v.crypt.lootBoxes,v.epic.rank,v.epic.total,v.detailCount,v.detailPages,...cryptKeys.map(k=>v.crypt.breakdown[k]),...epicKeys.map(k=>v.epic.breakdown[k])].every(tbPilotNum)||v.detailPages!==Math.ceil(v.detailCount/200)||v.detailPages>2001)throw error(503,'Nieprawidłowe dane konta.');
+}
+function tbPilotValidatePage(v,p,page){
+ if(!v||v.period!==p.period||v.page!==page||v.totalRows!==p.detailCount||v.totalPages!==p.detailPages||!Array.isArray(v.rows)||v.rows.length!==Math.min(200,p.detailCount-page*200)||v.rows.some(r=>!r||!['date','type','source'].every(k=>typeof r[k]==='string')||!tbPilotNum(r.points)||!tbPilotNum(r.count)||r.count<1))throw error(409,'Niezgodność danych.');
+}
+async function tbPilotAction(activation){
+ if(s.role!=='guest'||s.pilotBusy||$('tb-pilot-form').hidden||(activation&&$('tb-pilot-activate').disabled))return;
+ const nick=$('tb-pilot-nick').value.trim(),password=$('tb-pilot-password').value,code=$('tb-pilot-code').value.trim();
+ const t=reset(activation?'Aktywacja konta…':'Logowanie gracza…',true);
+ t.pilotBusy=true;tbPilotShow(t,nick);$('tb-pilot-player-entry').disabled=true;$('tb-google-login').disabled=true;$('manager-login-btn').disabled=true;
+ try{
+  const {salt,proof}=await tbPilotDerive(t,password);
+  if(activation){
+   const r=await request(t,'/api/pilot/activate',{method:'POST',body:{nick,activationCode:code,passwordProof:proof},token:null});
+   if(r.data?.ok!==true||nick!==tbPilotNick)throw error(503,'Brak potwierdzenia aktywacji.');
+   tbPilotRemember(salt);authStatus('Aktywacja zakończona. Wpisz ponownie swoje hasło i kliknij Zaloguj.','ok');return;
+  }
+  const r=await request(t,'/api/pilot/login',{method:'POST',body:{nick,passwordProof:proof},token:null});
+  if(r.data?.nick!==nick||nick!==tbPilotNick||!/^[a-f0-9]{64}$/.test(r.data?.token||''))throw error(503,'Nieprawidłowa odpowiedź logowania.');
+  t.token=r.data.token;
+  const me=await request(t,'/api/pilot/me');tbPilotValidateProfile(me.data,nick);
+  t.profile=me.data;t.period=me.data.period;
+  // Pilot responses intentionally omit the generation header. Worker pins every profile/page to
+  // the approved generation; it rejects stale grants. Never route a pilot token to the legacy API.
+  await loadRules(t);if(!actual(t))return;
+  tbPilotRemember(salt);setRole(t,'player');renderRanks(t);authStatus('Zalogowano · wyłącznie własne wyniki','ok');selectTab('wyniki');
+ }catch(e){
+  if(actual(t)){
+   const message=e.status===401||e.status===403?'Nieprawidłowe dane logowania, kod lub dostęp cofnięty.':e.status===429?'Za dużo prób. Spróbuj ponownie później.':(e.status===400?e.message:'Nie udało się potwierdzić operacji. Spróbuj ponownie.');
+   const n=reset(message,true);tbPilotShow(n,nick);authStatus(message,'error');
+  }
+ }finally{
+  if(actual(t)){t.pilotBusy=false;$('tb-pilot-player-entry').disabled=false;$('tb-google-login').disabled=false;$('manager-login-btn').disabled=false;$('tb-pilot-password').value='';$('tb-pilot-code').value='';tbPilotRender(t);}
+ }
+}
+$('tb-pilot-player-entry').addEventListener('click',()=>{
+ if(s.role!=='guest'||s.pilotBusy)return;
+ if(!$('tb-pilot-form').hidden){tbPilotReset();return;}
+ tbPilotShow(s);authStatus('Wpisz nick i hasło. Kod jest potrzebny tylko do pierwszej aktywacji.');void tbPilotSync(s);
+});
+$('tb-pilot-nick').addEventListener('input',()=>tbPilotRender(s));
+$('tb-pilot-form').addEventListener('submit',loginPlayer);
+$('tb-pilot-activate').addEventListener('click',()=>tbPilotAction(true));
+window.addEventListener('focus',()=>{if(!$('tb-pilot-form').hidden)void tbPilotSync(s);});
 
 reset('Wybierz sposób logowania. Dostęp graczy: pilotaż jednego konta (Radwanus).');refresh();
 

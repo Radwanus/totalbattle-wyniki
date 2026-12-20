@@ -1401,7 +1401,7 @@ table td.player,
       <p>Wybierz osoby spośród edytorów arkusza TotalBattle_Dane. Właściciel ma stałe, nadrzędne uprawnienia. Zmiany dotyczą tylko strony, nie współdzielenia arkusza Google.</p>
       <div class="tb-owner-table"><table><thead><tr><th>Konto Google</th><th>Arkusz</th><th>Dostęp do strony</th><th>Akcja</th></tr></thead><tbody id="tb-owner-admins"></tbody></table></div>
       <h3>Konta graczy</h3>
-      <p>Aktualnie dostępny jest pilotaż jednego konta (Radwanus). Pozostałe konta pozostają zablokowane.</p>
+      <p>Konta graczy wymagają potwierdzonego zgłoszenia i indywidualnego kodu aktywacyjnego.</p>
       <p><a id="tb-pilot-owner-entry" class="tb-entry-link" href="./tb-pilot-owner-a12.html" target="_blank" rel="noopener noreferrer">🔑 Otwórz panel zgłoszeń i aktywacji</a></p>
       <label for="tb-owner-filter" hidden>Szukaj gracza</label> <input id="tb-owner-filter" type="search" placeholder="Nick" hidden>
       <div class="tb-owner-table tb-owner-player-table" hidden><table><thead><tr><th>Gracz</th><th>Hasło startowe</th></tr></thead><tbody id="tb-owner-players"></tbody></table></div>
@@ -1724,7 +1724,7 @@ async function loadDetails(t,page=0){
  if(t.role==='player'){
   if(!t.profile.detailPages){renderDetails(t,[],0,1,0);return;}
   if(page<0||page>=t.profile.detailPages)return;
-  const r=await request(t,'/api/pilot/details?page='+page);tbPilotValidatePage(r.data,t.profile,page);
+  const r=await request(t,tbPlayerRoute(t.profile.nick)+'/details?page='+page);tbPilotValidatePage(r.data,t.profile,page);
   if(r.data.totalRows!==t.profile.detailCount||r.data.totalPages!==t.profile.detailPages)throw error(409,'Profile changed.');
   renderDetails(t,r.data.rows,page,r.data.totalPages,r.data.totalRows);
  }else{
@@ -1830,14 +1830,14 @@ function loginAdmin(){
  },error_callback:()=>{if(actual(t))handleError(t,error(401,'Google sign-in cancelled.'));}});c.requestAccessToken({prompt:'select_account'});}catch(e){handleError(t,e);}
 }
 async function logout(){
- const old=s,token=old.token,role=old.role;reset('Signed out.',true);
- if(role==='player'&&token){try{await fetch(API+'/api/pilot/logout',{method:'POST',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},body:'{}',cache:'no-store',credentials:'omit',redirect:'error'});}catch{}}
+ const old=s,token=old.token,role=old.role,oldNick=old.profile?.nick;reset('Signed out.',true);
+ if(role==='player'&&token){try{await fetch(API+tbPlayerRoute(oldNick)+'/logout',{method:'POST',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},body:'{}',cache:'no-store',credentials:'omit',redirect:'error'});}catch{}}
 }
 async function refresh(){
  const t=s;if(!actual(t)||t.rechecking)return;t.rechecking=true;
  try{
   if(t.role==='guest'){await loadRules(t);if(!$('tb-pilot-form').hidden)await tbPilotSync(t);return;}
-  if(t.role==='player'){const r=await request(t,'/api/pilot/me');tbPilotValidateProfile(r.data,t.profile.nick);if(JSON.stringify(r.data)!==JSON.stringify(t.profile))throw error(409,'Profile changed.');authStatus('Zalogowano · wyłącznie własne wyniki','ok');return;}
+  if(t.role==='player'){const r=await request(t,tbPlayerRoute(t.profile.nick)+'/me');tbPilotValidateProfile(r.data,t.profile.nick);if(JSON.stringify(r.data)!==JSON.stringify(t.profile))throw error(409,'Profile changed.');authStatus('Zalogowano · wyłącznie własne wyniki','ok');return;}
   if(t.role==='admin'&&(await tbOwnerCheck(t))!==(t.owner===true))throw error(403,'Site role changed.');
   const r=await request(t,'/api/admin/rankings?page=0');
   if(t.role==='player'&&r.data.nick!==t.profile.nick)throw error(401,'Identity changed.');
@@ -2103,11 +2103,15 @@ $('tb-owner-filter').addEventListener('input',()=>{if(s.owner===true&&s.ownerDat
 // A12 pilot: one account, existing private Worker routes, no browser token persistence.
 // Only a public random grant salt is remembered to restore the disabled activation button.
 const tbPilotNick='Radwanus',tbPilotMarker='jwr:a12:activated:Radwanus';
-let tbPilotSalt=null;
+const tbPlayerRoute=nick=>nick===tbPilotNick?'/api/pilot':'/api/player-a15';
+const tbPlayerNick=()=> $('tb-pilot-nick').value.trim().normalize('NFC');
+const tbPlayerMarker=nick=>nick===tbPilotNick?tbPilotMarker:'jwr:a15:activated:'+nick;
+const tbPlayerSaltRoute=nick=>tbPlayerRoute(nick)+'/salt'+(nick===tbPilotNick?'':'?nick='+encodeURIComponent(nick));
 const tbPilotSaltValid=x=>typeof x==='string'&&/^[a-f0-9]{32}$/.test(x);
-try{const x=localStorage.getItem(tbPilotMarker);if(tbPilotSaltValid(x))tbPilotSalt=x;}catch{}
+const tbPlayerMarkers=new Map();
+function tbPlayerRemembered(nick){if(tbPlayerMarkers.has(nick))return tbPlayerMarkers.get(nick);try{const x=localStorage.getItem(tbPlayerMarker(nick));return tbPilotSaltValid(x)?x:null;}catch{return null;}}
 function tbPilotRender(t=s){
- const locked=$('tb-pilot-nick').value.trim()===tbPilotNick&&tbPilotSaltValid(tbPilotSalt);
+ const locked=tbPilotSaltValid(tbPlayerRemembered(tbPlayerNick()));
  const busy=!!t.pilotBusy;
  $('tb-pilot-activate').disabled=busy||locked;
  $('tb-pilot-signin').disabled=busy;
@@ -2117,9 +2121,9 @@ function tbPilotRender(t=s){
  $('tb-pilot-state').hidden=!locked;
  $('tb-pilot-state').textContent=locked?'Konto aktywowane. Użyj przycisku Zaloguj.':'';
 }
-function tbPilotRemember(salt){
- tbPilotSalt=tbPilotSaltValid(salt)?salt:null;
- try{if(tbPilotSalt)localStorage.setItem(tbPilotMarker,tbPilotSalt);else localStorage.removeItem(tbPilotMarker);}catch{}
+function tbPilotRemember(salt,nick=tbPlayerNick()){
+ const value=tbPilotSaltValid(salt)?salt:null;tbPlayerMarkers.set(nick,value);
+ try{if(value)localStorage.setItem(tbPlayerMarker(nick),value);else localStorage.removeItem(tbPlayerMarker(nick));}catch{}
  tbPilotRender();
 }
 function tbPilotReset(){
@@ -2141,19 +2145,20 @@ function tbPilotReadSalt(r){
  return r.data.kdfSalt;
 }
 async function tbPilotSync(t=s){
- if(!actual(t)||t.role!=='guest'||t.pilotBusy||!tbPilotSalt||t.pilotSync)return;
- const marker=tbPilotSalt;t.pilotSync=true;
+ const nick=tbPlayerNick(),marker=tbPlayerRemembered(nick);
+ if(!actual(t)||t.role!=='guest'||t.pilotBusy||!marker||t.pilotSync)return;
+ t.pilotSync=true;
  try{
-  const salt=tbPilotReadSalt(await request(t,'/api/pilot/salt',{token:null}));
-  if(actual(t)&&!t.pilotBusy&&marker===tbPilotSalt&&salt!==marker)tbPilotRemember(null);
- }catch(e){if(actual(t)&&!t.pilotBusy&&marker===tbPilotSalt&&(e.status===401||e.status===403))tbPilotRemember(null);}
+  const salt=tbPilotReadSalt(await request(t,tbPlayerSaltRoute(nick),{token:null}));
+  if(actual(t)&&!t.pilotBusy&&nick===tbPlayerNick()&&marker===tbPlayerRemembered(nick)&&salt!==marker)tbPilotRemember(null,nick);
+ }catch(e){if(actual(t)&&!t.pilotBusy&&nick===tbPlayerNick()&&marker===tbPlayerRemembered(nick)&&(e.status===401||e.status===403))tbPilotRemember(null,nick);}
  finally{t.pilotSync=false;}
 }
-async function tbPilotDerive(t,password){
+async function tbPilotDerive(t,password,nick){
  if(typeof password!=='string'||password.length<6||password.length>128||new TextEncoder().encode(password).length>256)throw error(400,'Hasło musi mieć od 6 do 128 znaków.');
- let salt;try{salt=tbPilotReadSalt(await request(t,'/api/pilot/salt',{token:null}));}
- catch(e){if(actual(t)&&(e.status===401||e.status===403))tbPilotRemember(null);throw e;}
- if(tbPilotSalt&&salt!==tbPilotSalt)tbPilotRemember(null);
+ let salt;try{salt=tbPilotReadSalt(await request(t,tbPlayerSaltRoute(nick),{token:null}));}
+ catch(e){if(actual(t)&&(e.status===401||e.status===403))tbPilotRemember(null,nick);throw e;}
+ const marker=tbPlayerRemembered(nick);if(marker&&salt!==marker)tbPilotRemember(null,nick);
  const enc=new TextEncoder(),key=await crypto.subtle.importKey('raw',enc.encode(password),{name:'PBKDF2'},false,['deriveBits']);
  const value=await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:enc.encode('tb-pilot-a12-browser-v2|'+salt),iterations:600000},key,256);
  if(!actual(t))throw error(499,'Cancelled');
@@ -2161,32 +2166,32 @@ async function tbPilotDerive(t,password){
 }
 const tbPilotNum=x=>Number.isSafeInteger(x)&&x>=0;
 function tbPilotValidateProfile(v,nick){
- if(!v||nick!==tbPilotNick||v.nick!==nick||typeof v.period!=='string'||!v.crypt||!v.epic||!v.crypt.breakdown||!v.epic.breakdown||![v.crypt.rank,v.crypt.points,v.crypt.lootBoxes,v.epic.rank,v.epic.total,v.detailCount,v.detailPages,...cryptKeys.map(k=>v.crypt.breakdown[k]),...epicKeys.map(k=>v.epic.breakdown[k])].every(tbPilotNum)||v.detailPages!==Math.ceil(v.detailCount/200)||v.detailPages>2001)throw error(503,'Nieprawidłowe dane konta.');
+ if(!v||v.nick!==nick||typeof v.period!=='string'||!v.crypt||!v.epic||!v.crypt.breakdown||!v.epic.breakdown||![v.crypt.rank,v.crypt.points,v.crypt.lootBoxes,v.epic.rank,v.epic.total,v.detailCount,v.detailPages,...cryptKeys.map(k=>v.crypt.breakdown[k]),...epicKeys.map(k=>v.epic.breakdown[k])].every(tbPilotNum)||v.detailPages!==Math.ceil(v.detailCount/200)||v.detailPages>2001)throw error(503,'Nieprawidłowe dane konta.');
 }
 function tbPilotValidatePage(v,p,page){
  if(!v||v.period!==p.period||v.page!==page||v.totalRows!==p.detailCount||v.totalPages!==p.detailPages||!Array.isArray(v.rows)||v.rows.length!==Math.min(200,p.detailCount-page*200)||v.rows.some(r=>!r||!['date','type','source'].every(k=>typeof r[k]==='string')||!tbPilotNum(r.points)||!tbPilotNum(r.count)||r.count<1))throw error(409,'Niezgodność danych.');
 }
 async function tbPilotAction(activation){
  if(s.role!=='guest'||s.pilotBusy||$('tb-pilot-form').hidden||(activation&&$('tb-pilot-activate').disabled))return;
- const nick=$('tb-pilot-nick').value.trim(),password=$('tb-pilot-password').value,code=$('tb-pilot-code').value.trim();
+ const nick=tbPlayerNick(),password=$('tb-pilot-password').value,code=$('tb-pilot-code').value.trim();
  const t=reset(activation?'Aktywacja konta…':'Logowanie gracza…',true);
  t.pilotBusy=true;tbPilotShow(t,nick);$('tb-pilot-player-entry').disabled=true;$('tb-google-login').disabled=true;$('manager-login-btn').disabled=true;
  try{
-  const {salt,proof}=await tbPilotDerive(t,password);
+  const {salt,proof}=await tbPilotDerive(t,password,nick);
   if(activation){
-   const r=await request(t,'/api/pilot/activate',{method:'POST',body:{nick,activationCode:code,passwordProof:proof},token:null});
-   if(r.data?.ok!==true||nick!==tbPilotNick)throw error(503,'Brak potwierdzenia aktywacji.');
-   tbPilotRemember(salt);authStatus('Aktywacja zakończona. Wpisz ponownie swoje hasło i kliknij Zaloguj.','ok');return;
+   const r=await request(t,tbPlayerRoute(nick)+'/activate',{method:'POST',body:{nick,activationCode:code,passwordProof:proof},token:null});
+   if(r.data?.ok!==true)throw error(503,'Brak potwierdzenia aktywacji.');
+   tbPilotRemember(salt,nick);authStatus('Aktywacja zakończona. Wpisz ponownie swoje hasło i kliknij Zaloguj.','ok');return;
   }
-  const r=await request(t,'/api/pilot/login',{method:'POST',body:{nick,passwordProof:proof},token:null});
-  if(r.data?.nick!==nick||nick!==tbPilotNick||!/^[a-f0-9]{64}$/.test(r.data?.token||''))throw error(503,'Nieprawidłowa odpowiedź logowania.');
+  const r=await request(t,tbPlayerRoute(nick)+'/login',{method:'POST',body:{nick,passwordProof:proof},token:null});
+  if(r.data?.nick!==nick||!/^[a-f0-9]{64}$/.test(r.data?.token||''))throw error(503,'Nieprawidłowa odpowiedź logowania.');
   t.token=r.data.token;
-  const me=await request(t,'/api/pilot/me');tbPilotValidateProfile(me.data,nick);
+  const me=await request(t,tbPlayerRoute(nick)+'/me');tbPilotValidateProfile(me.data,nick);
   t.profile=me.data;t.period=me.data.period;
   // Pilot responses intentionally omit the generation header. Worker pins every profile/page to
   // the approved generation; it rejects stale grants. Never route a pilot token to the legacy API.
   await loadRules(t);if(!actual(t))return;
-  tbPilotRemember(salt);setRole(t,'player');renderRanks(t);authStatus('Zalogowano · wyłącznie własne wyniki','ok');selectTab('wyniki');
+  tbPilotRemember(salt,nick);setRole(t,'player');renderRanks(t);authStatus('Zalogowano · wyłącznie własne wyniki','ok');selectTab('wyniki');
  }catch(e){
   if(actual(t)){
    const message=e.status===401||e.status===403?'Nieprawidłowe dane logowania, kod lub dostęp cofnięty.':e.status===429?'Za dużo prób. Spróbuj ponownie później.':(e.status===400?e.message:'Nie udało się potwierdzić operacji. Spróbuj ponownie.');
@@ -2201,7 +2206,7 @@ $('tb-pilot-player-entry').addEventListener('click',()=>{
  if(!$('tb-pilot-form').hidden){tbPilotReset();return;}
  tbPilotShow(s);authStatus('Wpisz nick i hasło. Kod jest potrzebny tylko do pierwszej aktywacji.');void tbPilotSync(s);
 });
-$('tb-pilot-nick').addEventListener('input',()=>tbPilotRender(s));
+$('tb-pilot-nick').addEventListener('input',()=>{tbPilotRender(s);void tbPilotSync(s);});
 $('tb-pilot-form').addEventListener('submit',loginPlayer);
 $('tb-pilot-activate').addEventListener('click',()=>tbPilotAction(true));
 window.addEventListener('focus',()=>{if(!$('tb-pilot-form').hidden)void tbPilotSync(s);});
@@ -2230,7 +2235,7 @@ $('tb-enrollment-form').addEventListener('submit',async e=>{
  finally{if(actual(t)){t.enrollmentBusy=false;$('tb-enrollment-submit').disabled=false;$('tb-enrollment-nick').disabled=false;}}
 });
 
-reset('Wybierz sposób logowania lub zgłoś chęć dostępu. Dostęp graczy: pilotaż jednego konta (Radwanus).');refresh();
+reset('Wybierz sposób logowania lub zgłoś chęć dostępu. Dostęp graczy wymaga indywidualnej aktywacji.');refresh();
 
 })();
 </script>

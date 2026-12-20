@@ -1240,7 +1240,7 @@ table td.player,
  <div class="tb-pilot-grid">
   <label>Nick gracza<input id="tb-pilot-nick" value="Radwanus" autocomplete="username" maxlength="100" required></label>
   <label>Hasło (minimum 6 znaków)<input id="tb-pilot-password" type="password" autocomplete="current-password" maxlength="128" required></label>
-  <label>Kod aktywacyjny (tylko przy pierwszym użyciu)<input id="tb-pilot-code" type="password" autocomplete="off" maxlength="64"></label>
+  <label>Kod aktywacyjny (8 cyfr, tylko przy pierwszym użyciu)<input id="tb-pilot-code" type="text" inputmode="numeric" autocomplete="one-time-code" autocapitalize="off" spellcheck="false" maxlength="64" placeholder="8 cyfr"></label>
  </div>
  <div class="tb-pilot-actions"><button id="tb-pilot-activate" type="button">Aktywuj konto</button><button id="tb-pilot-signin" type="submit">Zaloguj</button></div>
  <p id="tb-pilot-state" hidden role="status" aria-live="polite"></p>
@@ -2207,7 +2207,7 @@ async function tbPilotAction(activation){
   tbPilotRemember(salt,nick);setRole(t,'player');renderRanks(t);authStatus('Zalogowano · wyłącznie własne wyniki','ok');selectTab('wyniki');
  }catch(e){
   if(actual(t)){
-   const message=e.status===401||e.status===403?'Nieprawidłowe dane logowania, kod lub dostęp cofnięty.':e.status===429?'Za dużo prób. Spróbuj ponownie później.':(e.status===400?e.message:'Nie udało się potwierdzić operacji. Spróbuj ponownie.');
+   const message=e.status===401||e.status===403?(activation?'Nieprawidłowy lub wygasły kod, brak dostępu albo limit prób. Po kilku błędach poproś administratora o nowy kod.':'Nieprawidłowe dane logowania lub dostęp cofnięty.'):e.status===429?'Za dużo prób. Spróbuj ponownie później.':(e.status===400?e.message:'Nie udało się potwierdzić operacji. Spróbuj ponownie.');
    const n=reset(message,true);tbPilotShow(n,nick);authStatus(message,'error');
   }
  }finally{
@@ -2283,7 +2283,7 @@ async function tbA17Review(t,x,yes){
 async function tbA17Issue(t,x){
  if(!actual(t)||!t.playerAdmin||t.a17Busy||!window.confirm('Potwierdzasz aktualne członkostwo i dokładną tożsamość '+x.nick+'?'))return;
  t.a17Busy=true;tbA17Secret('tb-a17-code');
- try{const r=await request(t,'/api/owner/accounts/issue',{method:'POST',body:{id:x.id,nick:x.nick,confirmCurrentMembership:true}});if(!actual(t))return;if(r.data.nick!==x.nick||!/^[a-f0-9]{64}$/.test(r.data.activationCode||''))throw error(503,'Nieprawidłowy kod.');
+ try{const r=await request(t,'/api/owner/accounts/issue',{method:'POST',body:{id:x.id,nick:x.nick,confirmCurrentMembership:true}});if(!actual(t))return;if(r.data.nick!==x.nick||!/^(?:[0-9]{8}|[a-f0-9]{64})$/.test(r.data.activationCode||''))throw error(503,'Nieprawidłowy kod.');
   tbA17Secret('tb-a17-code','Kod dla '+x.nick+' (15 minut) — przekaż wyłącznie prywatnie:\n'+r.data.activationCode);putText('tb-a17-message','Kod wydany.');await tbA17Manage(t,true);
  }catch(e){if(actual(t))putText('tb-a17-message','Wydanie kodu niepotwierdzone.');if(e.status===401||e.status===403)handleError(t,e);}finally{t.a17Busy=false;}
 }

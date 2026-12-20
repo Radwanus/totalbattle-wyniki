@@ -1138,6 +1138,11 @@ table td.player,
 #tb-auth{max-width:1100px;margin:12px auto 18px;padding:14px 18px;border:1px solid #b78a42;border-radius:11px;background:rgba(22,12,30,.94);color:#fff2cd;box-shadow:0 6px 21px #0006}
 #tb-auth-row,#tb-login-form,#tb-user-actions,#tb-details-controls,#tb-archive-controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 #tb-auth-row{justify-content:space-between}
+#tb-auth-entry{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+#tb-auth .tb-entry-link,.tb-owner-panel .tb-entry-link{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:9px 14px;border:1px solid #b98f42;border-radius:7px;background:linear-gradient(180deg,#654170,#342039);color:#fff0c8;font:inherit;font-weight:bold;text-decoration:none}
+#tb-auth #tb-pilot-player-entry{background:linear-gradient(180deg,#f3d37e,#b38a36);color:#211409}
+#tb-auth .tb-entry-link:focus-visible,.tb-owner-panel .tb-entry-link:focus-visible{outline:2px solid #f4d47c;outline-offset:2px}
+@media(max-width:520px){#tb-auth-entry{width:100%}#tb-auth-entry .tb-entry-link,#tb-auth-entry button{flex:1 1 100%;text-align:center}}
 #tb-auth input,#tb-archive-period{background:#21162b;color:#fff4d8;border:1px solid #9a763e;border-radius:7px;min-height:40px;padding:9px 11px;font-size:15px}
 #tb-auth input{width:clamp(125px,25vw,230px)}
 #tb-auth button,#tb-details-controls button{background:linear-gradient(180deg,#654170,#342039);border:1px solid #b98f42;color:#fff0c8;padding:9px 14px;min-height:40px;border-radius:7px;font:inherit;font-weight:bold;cursor:pointer}
@@ -1215,8 +1220,9 @@ table td.player,
 <label for="tb-password" hidden>Password</label><div class="tb-pw-input-row tb-pw-login"><input id="tb-password" type="password" placeholder="Password" aria-label="Password" maxlength="128" required autocomplete="current-password" spellcheck="false" autocapitalize="off"><button id="tb-password-toggle" type="button" class="tb-pw-toggle" aria-controls="tb-password" aria-pressed="false" aria-label="Show password / Pokaż hasło" title="Show password / Pokaż hasło">👁 Pokaż</button></div>
 <button id="tb-login-btn" type="submit">Sign in / Zaloguj</button>
 </form>
-<button id="tb-google-login" type="button">🔐 Zarządca / Google</button>
-<div id="tb-user-actions" hidden><strong id="tb-user-label"></strong><button id="tb-refresh" type="button">🔄 Odśwież wyniki</button><button id="tb-password-change-btn" type="button" hidden>🔑 Change password / Zmień hasło</button><button id="tb-logout" type="button">Sign out / Wyloguj</button></div>
+<div id="tb-auth-entry"><a id="tb-pilot-player-entry" class="tb-entry-link" href="./tb-pilot-player-a12.html">👤 Zaloguj jako gracz</a>
+<button id="tb-google-login" type="button">🔐 Zarządca / Google</button></div>
+<div id="tb-user-actions" hidden><strong id="tb-user-label"></strong><button id="tb-refresh" type="button">🔄 Odśwież wyniki</button><button id="tb-password-change-btn" type="button" hidden>🔑 Change password / Zmień hasło</button><a id="tb-pilot-admin-entry" class="tb-entry-link" href="./tb-pilot-owner-a12.html" target="_blank" rel="noopener noreferrer" hidden>🔑 Aktywacja kont graczy</a><button id="tb-logout" type="button">Sign out / Wyloguj</button></div>
 
 </div>
 <div id="tb-pw-confirmation" hidden role="status" aria-live="polite"></div>
@@ -1372,7 +1378,8 @@ table td.player,
       <p>Wybierz osoby spośród edytorów arkusza TotalBattle_Dane. Właściciel ma stałe, nadrzędne uprawnienia. Zmiany dotyczą tylko strony, nie współdzielenia arkusza Google.</p>
       <div class="tb-owner-table"><table><thead><tr><th>Konto Google</th><th>Arkusz</th><th>Dostęp do strony</th><th>Akcja</th></tr></thead><tbody id="tb-owner-admins"></tbody></table></div>
       <h3>Konta graczy</h3>
-      <p>Aktywacja kont graczy jest w przygotowaniu. Lista nie jest jeszcze podstawą przyznawania dostępu.</p>
+      <p>Aktualnie dostępny jest pilotaż jednego konta (Radwanus). Pozostałe konta pozostają zablokowane.</p>
+      <p><a id="tb-pilot-owner-entry" class="tb-entry-link" href="./tb-pilot-owner-a12.html" target="_blank" rel="noopener noreferrer">🔑 Otwórz panel aktywacji kont graczy</a></p>
       <label for="tb-owner-filter" hidden>Szukaj gracza</label> <input id="tb-owner-filter" type="search" placeholder="Nick" hidden>
       <div class="tb-owner-table tb-owner-player-table" hidden><table><thead><tr><th>Gracz</th><th>Hasło startowe</th></tr></thead><tbody id="tb-owner-players"></tbody></table></div>
       <h3>Historia zarządzania dostępem</h3>
@@ -1646,12 +1653,12 @@ function reset(message='Sign in to see your results.',keepTab=false){
  old.controller.abort();
  s={role:'guest',token:null,gen:null,profile:null,current:null,archive:null,rankings:null,archiveRanks:null,section,detailsPage:0,archiveKind:'krypty',epoch:old.epoch+1,loading:false,controller:new AbortController()};
  old.token=null;old.profile=null;old.current=null;old.archive=null;old.rankings=null;old.archiveRanks=null;old.location=null;old.ownerData=null;old.owner=false;
- clearPrivate();$('tb-login-form').hidden=true;$('tb-user-actions').hidden=true;$('tb-google-login').hidden=false;$('manager-login-btn').hidden=false;
+ clearPrivate();$('tb-login-form').hidden=true;$('tb-user-actions').hidden=true;$('tb-auth-entry').hidden=false;$('tb-pilot-admin-entry').hidden=true;$('tb-google-login').hidden=false;$('manager-login-btn').hidden=false;
  $('tb-login-btn').disabled=true;$('tb-google-login').disabled=false;$('manager-login-btn').disabled=false;
  authStatus(message);selectTab(section,false);return s;
 }
 function setRole(t,role){
- if(!actual(t))return;t.role=role;$('tb-password-change-btn').hidden=role!=='player';$('tb-login-form').hidden=true;$('tb-google-login').hidden=true;$('manager-login-btn').hidden=true;$('tb-user-actions').hidden=false;
+ if(!actual(t))return;t.role=role;$('tb-password-change-btn').hidden=role!=='player';$('tb-login-form').hidden=true;$('tb-google-login').hidden=true;$('manager-login-btn').hidden=true;$('tb-user-actions').hidden=false;$('tb-auth-entry').hidden=true;$('tb-pilot-admin-entry').hidden=role!=='admin';
  $('tab-szczegoly').hidden=false;$('tab-archiwum').hidden=role!=='admin';$('tab-lokalizacja').hidden=role!=='admin';$('tab-lokalizacja').style.display=role==='admin'?'':'none';
  $('tab-uzytkownicy').hidden=!(role==='admin'&&t.owner===true);$('tab-uzytkownicy').style.display=role==='admin'&&t.owner===true?'':'none';
  if(role==='admin'){putText('tb-user-label',t.owner===true?'Właściciel / Owner':'Zarządca / Administrator');const edit=$('manager-edit-btn');edit.href='https://docs.google.com/spreadsheets/d/'+SHEET+'/edit#gid=720098777';edit.style.display='';}
@@ -2080,7 +2087,7 @@ async function tbOwnerChange(t,a){
 $('tb-owner-refresh').addEventListener('click',()=>loadOwner(s,true));
 $('tb-owner-filter').addEventListener('input',()=>{if(s.owner===true&&s.ownerData)tbOwnerRender(s,s.ownerData);});
 
-reset('Dostęp do wyników dla Właściciela i Administratorów. Aktywacja kont graczy w przygotowaniu.');refresh();
+reset('Wybierz sposób logowania. Dostęp graczy: pilotaż jednego konta (Radwanus).');refresh();
 
 })();
 </script>

@@ -1,5 +1,5 @@
 <!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>JWR – aktywacja konta gracza</title><style>
-body{background:#1b1423;color:#f8e9c2;font:17px system-ui;margin:0}main{max-width:880px;margin:50px auto;padding:24px;background:#30233b;border:1px solid #aa8140;border-radius:12px}button{background:#d6ad62;color:#211126;border:0;border-radius:6px;margin:10px 0;padding:12px 18px;font:inherit;cursor:pointer}button:disabled{opacity:.5}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#1b1423;padding:16px;border-radius:6px}label{display:block;line-height:1.55}small{color:#d5c9b0}h1{font-size:26px}[hidden]{display:none!important}
+body{background:#1b1423;color:#f8e9c2;font:17px system-ui;margin:0}main{max-width:880px;margin:50px auto;padding:24px;background:#30233b;border:1px solid #aa8140;border-radius:12px}button{background:#d6ad62;color:#211126;border:0;border-radius:6px;margin:10px 0;padding:12px 18px;font:inherit;cursor:pointer}button:disabled{opacity:.5}button.issue-activation-code{background:#b91c1c;color:#fff4e6}button.issue-activation-code:hover:not(:disabled){background:#991b1b}button.issue-activation-code:focus-visible{outline:2px solid #f8e9c2;outline-offset:3px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#1b1423;padding:16px;border-radius:6px}label{display:block;line-height:1.55}small{color:#d5c9b0}h1{font-size:26px}[hidden]{display:none!important}
 </style><script src="https://accounts.google.com/gsi/client" async defer></script></head><body><main>
 <h1>JWR – zgłoszenia i aktywacja kont</h1><p>Wydawaj kod wyłącznie po sprawdzeniu członkostwa i tożsamości w grze. 8-cyfrowy kod przekaż graczowi prywatnie. Maksymalnie 6 prób na kod.</p>
 <button id="signin">Zaloguj zarządcę przez Google</button><button id="leave" hidden>Wyloguj</button>
@@ -82,6 +82,7 @@ async function refreshAccounts(){
    card.append(node('strong',a.nick),node('p',states[a.state]+(a.permanent&&a.state==='activated'?' · stały dostęp':'')+(a.ready?'':' · wydanie kodu zablokowane')));
    if(a.canIssue===true){
     const b=node('button',a.state==='activated'?'Resetuj i wydaj kod':'Wydaj kod aktywacyjny');
+    if(a.state!=='activated')b.classList.add('issue-activation-code');
     b.onclick=()=>accountAction(a,'issue',e);card.append(b);
    }
    if(a.canConfirmPermanent===true){const b=node('button','Potwierdź stały dostęp bez resetowania');b.onclick=()=>accountAction(a,'confirm-permanent',e);card.append(b);}

@@ -1761,8 +1761,17 @@ function renderRanks(t){
  }
  putText('tb-period','Period: '+(t.role==='player'?t.profile.period:t.period));
 }
+// A24C: display the confirmed exact ItemId even on a previously published snapshot.
 function detailRows(t,rows,isPlayer){
- return rows.map(r=>isPlayer?[r.date,r.type,t.profile.nick,r.source,displayNum(r.points),displayNum(r.count)]:[r.Data,r.Typ,{value:String(r.Nadawca??''),cls:'player'},r['Źródło'],isEpicBossType(r.Typ,r['Źródło'])||r.KC915EpicCategory==='chimera'?0:Number(r.Punkty)||0,Number(r.Count)||0]);
+ return rows.map(r=>{
+  const rawType=isPlayer?r.type:r.Typ,rawSource=isPlayer?r.source:r['Źródło'];
+  const exactId=String(r.ItemId??'').trim();
+  const oldLabel=/^itemid\s*:?\s+8890101$/i;
+  const argrimor=exactId==='8890101'||(!exactId&&(oldLabel.test(String(rawType??'').trim())||oldLabel.test(String(rawSource??'').trim())));
+  const type=argrimor?'Skrzynia Lodowego Kolosa Argrimora':rawType;
+  const source=argrimor?'Epicki oddział Lodowego Kolosa Argrimora':rawSource;
+  return isPlayer?[r.date,type,t.profile.nick,source,displayNum(r.points),displayNum(r.count)]:[r.Data,type,{value:String(r.Nadawca??''),cls:'player'},source,isEpicBossType(r.Typ,r['Źródło'])||r.KC915EpicCategory==='chimera'?0:Number(r.Punkty)||0,Number(r.Count)||0];
+ });
 }
 function renderDetails(t,rows,page,totalPages,totalRows){
  if(!actual(t))return;const body=$('tbody-szczegoly');body.replaceChildren();const fragment=document.createDocumentFragment();

@@ -1546,6 +1546,7 @@ function v189NonEpicSpecial(type, source) {
 function epicBossCategory(type, source) {
   const t = norm((type || '') + ' ' + (source || ''));
 
+  if (/\bitemid\s+8890101\b/.test(t) || norm(type||'')==='skrzynia lodowego kolosa argrimora' || norm(source||'')==='epicki oddzial lodowego kolosa argrimora') return 'argrimor';
   if (v189NonEpicSpecial(type, source)) return null;
 
   if (t.includes('hermes') || t.includes('krypta')) return null;
@@ -1606,7 +1607,7 @@ function nickSortKey(nick) {
 
 
 const CRYPT = ['krypty_zwykle','krypty_rzadkie','krypty_epickie','twierdze'];
-const EPIC = ['ragnarok','arkana','omeny','arachne','miasto_cieni','sadny_dzien','yokai','briareos','inferno','piekielna_kuznia','nieumarli','inne_epic','jormungand','fenrir','bazyliszek','kuba_zniwiarz','chimera'];
+const EPIC = ['ragnarok','arkana','omeny','arachne','miasto_cieni','sadny_dzien','yokai','briareos','inferno','piekielna_kuznia','nieumarli','inne_epic','jormungand','fenrir','bazyliszek','kuba_zniwiarz','argrimor','chimera'];
 
 const toInt = v => Number.parseInt(String(v ?? '0').replace(',','.'),10) || 0;
 function count(v) { const n=toInt(v); return n >= 1 ? n : 0; }
@@ -1619,8 +1620,8 @@ function blank(nick) {
 }
 function applyRow(p,row) {
   const special = row.KC915EpicCategory === 'chimera';
-  const category = special ? 'chimera' : classify(row.Typ,row['Źródło']);
-  if (!special && !isEpicBossType(row.Typ,row['Źródło'])) p.punkty += toInt(row.Punkty);
+  const category = String(row.ItemId??'').trim()==='8890101' ? 'argrimor' : special ? 'chimera' : classify(row.Typ,row['Źródło']);
+  if (category!=='argrimor' && !special && !isEpicBossType(row.Typ,row['Źródło'])) p.punkty += toInt(row.Punkty);
   if (category) p[category] += count(row.Count);
 }
 function finish(p) { p.paczki=CRYPT.reduce((s,k)=>s+p[k],0); p.epickie=EPIC.reduce((s,k)=>s+p[k],0); return p; }
@@ -1634,7 +1635,7 @@ const SHEET='1aa8iv2H1kQwcKnjiSvsJk0JcN0Uz76Lz19xYaW3JkTI';
 let rules=null;
 const GOOGLE_CLIENT='575890140414-5geac03dcbv7vnmfcjdkg221gnpikab1.apps.googleusercontent.com';
 const $=id=>document.getElementById(id);
-const labels={krypty_zwykle:'Regular crypts',krypty_rzadkie:'Rare crypts',krypty_epickie:'Epic crypts',twierdze:'Citadels',ragnarok:'Ragnarok',arkana:'Arcana',omeny:'Dark Omens',arachne:'Arachne',miasto_cieni:'City of Shadows',sadny_dzien:'Judgment Day',yokai:'Yokai',briareos:'Briareos',inferno:'Armageddon',piekielna_kuznia:'Hellforge',nieumarli:'Undead',inne_epic:'Other Epic Bosses',jormungand:'Jormungand',fenrir:'Fenrir',bazyliszek:'Basilisk',kuba_zniwiarz:'Jack the Reaper',chimera:'Chimera'};
+const labels={krypty_zwykle:'Regular crypts',krypty_rzadkie:'Rare crypts',krypty_epickie:'Epic crypts',twierdze:'Citadels',ragnarok:'Ragnarok',arkana:'Arcana',omeny:'Dark Omens',arachne:'Arachne',miasto_cieni:'City of Shadows',sadny_dzien:'Judgment Day',yokai:'Yokai',briareos:'Briareos',inferno:'Armageddon',piekielna_kuznia:'Hellforge',nieumarli:'Undead',inne_epic:'Other Epic Bosses',jormungand:'Jormungand',fenrir:'Fenrir',bazyliszek:'Basilisk',kuba_zniwiarz:'Jack the Reaper',argrimor:'Lodowy Kolos Argrimor',chimera:'Chimera'};
 const cryptKeys=['krypty_zwykle','krypty_rzadkie','krypty_epickie','twierdze'];
 const epicKeys=Object.keys(labels).filter(x=>!cryptKeys.includes(x));
 let s={role:'guest',token:null,gen:null,profile:null,current:null,archive:null,rankings:null,archiveRanks:null,section:'wyniki',detailsPage:0,archiveKind:'krypty',epoch:0,loading:false,controller:new AbortController()};
@@ -1740,9 +1741,9 @@ function setRole(t,role){
 }
 function displayNum(n){return Number.isSafeInteger(n)&&n>=0?n:'—';}
 function colors(n,limit,rank){if(!Number.isFinite(n))return '';return rank<=3&&n>=limit?'cell-score-gold':n>=limit?'cell-score-green':n>=limit/2?'cell-score-blue':'cell-score-red'}
-function breakdownText(b,kind){return (kind==='crypt'?cryptKeys:epicKeys).map(k=>labels[k]+': '+displayNum(b?.[k])).join('\n');}
+function breakdownText(b,kind){return (kind==='crypt'?cryptKeys:epicKeys).map(k=>labels[k]+': '+displayNum(k==='argrimor'?(b?.[k]??0):b?.[k])).join('\n');}
 function showBreakdown(id,b,kind){
- const target=$(id);target.replaceChildren();if(!b){target.hidden=true;return;}target.hidden=false;const h=el('h3','Your activity by category');target.append(h);const list=el('dl');for(const key of (kind==='crypt'?cryptKeys:epicKeys)){list.append(el('dt',labels[key]),el('dd',displayNum(b[key])));}target.append(list);
+ const target=$(id);target.replaceChildren();if(!b){target.hidden=true;return;}target.hidden=false;const h=el('h3','Your activity by category');target.append(h);const list=el('dl');for(const key of (kind==='crypt'?cryptKeys:epicKeys)){list.append(el('dt',labels[key]),el('dd',displayNum(key==='argrimor'?(b[key]??0):b[key])));}target.append(list);
 }
 function renderRanks(t){
  if(!actual(t))return;
@@ -1827,7 +1828,7 @@ async function loadLocation(t,force=false){
  const select=$('location-country-filter');select.replaceChildren();let all=el('option','Wszystkie kraje');all.value='ALL';select.append(all);
  for(const code of [...new Set(t.location.map(r=>r[2]).filter(Boolean))].sort()){const opt=el('option',code);opt.value=code;select.append(opt);}renderLocation(t);
 }
-const historyFields={'krypty_zwykle':'krypty zwykłe','krypty_rzadkie':'krypty rzadkie','krypty_epickie':'krypty epickie','twierdze':'Twierdze','ragnarok':'Ragnarok','arkana':'Skrzynia Arkanów','omeny':'Skrzynia Mrocznych Omenów','arachne':'Arachne','miasto_cieni':'Miasto Cieni','sadny_dzien':'Sądny dzień','yokai':'Yokai','briareos':'Briareos','inferno':'Epicki oddział inferno','piekielna_kuznia':'Piekielna Kuźnia','nieumarli':'Epicki oddział nieumarłych','inne_epic':'Inne Epic Bosses','jormungand':'Jormungand','fenrir':'Fenrir','bazyliszek':'Bazyliszek','kuba_zniwiarz':'Kuba Żniwiarz','chimera':'Chimera'};
+const historyFields={'krypty_zwykle':'krypty zwykłe','krypty_rzadkie':'krypty rzadkie','krypty_epickie':'krypty epickie','twierdze':'Twierdze','ragnarok':'Ragnarok','arkana':'Skrzynia Arkanów','omeny':'Skrzynia Mrocznych Omenów','arachne':'Arachne','miasto_cieni':'Miasto Cieni','sadny_dzien':'Sądny dzień','yokai':'Yokai','briareos':'Briareos','inferno':'Epicki oddział inferno','piekielna_kuznia':'Piekielna Kuźnia','nieumarli':'Epicki oddział nieumarłych','inne_epic':'Inne Epic Bosses','jormungand':'Jormungand','fenrir':'Fenrir','bazyliszek':'Bazyliszek','kuba_zniwiarz':'Kuba Żniwiarz','argrimor':'Lodowy Kolos Argrimor','chimera':'Chimera'};
 function mapArchive(rows){
  const groups=new Map();for(const r of rows){const period=String(r.Period??r['Okres rozliczeniowy']??'').trim();if(!period||period==='Period')continue;if(!groups.has(period))groups.set(period,[]);groups.get(period).push(r);}
  const out=new Map();for(const [period,items] of groups){
@@ -2010,7 +2011,7 @@ window.addEventListener('blur',tbMaskPasswords);
 
 // The same private rank projection powers the table and the hover tooltip.
 // No other request, DOM injection via HTML, public file or browser storage.
-const tbTipLabels={krypty_zwykle:'Krypty zwykłe',krypty_rzadkie:'Krypty rzadkie',krypty_epickie:'Krypty epickie',twierdze:'Twierdze',ragnarok:'Ragnarok',arkana:'Skrzynia Arkanów',omeny:'Skrzynia Mrocznych Omenów',arachne:'Arachne',miasto_cieni:'Miasto Cieni',sadny_dzien:'Sądny dzień',yokai:'Yokai',briareos:'Briareos',inferno:'Armagedon',piekielna_kuznia:'Piekielna Kuźnia',nieumarli:'Epicki oddział nieumarłych',inne_epic:'Inne Epic Bosses',jormungand:'Jormungand',fenrir:'Fenrir',bazyliszek:'Bazyliszek',kuba_zniwiarz:'Kuba Żniwiarz',chimera:'Chimera'};
+const tbTipLabels={krypty_zwykle:'Krypty zwykłe',krypty_rzadkie:'Krypty rzadkie',krypty_epickie:'Krypty epickie',twierdze:'Twierdze',ragnarok:'Ragnarok',arkana:'Skrzynia Arkanów',omeny:'Skrzynia Mrocznych Omenów',arachne:'Arachne',miasto_cieni:'Miasto Cieni',sadny_dzien:'Sądny dzień',yokai:'Yokai',briareos:'Briareos',inferno:'Armagedon',piekielna_kuznia:'Piekielna Kuźnia',nieumarli:'Epicki oddział nieumarłych',inne_epic:'Inne Epic Bosses',jormungand:'Jormungand',fenrir:'Fenrir',bazyliszek:'Bazyliszek',kuba_zniwiarz:'Kuba Żniwiarz',argrimor:'Lodowy Kolos Argrimor',chimera:'Chimera'};
 let tbTipRow=null,tbTipState=null;
 function tbRankTip(p,kind,period){
  if(s.role!=='admin'||!actual(s))return null;
@@ -2040,9 +2041,9 @@ function tbShowRankTip(row,data,t,x,y){
  const keys=data.kind==='crypt'?cryptKeys:epicKeys;
  tip.append(el('div',data.nick+' — '+data.period,'package-tooltip-title'));
  const tab=el('table');tab.style.fontSize='12px';tab.style.lineHeight='1.15';
- // Compact 17-category table; height remains within viewport on typical screens.
+ // Compact 18-category table; height remains within viewport on typical screens.
  for(const k of keys){
-  const tr=el('tr'),a=el('td',tbTipLabels[k]||labels[k]),b=el('td',displayNum(data.breakdown[k]));
+  const tr=el('tr'),a=el('td',tbTipLabels[k]||labels[k]),b=el('td',displayNum(k==='argrimor'?(data.breakdown[k]??0):data.breakdown[k]));
   a.style.padding='3px 2px';b.style.padding='3px 2px';tr.append(a,b);tab.append(tr);
  }
  const total=el('tr'),name=el('td'),value=el('td');name.append(el('strong',data.kind==='crypt'?'Razem':'Epic Bosses — razem'));value.append(el('strong',displayNum(data.total)));total.append(name,value);tab.append(total);
@@ -2218,7 +2219,7 @@ async function tbPilotDerive(t,password,nick){
 }
 const tbPilotNum=x=>Number.isSafeInteger(x)&&x>=0;
 function tbPilotValidateProfile(v,nick){
- if(!v||v.nick!==nick||typeof v.period!=='string'||!v.crypt||!v.epic||!v.crypt.breakdown||!v.epic.breakdown||![v.crypt.rank,v.crypt.points,v.crypt.lootBoxes,v.epic.rank,v.epic.total,v.detailCount,v.detailPages,...cryptKeys.map(k=>v.crypt.breakdown[k]),...epicKeys.map(k=>v.epic.breakdown[k])].every(tbPilotNum)||v.detailPages!==Math.ceil(v.detailCount/200)||v.detailPages>2001)throw error(503,'Nieprawidłowe dane konta.');
+ if(!v||v.nick!==nick||typeof v.period!=='string'||!v.crypt||!v.epic||!v.crypt.breakdown||!v.epic.breakdown||![v.crypt.rank,v.crypt.points,v.crypt.lootBoxes,v.epic.rank,v.epic.total,v.detailCount,v.detailPages,...cryptKeys.map(k=>v.crypt.breakdown[k]),...epicKeys.map(k=>k==='argrimor'&&!Object.hasOwn(v.epic.breakdown,k)?0:v.epic.breakdown[k])].every(tbPilotNum)||v.detailPages!==Math.ceil(v.detailCount/200)||v.detailPages>2001)throw error(503,'Nieprawidłowe dane konta.');
 }
 function tbPilotValidatePage(v,p,page){
  if(!v||v.period!==p.period||v.page!==page||v.totalRows!==p.detailCount||v.totalPages!==p.detailPages||!Array.isArray(v.rows)||v.rows.length!==Math.min(200,p.detailCount-page*200)||v.rows.some(r=>!r||!['date','type','source'].every(k=>typeof r[k]==='string')||!tbPilotNum(r.points)||!tbPilotNum(r.count)||r.count<1))throw error(409,'Niezgodność danych.');

@@ -1234,7 +1234,7 @@ table td.player,
 <div id="tb-user-actions" hidden><strong id="tb-user-label"></strong><button id="tb-refresh" type="button">🔄 Odśwież wyniki</button><button id="tb-password-change-btn" type="button" hidden>🔑 Change password / Zmień hasło</button><a id="tb-pilot-admin-entry" class="tb-entry-link" href="./tb-pilot-owner-a12.html" target="_blank" rel="noopener noreferrer" hidden>🔑 Zgłoszenia i aktywacja kont graczy</a><button id="tb-a17-entry" type="button" hidden>🔐 Tryb administratora</button><button id="tb-a17-manage" type="button" hidden>🔑 Zgłoszenia i aktywacja</button><button id="tb-logout" type="button">Sign out / Wyloguj</button></div>
 
 </div>
-<div id="tb-a17-unlock" hidden><label>Klucz administratora <input id="tb-a17-key" type="password" maxlength="64" autocomplete="off"></label> <button id="tb-a17-confirm" type="button">Odblokuj</button> <button id="tb-a17-cancel" type="button">Anuluj</button></div>
+<div id="tb-a17-unlock" hidden><label>Kod administratora (8 cyfr lub dotychczasowy klucz) <input id="tb-a17-key" type="password" maxlength="64" autocomplete="off"></label> <button id="tb-a17-confirm" type="button">Odblokuj</button> <button id="tb-a17-cancel" type="button">Anuluj</button></div>
 <div id="tb-a17-panel" hidden><h3>Zgłoszenia i aktywacja graczy</h3><button id="tb-a17-refresh" type="button">Odśwież</button><p id="tb-a17-message" role="status"></p><pre id="tb-a17-code" hidden style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div id="tb-a17-list"></div></div>
 <form id="tb-pilot-form" hidden autocomplete="off" novalidate>
  <div class="tb-pilot-grid">
@@ -1638,6 +1638,46 @@ const labels={krypty_zwykle:'Regular crypts',krypty_rzadkie:'Rare crypts',krypty
 const cryptKeys=['krypty_zwykle','krypty_rzadkie','krypty_epickie','twierdze'];
 const epicKeys=Object.keys(labels).filter(x=>!cryptKeys.includes(x));
 let s={role:'guest',token:null,gen:null,profile:null,current:null,archive:null,rankings:null,archiveRanks:null,section:'wyniki',detailsPage:0,archiveKind:'krypty',epoch:0,loading:false,controller:new AbortController()};
+// Tab-only session; no passwords, activation codes or admin keys are saved.
+const TB_IDLE_MS=1800000,TB_TOUCH_MS=60000,TB_SESSION_KEY='jwr:private:a21:main';
+function tbForgetSession(){try{sessionStorage.removeItem(TB_SESSION_KEY);}catch{}}
+function tbReadSession(){
+ try{const x=JSON.parse(sessionStorage.getItem(TB_SESSION_KEY)||'null'),n=Date.now();
+ if(!x||!['player','player-admin','google'].includes(x.kind)||typeof x.token!=='string'||!x.token||x.token.length>4096||!Number.isFinite(x.lastActive)||!Number.isFinite(x.expires)||x.lastActive>n||n-x.lastActive>=TB_IDLE_MS||x.expires<=n||((x.kind!=='google')&&(!/^[a-f0-9]{64}$/.test(x.token)||typeof x.nick!=='string'||!x.nick))){tbForgetSession();return null;}return x;
+ }catch{return null;}
+}
+function tbSaveSession(t){
+ if(!actual(t)||t.role==='guest'||!t.token||!t.lastActive||!t.expires)return;
+ try{sessionStorage.setItem(TB_SESSION_KEY,JSON.stringify({kind:t.playerAdmin?'player-admin':t.role==='player'?'player':'google',token:t.token,nick:t.profile?.nick||'',lastActive:t.lastActive,expires:t.expires}));}catch{}
+}
+function tbSessionStart(t,expires){t.lastActive=Date.now();t.expires=expires;t.lastTouch=t.lastActive;}
+function tbIdleCheck(){const t=s;if(t.role!=='guest'&&(Date.now()-t.lastActive>=TB_IDLE_MS||Date.now()>=t.expires)){void logout('Wylogowano po 30 minutach bezczynności lub wygaśnięciu sesji.');return false;}return true;}
+async function tbActivity(e){
+ if(!e.isTrusted||document.hidden||s.role==='guest'||!tbIdleCheck())return;
+ const t=s,n=Date.now();t.lastActive=n;if(n-(t.lastSaved||0)>=1000){t.lastSaved=n;tbSaveSession(t);}
+ if(t.role==='admin'&&!t.playerAdmin)return;
+ if(t.touchBusy||n-(t.lastTouch||0)<TB_TOUCH_MS)return;
+ t.touchBusy=true;t.lastTouch=n;
+ try{const r=await request(t,tbPlayerRoute(t.profile.nick)+'/touch',{method:'POST',body:{}});if(!Number.isSafeInteger(r.data.expiresAt)||r.data.ok!==true)throw error(503,'Session renewal failed.');t.expires=r.data.expiresAt*1000;tbSaveSession(t);}
+ catch(err){if([401,403].includes(err.status))handleError(t,err);else if(actual(t))t.lastTouch=0;}finally{t.touchBusy=false;}
+}
+async function tbRestoreSession(){
+ const saved=tbReadSession();if(!saved)return false;
+ const t=reset('Przywracanie sesji…',true,true);t.restoring=true;t.token=saved.token;t.lastActive=saved.lastActive;t.expires=saved.expires;t.lastTouch=0;
+ try{
+  if(saved.kind==='google'){
+   t.owner=await tbOwnerCheck(t);const first=verifyPage(await request(t,'/api/admin/rankings?page=0'),t,0,null);
+   t.gen=first.generation;t.period=first.data.period;await loadRules(t);setRole(t,'admin');await loadCurrent(t,first);
+  }else{
+   const me=await request(t,tbPlayerRoute(saved.nick)+'/me');tbPilotValidateProfile(me.data,saved.nick);
+   t.profile=me.data;t.gen=me.generation;t.period=me.data.period;
+   if(saved.nick!==tbPilotNick){const ar=await request(t,'/api/a17/status');if(ar.data.nick!==saved.nick)throw error(401,'Identity changed');t.a17Eligible=ar.data.eligible;t.playerAdmin=saved.kind==='player-admin'&&ar.data.elevated===true;if(saved.kind==='player-admin'&&!t.playerAdmin)throw error(403,'Administrator access expired');}
+   if(t.playerAdmin){const first=verifyPage(await request(t,'/api/admin/rankings?page=0'),t,0,t.gen);await loadRules(t);setRole(t,'admin');await loadCurrent(t,first);}
+   else{await loadRules(t);setRole(t,'player');renderRanks(t);}
+  }
+  if(!actual(t)||!tbIdleCheck())return true;tbSaveSession(t);authStatus('Sesja przywrócona.','ok');selectTab(t.section);return true;
+ }catch(e){if(actual(t)){if([401,403].includes(e.status))handleError(t,e);else reset('Nie udało się odświeżyć danych. Ponowienie za chwilę.',true,true);}return true;}finally{t.restoring=false;}
+}
 const dataIds=['weekly-history-head','weekly-history-body','epic-history-head','epic-history-body','tbody-szczegoly','archive-krypty-head','archive-krypty-body','archive-epiki-head','archive-epiki-body','v248-prev-top3-crypt','v248-prev-top3-epic','tb-crypt-breakdown','tb-epic-breakdown','location-body'];
 const authStatus=(message,kind='')=>{$('tb-status').textContent=message;$('tb-status').dataset.kind=kind;$('manager-status').textContent=message;};
 function el(tag,text,cls){const x=document.createElement(tag);if(text!==undefined)x.textContent=String(text);if(cls)x.className=cls;return x;}
@@ -1679,7 +1719,8 @@ function clearPrivate(){
  $('manager-edit-btn').style.display='none';$('manager-edit-btn').removeAttribute('href');
  $('tb-package-tooltip')?.remove();
 }
-function reset(message='Sign in to see your results.',keepTab=false){
+function reset(message='Sign in to see your results.',keepTab=false,keepSession=false){
+ if(!keepSession)tbForgetSession();
  const old=s,section=keepTab&&['wyniki','epickie','winners','punktacja'].includes(old.section)?old.section:'wyniki';
  old.controller.abort();
  s={role:'guest',token:null,gen:null,profile:null,current:null,archive:null,rankings:null,archiveRanks:null,section,detailsPage:0,archiveKind:'krypty',epoch:old.epoch+1,loading:false,controller:new AbortController()};
@@ -1734,7 +1775,7 @@ async function loadDetails(t,page=0){
  if(t.role==='player'){
   if(!t.profile.detailPages){renderDetails(t,[],0,1,0);return;}
   if(page<0||page>=t.profile.detailPages)return;
-  const r=await request(t,tbPlayerRoute(t.profile.nick)+'/details?page='+page);tbPilotValidatePage(r.data,t.profile,page);
+  const r=await request(t,tbPlayerRoute(t.profile.nick)+'/details?page='+page+'&generation='+t.gen);tbPilotValidatePage(r.data,t.profile,page);
   if(r.data.totalRows!==t.profile.detailCount||r.data.totalPages!==t.profile.detailPages)throw error(409,'Profile changed.');
   renderDetails(t,r.data.rows,page,r.data.totalPages,r.data.totalRows);
  }else{
@@ -1809,6 +1850,7 @@ async function loadArchive(t){
 function handleError(t,e){
  if(!actual(t)||e?.name==='AbortError'||e.status===499)return;
  const msg=e.status===401||e.status===403?'Session expired or access revoked. Please sign in again.':e.status===409?'Results were updated. Sign in again to load the latest version.':'Could not load safe results. '+(e.message||'Try again.');
+ if(e.status===409||(![401,403].includes(e.status)&&t.token&&t.role!=='guest')){tbSaveSession(t);reset('Dane chwilowo niedostępne. Odświeżam bez wylogowania.',true,true);return;}
  reset(msg,true);authStatus(msg,'error');
 }
 function selectTab(name,load=true){tbHideRankTip();
@@ -1832,36 +1874,32 @@ function loginAdmin(){
  const t=reset('Opening Google sign-in…',true);$('tb-login-btn').disabled=true;$('tb-google-login').disabled=true;$('manager-login-btn').disabled=true;
  try{const c=google.accounts.oauth2.initTokenClient({client_id:GOOGLE_CLIENT,scope:'https://www.googleapis.com/auth/drive.metadata.readonly https://www.googleapis.com/auth/spreadsheets.readonly',include_granted_scopes:false,callback:async(result)=>{
   if(!actual(t))return;if(!result?.access_token||result.error){handleError(t,error(401,'Google sign-in failed.'));return;}
-  t.token=result.access_token;
+  t.token=result.access_token;tbSessionStart(t,Date.now()+1000*(Number(result.expires_in)||3600));
   try{
    t.owner=await tbOwnerCheck(t,true);
    const first=verifyPage(await request(t,'/api/admin/rankings?page=0'),t,0,null);
-   t.gen=first.generation;t.period=first.data.period;await loadRules(t);setRole(t,'admin');authStatus('Administrator verified; loading private rankings…','ok');selectTab('wyniki',false);await loadCurrent(t,first);
+   t.gen=first.generation;t.period=first.data.period;await loadRules(t);setRole(t,'admin');tbSaveSession(t);authStatus('Administrator verified; loading private rankings…','ok');selectTab('wyniki',false);await loadCurrent(t,first);
   }catch(e){handleError(t,e);}
  },error_callback:()=>{if(actual(t))handleError(t,error(401,'Google sign-in cancelled.'));}});c.requestAccessToken({prompt:'select_account'});}catch(e){handleError(t,e);}
 }
-async function logout(){
- const old=s,token=old.token,role=old.role,oldNick=old.profile?.nick,wasAdmin=old.playerAdmin;reset('Signed out.',true);
+async function logout(message='Signed out.'){
+ const old=s,token=old.token,role=old.role,oldNick=old.profile?.nick,wasAdmin=old.playerAdmin;reset(message,true);
  if((role==='player'||wasAdmin)&&token){try{await fetch(API+tbPlayerRoute(oldNick)+'/logout',{method:'POST',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},body:'{}',cache:'no-store',credentials:'omit',redirect:'error'});}catch{}}
 }
 async function refresh(){
- const t=s;if(!actual(t)||t.rechecking)return;t.rechecking=true;
+ const t=s;if(!actual(t)||t.rechecking||t.restoring||!tbIdleCheck())return;t.rechecking=true;
  try{
-  if(t.role==='guest'){await loadRules(t);if(!$('tb-pilot-form').hidden)await tbPilotSync(t);return;}
-  if(t.role==='player'){const r=await request(t,tbPlayerRoute(t.profile.nick)+'/me');tbPilotValidateProfile(r.data,t.profile.nick);if(JSON.stringify(r.data)!==JSON.stringify(t.profile))throw error(409,'Profile changed.');authStatus('Zalogowano · wyłącznie własne wyniki','ok');return;}
-  if(t.playerAdmin){const ar=await request(t,'/api/a17/status');if(ar.data.nick!==t.profile.nick||ar.data.elevated!==true)throw error(403,'Tryb administratora wygasł. Zaloguj się ponownie.');const r=await request(t,'/api/admin/rankings?page=0');if(r.generation!==t.gen)throw error(409,'Results updated.');return;}
-  if(t.role==='admin'&&(await tbOwnerCheck(t))!==(t.owner===true))throw error(403,'Site role changed.');
+  if(t.role==='guest'){if(t.token||t.pilotBusy||t.enrollmentBusy)return;if(await tbRestoreSession())return;await loadRules(t);if(!$('tb-pilot-form').hidden)await tbPilotSync(t);return;}
+  if(t.role==='player'){const r=await request(t,tbPlayerRoute(t.profile.nick)+'/me');tbPilotValidateProfile(r.data,t.profile.nick);if(r.generation!==t.gen||JSON.stringify(r.data)!==JSON.stringify(t.profile)){tbSaveSession(t);await tbRestoreSession();}else authStatus('Zalogowano · wyłącznie własne wyniki','ok');return;}
+  if(t.playerAdmin){const ar=await request(t,'/api/a17/status');if(ar.data.nick!==t.profile.nick||ar.data.elevated!==true)throw error(403,'Tryb administratora wygasł.');}
+  else if((await tbOwnerCheck(t))!==(t.owner===true))throw error(403,'Site role changed.');
   const r=await request(t,'/api/admin/rankings?page=0');
-  if(t.role==='player'&&r.data.nick!==t.profile.nick)throw error(401,'Identity changed.');
-  if(r.generation===t.gen)return;
-  // Atomically discard all cached private data; never mix generations.
-  const role=t.role,token=t.token,section=t.section,owner=t.owner===true;const n=reset('Refreshing results…',true);n.owner=owner;n.token=token;n.gen=r.generation;n.period=r.data.period;
-  try{await loadRules(n);if(role==='player'){n.profile=r.data;setRole(n,role);renderRanks(n);}else{setRole(n,role);await loadCurrent(n,verifyPage(r,n,0,n.gen));}if(actual(n)){authStatus('Results updated','ok');selectTab(section);}}catch(e){handleError(n,e);}
+  if(r.generation!==t.gen){tbSaveSession(t);await tbRestoreSession();}
  }catch(e){if(t.role!=='guest')handleError(t,e);else if(actual(t))authStatus('Scoring temporarily unavailable.','error');}finally{t.rechecking=false;}
 }
 function archiveSwitch(kind){tbHideRankTip();if(s.role!=='admin')return;s.archiveKind=kind;$('archive-tab-krypty').classList.toggle('active',kind==='krypty');$('archive-tab-epiki').classList.toggle('active',kind==='epiki');$('archive-view-krypty').classList.toggle('active',kind==='krypty');$('archive-view-epiki').classList.toggle('active',kind==='epiki');}
 document.querySelectorAll('[data-tab]').forEach(x=>x.addEventListener('click',e=>{e.preventDefault();selectTab(x.dataset.tab);}));
-$('tb-login-form').addEventListener('submit',e=>{e.preventDefault();authStatus('Aktywacja kont graczy w przygotowaniu.');});$('tb-google-login').addEventListener('click',loginAdmin);$('manager-login-btn').addEventListener('click',loginAdmin);$('tb-logout').addEventListener('click',logout);
+$('tb-login-form').addEventListener('submit',e=>{e.preventDefault();authStatus('Aktywacja kont graczy w przygotowaniu.');});$('tb-google-login').addEventListener('click',loginAdmin);$('manager-login-btn').addEventListener('click',loginAdmin);$('tb-logout').addEventListener('click',()=>logout());
 $('tb-refresh').addEventListener('click',refresh);
 $('tb-details-prev').addEventListener('click',()=>{const t=s;loadDetails(t,t.detailsPage-1).catch(e=>handleError(t,e));});
 $('tb-details-next').addEventListener('click',()=>{const t=s;loadDetails(t,t.detailsPage+1).catch(e=>handleError(t,e));});
@@ -1869,7 +1907,9 @@ $('archive-tab-krypty').addEventListener('click',()=>archiveSwitch('krypty'));$(
 $('tb-location-refresh').addEventListener('click',()=>{const t=s;loadLocation(t,true).catch(e=>handleError(t,e));});
 for(const [id,event] of [['location-search','input'],['location-status-filter','change'],['location-country-filter','change']])$(id).addEventListener(event,()=>renderLocation(s));
 $('brand-link').addEventListener('click',e=>{e.preventDefault();window.open('https://totalbattle.com/','_blank','noopener,noreferrer');});
-document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});window.addEventListener('pagehide',()=>{reset('Signed out.',true);s.controller.abort();});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&tbIdleCheck())refresh();});window.addEventListener('pagehide',()=>{tbSaveSession(s);reset('Sesja zachowana w tej karcie.',true,true);s.controller.abort();});window.addEventListener('pageshow',e=>{if(e.persisted){reset('Przywracanie…',true,true);void refresh();}});
+for(const ev of ['pointerdown','keydown','pointermove','scroll','touchstart'])document.addEventListener(ev,tbActivity,{passive:true});
+setInterval(tbIdleCheck,1000);
 setInterval(refresh,60000);
 try{for(const k of ['tb_manager_verified','tb_manager_access_token','tb_manager_token_expires'])sessionStorage.removeItem(k);}catch{}
 // Passwords stay in this action's local variables; derived credentials are never logged or persisted.
@@ -2197,14 +2237,14 @@ async function tbPilotAction(activation){
   }
   const r=await request(t,tbPlayerRoute(nick)+'/login',{method:'POST',body:{nick,passwordProof:proof},token:null});
   if(r.data?.nick!==nick||!/^[a-f0-9]{64}$/.test(r.data?.token||''))throw error(503,'Nieprawidłowa odpowiedź logowania.');
-  t.token=r.data.token;
+  t.token=r.data.token;tbSessionStart(t,r.data.expiresAt*1000);
   const me=await request(t,tbPlayerRoute(nick)+'/me');tbPilotValidateProfile(me.data,nick);
-  t.profile=me.data;t.period=me.data.period;
+  t.profile=me.data;t.gen=me.generation;t.period=me.data.period;
   // Pilot responses intentionally omit the generation header. Worker pins every profile/page to
   // the approved generation; it rejects stale grants. Never route a pilot token to the legacy API.
   await loadRules(t);if(!actual(t))return;
   if(nick!==tbPilotNick){const ar=await request(t,'/api/a17/status');if(ar.data.nick!==nick||typeof ar.data.eligible!=='boolean')throw error(503,'Nieprawidłowy status konta.');t.a17Eligible=ar.data.eligible;}
-  tbPilotRemember(salt,nick);setRole(t,'player');renderRanks(t);authStatus('Zalogowano · wyłącznie własne wyniki','ok');selectTab('wyniki');
+  tbPilotRemember(salt,nick);setRole(t,'player');tbSaveSession(t);renderRanks(t);authStatus('Zalogowano · wyłącznie własne wyniki','ok');selectTab('wyniki');
  }catch(e){
   if(actual(t)){
    const message=e.status===401||e.status===403?(activation?'Nieprawidłowy lub wygasły kod, brak dostępu albo limit prób. Po kilku błędach poproś administratora o nowy kod.':'Nieprawidłowe dane logowania lub dostęp cofnięty.'):e.status===429?'Za dużo prób. Spróbuj ponownie później.':(e.status===400?e.message:'Nie udało się potwierdzić operacji. Spróbuj ponownie.');
@@ -2248,7 +2288,7 @@ async function tbA17OwnerChange(t,a,enabled){
  t.a17Busy=true;tbA17Secret('tb-a17-owner-key');putText('tb-a17-owner-message','Zapisywanie…');
  try{const r=await request(t,'/api/owner/player-admins',{method:'POST',body:{nick:a.nick,enabled,confirm:true}});if(!actual(t))return;
   if(r.data.nick!==a.nick||r.data.enabled!==enabled)throw error(503,'Niepotwierdzona zmiana.');
-  if(enabled){if(!/^[a-f0-9]{64}$/.test(r.data.adminKey||''))throw error(503,'Nieprawidłowy klucz.');tbA17Secret('tb-a17-owner-key','Klucz dla '+a.nick+' — przekaż wyłącznie prywatnie:\n'+r.data.adminKey);}
+  if(enabled){if(!/^(?:[0-9]{8}|[a-f0-9]{64})$/.test(r.data.adminKey||''))throw error(503,'Nieprawidłowy klucz.');tbA17Secret('tb-a17-owner-key','Klucz dla '+a.nick+' — przekaż wyłącznie prywatnie:\n'+r.data.adminKey);}
   putText('tb-a17-owner-message',enabled?'Rola nadana. Skopiuj klucz przed odświeżeniem.':'Rola odebrana.');await tbA17OwnerLoad(t,true);
  }catch(e){if(actual(t)){tbA17Secret('tb-a17-owner-key');putText('tb-a17-owner-message','Nie udało się potwierdzić zmiany. Odśwież listę.');if(e.status===401)handleError(t,e);}}finally{t.a17Busy=false;}
 }
@@ -2260,7 +2300,7 @@ $('tb-a17-confirm').addEventListener('click',async()=>{
  try{const r=await request(t,'/api/a17/elevate',{method:'POST',body:{adminKey:key}});if(r.data.ok!==true||r.data.nick!==t.profile.nick)throw error(503,'Niepotwierdzone odblokowanie.');
   const first=verifyPage(await request(t,'/api/admin/rankings?page=0'),t,0,null);
   if(!actual(t))return;clearPrivate();t.playerAdmin=true;t.owner=false;t.gen=first.generation;t.period=first.data.period;t.rankings=null;t.currentPromise=null;t.detailsPage=0;
-  setRole(t,'admin');selectTab('wyniki',false);await loadCurrent(t,first);
+  t.expires=r.data.expiresAt*1000;setRole(t,'admin');tbSaveSession(t);selectTab('wyniki',false);await loadCurrent(t,first);
  }catch(e){if(actual(t)){if(t.playerAdmin||e.status===401)handleError(t,e);else authStatus('Nie udało się odblokować trybu administratora.','error');}}finally{t.a17Busy=false;}
 });
 async function tbA17Manage(t,preserve=false){
@@ -2284,7 +2324,7 @@ async function tbA17Issue(t,x){
  if(!actual(t)||!t.playerAdmin||t.a17Busy||!window.confirm('Potwierdzasz aktualne członkostwo i dokładną tożsamość '+x.nick+'?'))return;
  t.a17Busy=true;tbA17Secret('tb-a17-code');
  try{const r=await request(t,'/api/owner/accounts/issue',{method:'POST',body:{id:x.id,nick:x.nick,confirmCurrentMembership:true}});if(!actual(t))return;if(r.data.nick!==x.nick||!/^(?:[0-9]{8}|[a-f0-9]{64})$/.test(r.data.activationCode||''))throw error(503,'Nieprawidłowy kod.');
-  tbA17Secret('tb-a17-code','Kod dla '+x.nick+' (15 minut) — przekaż wyłącznie prywatnie:\n'+r.data.activationCode);putText('tb-a17-message','Kod wydany.');await tbA17Manage(t,true);
+  tbA17Secret('tb-a17-code','Kod dla '+x.nick+' (24 godziny) — przekaż wyłącznie prywatnie:\n'+r.data.activationCode);putText('tb-a17-message','Kod wydany.');await tbA17Manage(t,true);
  }catch(e){if(actual(t))putText('tb-a17-message','Wydanie kodu niepotwierdzone.');if(e.status===401||e.status===403)handleError(t,e);}finally{t.a17Busy=false;}
 }
 $('tb-a17-manage').addEventListener('click',()=>tbA17Manage(s));
@@ -2314,7 +2354,7 @@ $('tb-enrollment-form').addEventListener('submit',async e=>{
  finally{if(actual(t)){t.enrollmentBusy=false;$('tb-enrollment-submit').disabled=false;$('tb-enrollment-nick').disabled=false;}}
 });
 
-reset('Wybierz sposób logowania lub zgłoś chęć dostępu. Dostęp graczy wymaga indywidualnej aktywacji.');refresh();
+reset('Wybierz sposób logowania lub zgłoś chęć dostępu. Dostęp graczy wymaga indywidualnej aktywacji.',false,true);refresh();
 
 })();
 </script>

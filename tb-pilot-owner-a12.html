@@ -1,7 +1,7 @@
 <!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>JWR – aktywacja konta gracza</title><style>
-body{background:#1b1423;color:#f8e9c2;font:17px system-ui;margin:0}main{max-width:880px;margin:50px auto;padding:24px;background:#30233b;border:1px solid #aa8140;border-radius:12px}button{background:#d6ad62;color:#211126;border:0;border-radius:6px;margin:10px 0;padding:12px 18px;font:inherit;cursor:pointer}button:disabled{opacity:.5}button.issue-activation-code{background:#b91c1c;color:#fff4e6}button.issue-activation-code:hover:not(:disabled){background:#991b1b}button.issue-activation-code:focus-visible{outline:2px solid #f8e9c2;outline-offset:3px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#1b1423;padding:16px;border-radius:6px}label{display:block;line-height:1.55}small{color:#d5c9b0}h1{font-size:26px}[hidden]{display:none!important}
+body{background:#1b1423;color:#f8e9c2;font:17px system-ui;margin:0}main{max-width:880px;margin:50px auto;padding:24px;background:#30233b;border:1px solid #aa8140;border-radius:12px}button{background:#d6ad62;color:#211126;border:0;border-radius:6px;margin:10px 0;padding:12px 18px;font:inherit;cursor:pointer}button:disabled{opacity:.5}button.issue-activation-code{background:#b91c1c;color:#fff4e6}button.issue-activation-code:hover:not(:disabled){background:#991b1b}button.issue-activation-code:focus-visible{outline:2px solid #f8e9c2;outline-offset:3px}button.activation-code-issued:disabled{background:#166534;color:#fff4e6;opacity:1;cursor:default}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#1b1423;padding:16px;border-radius:6px}label{display:block;line-height:1.55}small{color:#d5c9b0}h1{font-size:26px}[hidden]{display:none!important}
 </style><script src="https://accounts.google.com/gsi/client" async defer></script></head><body><main>
-<h1>JWR – zgłoszenia i aktywacja kont</h1><p>Wydawaj kod wyłącznie po sprawdzeniu członkostwa i tożsamości w grze. 8-cyfrowy kod przekaż graczowi prywatnie. Maksymalnie 6 prób na kod.</p>
+<h1>JWR – zgłoszenia i aktywacja kont</h1><p><small>Wersja panelu: A23-KOD-02</small></p><p>Wydawaj kod wyłącznie po sprawdzeniu członkostwa i tożsamości w grze. 8-cyfrowy kod przekaż graczowi prywatnie. Maksymalnie 6 prób na kod.</p>
 <button id="signin">Zaloguj zarządcę przez Google</button><button id="leave" hidden>Wyloguj</button>
 <p id="status" role="status">Zaloguj się, aby zarządzać pilotem.</p>
 <section id="panel" hidden><h2>Zgłoszenia graczy</h2><p>Po sprawdzeniu nicku w aktualnej liście klanu oznacz zgłoszenie jako sprawdzone albo odrzuć je. Ta czynność nie wydaje kodu i nie daje dostępu.</p><button id="queue-refresh">Odśwież zgłoszenia</button><p id="queue-status" role="status"></p><div id="queue-list"></div><hr><h2>Aktywacja zweryfikowanych kont</h2><button id="accounts-refresh">Odśwież konta</button><p id="accounts-status" role="status"></p><div id="accounts-list"></div><pre id="accounts-code" hidden></pre><hr><h2>Pilot Radwanus</h2><label><input id="confirm" type="checkbox"> Potwierdzam, że Radwanus jest aktualnym członkiem JWR i jest to dokładnie to konto.</label>
@@ -66,45 +66,57 @@ async function refreshQueue(){
 }
 $('queue-refresh').onclick=refreshQueue;
 
-function clearAccounts(){$('accounts-list').replaceChildren();$('accounts-status').textContent='';$('accounts-code').textContent='';$('accounts-code').hidden=true;}
-let accountsBusy=false;
+function clearDisplayedAccountCode(){shownCodeFor='';$('accounts-code').textContent='';$('accounts-code').hidden=true;}
+function clearAccounts(){accountsHavePending=false;$('accounts-list').replaceChildren();$('accounts-status').textContent='';clearDisplayedAccountCode();}
+let accountsBusy=false,accountsHavePending=false,shownCodeFor='';
 async function refreshAccounts(){
- if(!token||!management||accountsBusy)return;const e=epoch;accountsBusy=true;$('accounts-refresh').disabled=true;$('accounts-list').replaceChildren();
+ if(!token||!management||accountsBusy)return;const e=epoch;accountsBusy=true;$('accounts-refresh').disabled=true;
  try{
   const data=await request('/api/owner/accounts');
   if(e!==epoch)return;
   if(!['owner','admin'].includes(data.role)||!Array.isArray(data.accounts)||data.accounts.length>500)throw Error('Niepoprawna odpowiedź.');
   $('accounts-status').textContent=data.accounts.length?'Konta i sprawdzone zgłoszenia: '+data.accounts.length:'Brak kont i zgłoszeń.';
   const states={none:'Nieaktywne',activated:'Konto aktywne',pending:'Oczekuje na wykorzystanie kodu','code-expired':'Kod wygasł','membership-expired':'Członkostwo wymaga potwierdzenia','identity-hold':'Wstrzymano – niezgodność przypisania danych',revoked:'Dostęp cofnięty'};
+  const cards=document.createDocumentFragment();let pending=false;
   for(const a of data.accounts){
    if(!/^[a-f0-9]{32}$/.test(a.id)||typeof a.nick!=='string'||!Object.hasOwn(states,a.state))throw Error('Niepoprawne konto.');
    const card=node('div');card.style.cssText='padding:12px 0;border-bottom:1px solid #735b45';
    card.append(node('strong',a.nick),node('p',states[a.state]+(a.permanent&&a.state==='activated'?' · stały dostęp':'')+(a.ready?'':' · wydanie kodu zablokowane')));
-   if(a.canIssue===true){
+   if(a.state==='pending'){
+    pending=true;
+    const b=node('button','Kod wydany');b.classList.add('activation-code-issued');b.disabled=true;card.append(b);
+   }else if(a.canIssue===true){
     const b=node('button',a.state==='activated'?'Resetuj i wydaj kod':'Wydaj kod aktywacyjny');
     if(a.state!=='activated')b.classList.add('issue-activation-code');
     b.onclick=()=>accountAction(a,'issue',e);card.append(b);
    }
    if(a.canConfirmPermanent===true){const b=node('button','Potwierdź stały dostęp bez resetowania');b.onclick=()=>accountAction(a,'confirm-permanent',e);card.append(b);}
    if(a.canRevoke===true){const b=node('button','Cofnij dostęp');b.onclick=()=>accountAction(a,'revoke',e);card.append(b);}
-   $('accounts-list').append(card);
+   cards.append(card);
   }
+  $('accounts-list').replaceChildren(cards);accountsHavePending=pending;
+  if(shownCodeFor&&!data.accounts.some(a=>a.nick===shownCodeFor&&a.state==='pending'))clearDisplayedAccountCode();
  }catch(err){if(e===epoch){$('accounts-list').replaceChildren();$('accounts-status').textContent=err.message;if([401,403].includes(err.status)){clear();$('status').textContent='Dostęp zarządcy wygasł lub został cofnięty.';}}}
  finally{accountsBusy=false;if(e===epoch)$('accounts-refresh').disabled=false;}
 }
 async function accountAction(a,action,e){
- if(accountsBusy||!token||e!==epoch)return;
+ if(accountsBusy||!token||e!==epoch||(action==='issue'&&a.state==='pending'))return;
  if(!window.confirm(action==='issue'?'Potwierdź, że '+a.nick+' należy OBECNIE do JWR, zweryfikowałeś tożsamość w grze i przekażesz kod wyłącznie temu graczowi. Wydanie nowego kodu unieważni poprzedni.':action==='confirm-permanent'?'Potwierdź, że '+a.nick+' obecnie należy do JWR. Hasło nie zostanie zmienione.':'Cofnąć dostęp konta '+a.nick+'?'))return;
- accountsBusy=true;$('accounts-refresh').disabled=true;$('accounts-code').textContent='';$('accounts-code').hidden=true;
+ accountsBusy=true;$('accounts-refresh').disabled=true;clearDisplayedAccountCode();
  try{
   const v=await request('/api/owner/accounts/'+action,action==='issue'?{id:a.id,nick:a.nick,confirmCurrentMembership:true}:action==='confirm-permanent'?{nick:a.nick,confirmCurrentMembership:true}:{nick:a.nick,confirm:true});
   if(e!==epoch)return;
-  if(action==='issue'){if(v.nick!==a.nick||!/^(?:[0-9]{8}|[a-f0-9]{64})$/.test(v.activationCode))throw Error('Niepoprawna odpowiedź.');$('accounts-code').textContent=a.nick+' — kod ważny 24 godziny: '+v.activationCode;$('accounts-code').hidden=false;}
+  if(action==='issue'){if(v.nick!==a.nick||!/^(?:[0-9]{8}|[a-f0-9]{64})$/.test(v.activationCode))throw Error('Niepoprawna odpowiedź.');shownCodeFor=a.nick;$('accounts-code').textContent=a.nick+' — kod ważny 24 godziny: '+v.activationCode;$('accounts-code').hidden=false;}
   else if(v.ok!==true)throw Error('Brak potwierdzenia.');
  }catch(err){if(e===epoch){$('accounts-status').textContent=err.message;if([401,403].includes(err.status)){clear();$('status').textContent='Dostęp zarządcy wygasł lub został cofnięty.';}}}
  finally{accountsBusy=false;if(e===epoch)$('accounts-refresh').disabled=false;}
  if(e===epoch)await refreshAccounts();
 }
 $('accounts-refresh').onclick=refreshAccounts;
+// Poll status only while a pending code is visible. The server alone determines expiry.
+// Background reads do not extend the inactivity timer or reveal/reissue any code.
+function pollPendingAccounts(){if(!document.hidden&&token&&management&&accountsHavePending&&!accountsBusy&&checkIdle())void refreshAccounts();}
+setInterval(pollPendingAccounts,60000);
+document.addEventListener('visibilitychange',pollPendingAccounts);
 void restore();
 </script></body></html>
